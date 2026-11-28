@@ -1,0 +1,721 @@
+{
+  "available_evidence_pass": true,
+  "article_coverage_complete": false,
+  "integrity": {
+    "files_checked": 174,
+    "manifest_sha256": "2e15ccfa3e777ae4ea9666503f5743c12e38d66904b47a111306c4e260dbdbe1"
+  },
+  "reference_trajectory_counts": {
+    "main": 36,
+    "reset-ablation": 48,
+    "calibration": 21,
+    "measured-reference": 12
+  },
+  "independently_recalculated_physical_steps": 70200,
+  "table4_block_A": [
+    {
+      "method": "type1_mamdani_reset",
+      "article": {
+        "comparator": "Мамдані, тип 1",
+        "iae": [
+          -21.03,
+          -32.95,
+          -5.92
+        ],
+        "tv": [
+          -92.29,
+          -93.36,
+          -89.24
+        ],
+        "both_better": [
+          10.0,
+          12.0
+        ],
+        "competitor_band": [
+          10.0,
+          12.0
+        ]
+      },
+      "computed": {
+        "iae": [
+          -21.03320625836672,
+          -32.94622900692938,
+          -5.924234614034912
+        ],
+        "tv": [
+          -92.28705370034719,
+          -93.35539743081812,
+          -89.24160552310761
+        ],
+        "both_better": [
+          10,
+          12
+        ],
+        "competitor_band": [
+          10,
+          12
+        ]
+      },
+      "matches": true
+    },
+    {
+      "method": "it2_mamdani_reset",
+      "article": {
+        "comparator": "Мамдані, IT2",
+        "iae": [
+          -24.82,
+          -36.05,
+          -6.12
+        ],
+        "tv": [
+          -92.64,
+          -93.46,
+          -89.57
+        ],
+        "both_better": [
+          10.0,
+          12.0
+        ],
+        "competitor_band": [
+          9.0,
+          12.0
+        ]
+      },
+      "computed": {
+        "iae": [
+          -24.820057934747098,
+          -36.05306131641558,
+          -6.124439033131806
+        ],
+        "tv": [
+          -92.63627586236906,
+          -93.45896649281413,
+          -89.56865163563677
+        ],
+        "both_better": [
+          10,
+          12
+        ],
+        "competitor_band": [
+          9,
+          12
+        ]
+      },
+      "matches": true
+    }
+  ],
+  "table5": [
+    {
+      "case_id": "MAMD01",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 2.1669,
+      "tv": 0.4251,
+      "tail": 100,
+      "computed_iae": 2.16690427711011,
+      "computed_tv": 0.4250563257956671,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD01",
+      "method": "type1_mamdani_reset",
+      "iae": 2.0428,
+      "tv": 5.0926,
+      "tail": 100,
+      "computed_iae": 2.0428142225644748,
+      "computed_tv": 5.092569004381044,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD01",
+      "method": "it2_mamdani_reset",
+      "iae": 2.1307,
+      "tv": 5.4922,
+      "tail": 100,
+      "computed_iae": 2.1306613721181153,
+      "computed_tv": 5.492244785831479,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD02",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 2.3582,
+      "tv": 0.3868,
+      "tail": 100,
+      "computed_iae": 2.3582328452431986,
+      "computed_tv": 0.3867781381152696,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD02",
+      "method": "type1_mamdani_reset",
+      "iae": 2.4634,
+      "tv": 5.4445,
+      "tail": 100,
+      "computed_iae": 2.4633908366500235,
+      "computed_tv": 5.4445035590086475,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD02",
+      "method": "it2_mamdani_reset",
+      "iae": 2.5159,
+      "tv": 5.5347,
+      "tail": 100,
+      "computed_iae": 2.5158571712506372,
+      "computed_tv": 5.534701175602746,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD03",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 2.2579,
+      "tv": 0.4676,
+      "tail": 100,
+      "computed_iae": 2.2578769337187192,
+      "computed_tv": 0.4676457973986198,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD03",
+      "method": "type1_mamdani_reset",
+      "iae": 2.8825,
+      "tv": 4.6773,
+      "tail": 95,
+      "computed_iae": 2.8825018001233578,
+      "computed_tv": 4.677323288411284,
+      "computed_tail": 95,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD03",
+      "method": "it2_mamdani_reset",
+      "iae": 2.928,
+      "tv": 4.82,
+      "tail": 94,
+      "computed_iae": 2.927991559334444,
+      "computed_tv": 4.819973756753016,
+      "computed_tail": 94,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD04",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 1.8682,
+      "tv": 0.4593,
+      "tail": 100,
+      "computed_iae": 1.8682112822668555,
+      "computed_tv": 0.4593213182609094,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD04",
+      "method": "type1_mamdani_reset",
+      "iae": 2.0214,
+      "tv": 5.5194,
+      "tail": 100,
+      "computed_iae": 2.021428229318419,
+      "computed_tv": 5.519440756944444,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD04",
+      "method": "it2_mamdani_reset",
+      "iae": 1.9871,
+      "tv": 5.4517,
+      "tail": 100,
+      "computed_iae": 1.987113065469643,
+      "computed_tv": 5.451693765590555,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD05",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 1.3274,
+      "tv": 0.6531,
+      "tail": 100,
+      "computed_iae": 1.3274258234232206,
+      "computed_tv": 0.6530573117344982,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD05",
+      "method": "type1_mamdani_reset",
+      "iae": 1.7935,
+      "tv": 4.9808,
+      "tail": 100,
+      "computed_iae": 1.7935487404794497,
+      "computed_tv": 4.98082474403824,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD05",
+      "method": "it2_mamdani_reset",
+      "iae": 1.8416,
+      "tv": 5.3711,
+      "tail": 100,
+      "computed_iae": 1.841598214841853,
+      "computed_tv": 5.371096783755594,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD06",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 1.5114,
+      "tv": 0.7641,
+      "tail": 100,
+      "computed_iae": 1.5113507551381515,
+      "computed_tv": 0.7641315925333734,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD06",
+      "method": "type1_mamdani_reset",
+      "iae": 2.3401,
+      "tv": 5.239,
+      "tail": 100,
+      "computed_iae": 2.340102747351614,
+      "computed_tv": 5.239001076318874,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD06",
+      "method": "it2_mamdani_reset",
+      "iae": 2.3379,
+      "tv": 5.3838,
+      "tail": 100,
+      "computed_iae": 2.3378828632551794,
+      "computed_tv": 5.383789335007899,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD07",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 1.0019,
+      "tv": 0.3523,
+      "tail": 100,
+      "computed_iae": 1.0019066004650712,
+      "computed_tv": 0.3522674429101544,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD07",
+      "method": "type1_mamdani_reset",
+      "iae": 1.1552,
+      "tv": 5.0763,
+      "tail": 100,
+      "computed_iae": 1.1552499649824712,
+      "computed_tv": 5.07626512939556,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD07",
+      "method": "it2_mamdani_reset",
+      "iae": 1.2423,
+      "tv": 5.3876,
+      "tail": 100,
+      "computed_iae": 1.2422775837912547,
+      "computed_tv": 5.387612167592134,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD08",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 1.1913,
+      "tv": 0.3519,
+      "tail": 100,
+      "computed_iae": 1.1913353844249532,
+      "computed_tv": 0.3519027191279852,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD08",
+      "method": "type1_mamdani_reset",
+      "iae": 1.4966,
+      "tv": 5.3105,
+      "tail": 100,
+      "computed_iae": 1.4965937010884682,
+      "computed_tv": 5.310453863932654,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD08",
+      "method": "it2_mamdani_reset",
+      "iae": 1.6265,
+      "tv": 5.5612,
+      "tail": 100,
+      "computed_iae": 1.6264768410023696,
+      "computed_tv": 5.5612027292629165,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD09",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 1.0119,
+      "tv": 0.591,
+      "tail": 100,
+      "computed_iae": 1.0118650937676787,
+      "computed_tv": 0.5909760134735403,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD09",
+      "method": "type1_mamdani_reset",
+      "iae": 1.817,
+      "tv": 5.1306,
+      "tail": 96,
+      "computed_iae": 1.816983021283257,
+      "computed_tv": 5.130606270322322,
+      "computed_tail": 96,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD09",
+      "method": "it2_mamdani_reset",
+      "iae": 1.9435,
+      "tv": 5.2953,
+      "tail": 91,
+      "computed_iae": 1.9435278216764382,
+      "computed_tv": 5.295270977305757,
+      "computed_tail": 91,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD10",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 1.0348,
+      "tv": 0.3804,
+      "tail": 100,
+      "computed_iae": 1.034793323938146,
+      "computed_tv": 0.3803653411407086,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD10",
+      "method": "type1_mamdani_reset",
+      "iae": 1.0033,
+      "tv": 5.7758,
+      "tail": 100,
+      "computed_iae": 1.0032873432632623,
+      "computed_tv": 5.775817320550792,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD10",
+      "method": "it2_mamdani_reset",
+      "iae": 0.9281,
+      "tv": 5.8128,
+      "tail": 100,
+      "computed_iae": 0.9280543147388252,
+      "computed_tv": 5.812787384211414,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD11",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 0.7694,
+      "tv": 0.2503,
+      "tail": 100,
+      "computed_iae": 0.7694272760511253,
+      "computed_tv": 0.25026661462270117,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD11",
+      "method": "type1_mamdani_reset",
+      "iae": 1.1332,
+      "tv": 5.2026,
+      "tail": 100,
+      "computed_iae": 1.1332304394915076,
+      "computed_tv": 5.202632922527855,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD11",
+      "method": "it2_mamdani_reset",
+      "iae": 1.2185,
+      "tv": 5.434,
+      "tail": 100,
+      "computed_iae": 1.2185128226649014,
+      "computed_tv": 5.434001853378527,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD12",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 0.9987,
+      "tv": 0.366,
+      "tail": 100,
+      "computed_iae": 0.9986820202648792,
+      "computed_tv": 0.3659898113717886,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD12",
+      "method": "type1_mamdani_reset",
+      "iae": 1.5083,
+      "tv": 5.4932,
+      "tail": 100,
+      "computed_iae": 1.5083385034249923,
+      "computed_tv": 5.493196631982431,
+      "computed_tail": 100,
+      "matches": true
+    },
+    {
+      "case_id": "MAMD12",
+      "method": "it2_mamdani_reset",
+      "iae": 1.579,
+      "tv": 5.4508,
+      "tail": 94,
+      "computed_iae": 1.579000098653328,
+      "computed_tv": 5.450776656092268,
+      "computed_tail": 94,
+      "matches": true
+    }
+  ],
+  "table6_block_A": [
+    {
+      "article": {
+        "contrast": "Скидання: D1 проти D0",
+        "iae": [
+          -11.2,
+          -13.08,
+          -5.29
+        ],
+        "tv": [
+          -8.91,
+          -13.37,
+          -2.84
+        ]
+      },
+      "computed": {
+        "iae": [
+          -11.198941517033234,
+          -13.07699453805018,
+          -5.288665658851471
+        ],
+        "tv": [
+          -8.906037879940742,
+          -13.37282625401306,
+          -2.8398926095765162
+        ]
+      },
+      "matches": true
+    },
+    {
+      "article": {
+        "contrast": "Скидання: S1 проти S0",
+        "iae": [
+          -6.37,
+          -12.94,
+          -0.31
+        ],
+        "tv": [
+          -1.64,
+          -20.84,
+          5.63
+        ]
+      },
+      "computed": {
+        "iae": [
+          -6.372195615395837,
+          -12.93978348725508,
+          -0.31083166557360764
+        ],
+        "tv": [
+          -1.6429810316355986,
+          -20.844470205824123,
+          5.634664089969787
+        ]
+      },
+      "matches": true
+    },
+    {
+      "article": {
+        "contrast": "Динаміка: D0 проти S0",
+        "iae": [
+          12.45,
+          7.22,
+          19.49
+        ],
+        "tv": [
+          -60.0,
+          -75.98,
+          -37.93
+        ]
+      },
+      "computed": {
+        "iae": [
+          12.453546468401255,
+          7.223194843604519,
+          19.48799835249668
+        ],
+        "tv": [
+          -60.004399852307635,
+          -75.97500537308277,
+          -37.934313201713515
+        ]
+      },
+      "matches": true
+    },
+    {
+      "article": {
+        "contrast": "Динаміка: D1 проти S1",
+        "iae": [
+          8.72,
+          2.26,
+          14.52
+        ],
+        "tv": [
+          -63.57,
+          -78.77,
+          -38.58
+        ]
+      },
+      "computed": {
+        "iae": [
+          8.716181733352125,
+          2.2616375596750338,
+          14.519375451185912
+        ],
+        "tv": [
+          -63.569763116481504,
+          -78.76701736146457,
+          -38.57710482496639
+        ]
+      },
+      "matches": true
+    }
+  ],
+  "initial_calibration": {
+    "type1_mamdani_reset": {
+      "grid": {
+        "0.25": {
+          "eligible": false,
+          "tail100_counts": [
+            100,
+            100,
+            96
+          ],
+          "median_iae": 1.82429481289672,
+          "median_tv": 5.232158868520656
+        },
+        "0.5": {
+          "eligible": false,
+          "tail100_counts": [
+            100,
+            78,
+            42
+          ],
+          "median_iae": 2.166339443390065,
+          "median_tv": 6.472064835903858
+        },
+        "1.0": {
+          "eligible": false,
+          "tail100_counts": [
+            88,
+            56,
+            32
+          ],
+          "median_iae": 3.2971577326783987,
+          "median_tv": 6.741516244841205
+        }
+      },
+      "eligible_gains": [],
+      "matches_article_no_eligible_gain": true
+    },
+    "it2_mamdani_reset": {
+      "grid": {
+        "0.25": {
+          "eligible": false,
+          "tail100_counts": [
+            100,
+            100,
+            95
+          ],
+          "median_iae": 1.8875086006536048,
+          "median_tv": 5.36337536017244
+        },
+        "0.5": {
+          "eligible": false,
+          "tail100_counts": [
+            100,
+            74,
+            44
+          ],
+          "median_iae": 2.261976862407429,
+          "median_tv": 6.469426422950318
+        },
+        "1.0": {
+          "eligible": false,
+          "tail100_counts": [
+            100,
+            57,
+            33
+          ],
+          "median_iae": 3.327815505543931,
+          "median_tv": 6.728464014282941
+        }
+      },
+      "eligible_gains": [],
+      "matches_article_no_eligible_gain": true
+    }
+  },
+  "pfc_all_12_tail_bands_satisfied": true,
+  "missing_series": [
+    {
+      "id": "extended_gamma_and_retuned_comparison",
+      "article_location": "Table 4 block B; extended gamma grid in Sections 2.5 and 3.2",
+      "status": "missing_original_files",
+      "note": "No source code, frozen protocol or raw data for the added gamma values 0.0625/0.125 and the retuned Mamdani comparison were supplied."
+    },
+    {
+      "id": "pfc_gamma_sensitivity",
+      "article_location": "Sections 2.5 and 3.2: PFC gamma 0.125/0.25/0.5",
+      "status": "missing_original_files",
+      "note": "The six additional PFC trajectories and the sensitivity-study protocol were not supplied."
+    },
+    {
+      "id": "measured_rate_mamdani_comparison",
+      "article_location": "Sections 2.5 and 3.2: three controllers with causal estimated rate",
+      "status": "missing_original_files",
+      "note": "The 12 additional Mamdani trajectories are missing. The available 12-row PFC-versus-stationary reference is a different study and is labeled separately."
+    },
+    {
+      "id": "temporal_readiness_ablation",
+      "article_location": "Table 6 block B; abstract reductions 77.43% / 68.76%",
+      "status": "missing_original_files",
+      "note": "No original readiness-factorial protocol, implementation or 36 new trajectories were supplied. The reset factorial in Table 6 block A cannot substitute for this study."
+    }
+  ],
+  "interpretation": "Available evidence verified; missing series are not validated or reconstructed."
+}

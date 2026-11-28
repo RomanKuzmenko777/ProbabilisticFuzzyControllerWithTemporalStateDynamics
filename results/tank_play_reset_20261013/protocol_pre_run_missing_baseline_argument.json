@@ -1,0 +1,237 @@
+{
+  "checkpoint_policy": "Exactly one unique ok 600-step row per case/arm; validate all row traces and frozen source hashes before resume/report.",
+  "config": {
+    "arms": [
+      "full_dynamic_v1_play_reset",
+      "conditional_steady_beta_0.25_play_reset"
+    ],
+    "baseline_inputs": {
+      "conditional_protocol_path": "results/tank_conditional_steady_channel_20261013/protocol_frozen.json",
+      "conditional_raw_path": "results/tank_conditional_steady_channel_20261013/raw_traces.jsonl",
+      "conditional_report_path": "results/tank_conditional_steady_channel_20261013/report.json",
+      "v1_protocol_path": "results/tank_49rule_two_stage_20261013/calibration/protocol_frozen.json",
+      "v1_raw_path": "results/tank_49rule_two_stage_20261013/calibration/raw_traces.jsonl",
+      "v1_report_path": "results/tank_49rule_two_stage_20261013/calibration/report.json"
+    },
+    "cases": [
+      {
+        "case_id": "CAL1",
+        "control_delay_steps": 5,
+        "external_flow": 0.08,
+        "initial_state": 0.35,
+        "seed": 2026101351,
+        "sensor_noise_std": 0.0
+      },
+      {
+        "case_id": "CAL2",
+        "control_delay_steps": 7,
+        "external_flow": -0.06,
+        "initial_state": 0.65,
+        "seed": 2026101352,
+        "sensor_noise_std": 0.01
+      },
+      {
+        "case_id": "CAL3",
+        "control_delay_steps": 9,
+        "external_flow": 0.12,
+        "initial_state": 0.85,
+        "seed": 2026101353,
+        "sensor_noise_std": 0.015
+      }
+    ],
+    "invariants": {
+      "physical_steps_per_run": 600,
+      "play_operator_calls_per_physical_step": 1,
+      "roster_rows": 6,
+      "unchanged": [
+        "49-rule profile",
+        "original dynamic bank m=1 update each physical step",
+        "same-current-mu stationary selector only in conditional arm",
+        "same source terms and aggregation/readiness",
+        "single original alpha=.75 play per physical step",
+        "feedforward and downstream conditioner",
+        "plant/noise/sample-clock"
+      ]
+    },
+    "metrics": {
+      "comparisons": "Compare each new arm with its same-case saved no-reset baseline; report conditional-reset versus v1-reset and the descriptive 2x2 difference-in-differences without causal shared-input claims.",
+      "primary": [
+        "whole_horizon_true_state_iae",
+        "whole_horizon_normalized_command_tv",
+        "maximum_executed_final_normalized_command_step_jump"
+      ],
+      "screening_vs_original_v1": "Each of the three conditional reset cases must individually show IAE reduction>=10%, final normalized TV increase<=10%, finite, zero latent out-of-range updates, and all last 100 states within target +/-0.05; all three must pass for the small-domain screen.",
+      "state_bias": "Report terminal signed x[599]-target and tail100 mean signed state bias separately.",
+      "tv": "Whole-horizon TV is 599 increments k=1..599; no startup jump. Report initial 0-to-first output jump as a separate sensitivity."
+    },
+    "model": {
+      "conditioner": {
+        "command_limits_controller_units": [
+          -85.0,
+          85.0
+        ],
+        "rate_limit_controller_units_per_second": 10.0
+      },
+      "correction_gain": 0.25,
+      "dt_seconds": 0.1,
+      "effectiveness_loss": 0.0,
+      "error_delay_steps": 2,
+      "external_flow_event_steps": [
+        120,
+        240
+      ],
+      "gain": 1.0,
+      "nominal_feedforward_normalized": 0.08217283950617285,
+      "plant_noise": "Reuse the original 600-step CAL sensor innovation streams and original ScreeningPlant.step through the saved two-stage runner's LongHorizonTank adapter.",
+      "play": {
+        "alpha": 0.75,
+        "deadband_controller_units": 1.5
+      },
+      "requested_target_clip_controller_units": [
+        0.0,
+        85.0
+      ],
+      "reset_rule": "At each physical step, before exactly one existing play update: if observed_e*previous_saved_play<0 AND observed_e*q_before_play>=0 then use previous_play=0; otherwise use previous_saved_play. No epsilon or added threshold.",
+      "selection_rule": "Conditional arm uses the unchanged beta=.25 iff observed_e*(q_steady-q_dynamic)>0 selector, otherwise beta=0, including equality.",
+      "steps": 600,
+      "target": 0.65
+    },
+    "provenance_paths": [
+      "config/tank_play_reset_20261013.json",
+      "config/tank_conditional_steady_channel_20261013.json",
+      "config/tank_parallel_steady_channel_20261013.json",
+      "config/tank_49rule_two_stage_20261013.json",
+      "config/r24_simulation.json",
+      "config/source_derived_profiles.json",
+      "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis",
+      "source_materials/RobotSimulationUpdatedRulesV14.fis",
+      "src/experiments/tank_play_reset.py",
+      "src/experiments/tank_conditional_steady_channel.py",
+      "src/experiments/tank_parallel_steady_channel.py",
+      "src/experiments/tank_49rule_two_stage.py",
+      "src/experiments/tank_49rule_candidate.py",
+      "src/experiments/tank_completion.py",
+      "src/experiments/r29f_fast_search.py",
+      "src/experiments/mean_field_pfc.py",
+      "src/experiments/wave12_fuzzy.py",
+      "src/fuzzy/source_fis.py",
+      "src/fuzzy/mamdani.py",
+      "src/fuzzy/membership.py",
+      "src/simulation/r24_core.py",
+      "src/stochastic/source_virtual_actuator.py",
+      "results/tank_49rule_two_stage_20261013/calibration/protocol_frozen.json",
+      "results/tank_49rule_two_stage_20261013/calibration/report.json",
+      "results/tank_49rule_two_stage_20261013/calibration/raw_traces.jsonl",
+      "results/tank_conditional_steady_channel_20261013/protocol_frozen.json",
+      "results/tank_conditional_steady_channel_20261013/report.json",
+      "results/tank_conditional_steady_channel_20261013/raw_traces.jsonl"
+    ],
+    "purpose": "Offline-frozen two-arm CAL1-CAL3 diagnostic of a strict pre-play state reset guard; no tuning or confirmation cases.",
+    "schema": "tank-play-reset-v1",
+    "scope": "Exactly six new CAL trajectories. Three saved v1 and three saved conditional no-reset trajectories are read-only references. No confirmation data, retuning, or modifications to old sources/results.",
+    "study_id": "calibration_play_state_reset_diagnostic"
+  },
+  "config_sha256": "3272a9f4362da92f33acb8d2ad3ed6f3ededb9b7b080327f41913adba87f0041",
+  "provenance": {
+    "config/r24_simulation.json": "b111e09074685b96619190b9129011bd83c0aa24f858d54084000e0a171aa5c7",
+    "config/source_derived_profiles.json": "9577f4dc19a66fb86df868335b484e5b9be260bf3025e1358127121aee4801b2",
+    "config/tank_49rule_two_stage_20261013.json": "72a0dffb0a18ccaa844cf41c9b1b3dcc758fe3a3df68cba2a8715db769b60285",
+    "config/tank_conditional_steady_channel_20261013.json": "a5067c30c5c45b939de760b84ca63566e2c5e7aa80b6539471a9e25b7a1add38",
+    "config/tank_parallel_steady_channel_20261013.json": "69edbd5eb63da7d8de1e064dfc663d4cde1984fa75cbe0427262670fe1aa1b7d",
+    "config/tank_play_reset_20261013.json": "3272a9f4362da92f33acb8d2ad3ed6f3ededb9b7b080327f41913adba87f0041",
+    "results/tank_49rule_two_stage_20261013/calibration/protocol_frozen.json": "8ec48658cfa562e51cccb0a21b1432f2385a075e1a78e227ba1b362ba4093b50",
+    "results/tank_49rule_two_stage_20261013/calibration/raw_traces.jsonl": "9489726e8e965a9285bc2cf66e8a45d2e4a912853408b27c055d183184472e84",
+    "results/tank_49rule_two_stage_20261013/calibration/report.json": "0e435b3eaf5fcee5fdaec65139ec898d4ddb622ceb450772ada098a113c933e1",
+    "results/tank_conditional_steady_channel_20261013/protocol_frozen.json": "b8d67a47ded68de23af6f88111f7371034754b9d2e1a0763e43f5174a95fa627",
+    "results/tank_conditional_steady_channel_20261013/raw_traces.jsonl": "c8143194cb29bc82a538359337c32c2ffcb67c1b56bd9419c3fc0987bac3e290",
+    "results/tank_conditional_steady_channel_20261013/report.json": "92dca698227ee974d190a1f3975fd7a2256b0fd6c23714eccb366b30de722ae0",
+    "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis": "820add0eef94ab8b53853fc858cd5b3fa6febc7b7cb32de8f4a7d3517c3bd357",
+    "source_materials/RobotSimulationUpdatedRulesV14.fis": "989ae6b356a589d869dd4b38141da9496eecc7d6be10c060df94db57748c90dc",
+    "src/experiments/mean_field_pfc.py": "b545204523df638710951fb706640a78dcf48f62966509e0ad95a313f4ff4f55",
+    "src/experiments/r29f_fast_search.py": "c6fe7a5c3926a682a5c32b8e4ddd3003d0dbb01cce4211369d47f2b1b5b6371f",
+    "src/experiments/tank_49rule_candidate.py": "7ed42b74e5c15f7f92e8035cccaafd0805cdbebf7017a6498d91141d7d5b5979",
+    "src/experiments/tank_49rule_two_stage.py": "b7ec094c0094fe031c92174b40b70b4245da37cd7dac8ef446c7984cacce6497",
+    "src/experiments/tank_completion.py": "e00a943ddf3e37e34086cb245f7474438459b41b454cec5ff961b0061c1d8977",
+    "src/experiments/tank_conditional_steady_channel.py": "d0999bb986ce9bfe4eca8b0b7c459d3c577efa290432634294c8c72c79b5d106",
+    "src/experiments/tank_parallel_steady_channel.py": "adf2a357063947004d080e2f7f183061b4750496a55fb9407800a0d84eb3cfda",
+    "src/experiments/tank_play_reset.py": "e64941eaab43a5203e00fbf44f98527399c6d513e6e2f535e021a2cd0b7e98b4",
+    "src/experiments/wave12_fuzzy.py": "254e7f2d88b0b37eaf7c2d366ba450991d2558f6d2259ca15353d661030069d6",
+    "src/fuzzy/mamdani.py": "7b0cb498c892112f07503bebfa95316a6027eedda13c078a27af43ae28443f95",
+    "src/fuzzy/membership.py": "02d0f6c6b45323bb24dbf55735e563d44f58c612bdd9d2c6f98a8e27d60d705f",
+    "src/fuzzy/source_fis.py": "5d1ab5d0fccce3bca5a977b2999bc8fb8b80e7ef084ccb73fb66eb944d02a777",
+    "src/simulation/r24_core.py": "b810fd95fe02cc3fad769a3f5d222a905e7870af3ab3e68cc1289259c7509049",
+    "src/stochastic/source_virtual_actuator.py": "7e0b04cafc8d3304d52473fcc4951a9b6c5acc1e1d11244213628c2e4712ec55"
+  },
+  "provenance_sha256": "8d2ad5c8a25e1c7d0b0af03e7a28834a1e53462d6792772bfb58315e99bf63a0",
+  "python": "3.8.5",
+  "roster": [
+    {
+      "arm": "full_dynamic_v1_play_reset",
+      "case": {
+        "case_id": "CAL1",
+        "control_delay_steps": 5,
+        "external_flow": 0.08,
+        "initial_state": 0.35,
+        "seed": 2026101351,
+        "sensor_noise_std": 0.0
+      }
+    },
+    {
+      "arm": "conditional_steady_beta_0.25_play_reset",
+      "case": {
+        "case_id": "CAL1",
+        "control_delay_steps": 5,
+        "external_flow": 0.08,
+        "initial_state": 0.35,
+        "seed": 2026101351,
+        "sensor_noise_std": 0.0
+      }
+    },
+    {
+      "arm": "full_dynamic_v1_play_reset",
+      "case": {
+        "case_id": "CAL2",
+        "control_delay_steps": 7,
+        "external_flow": -0.06,
+        "initial_state": 0.65,
+        "seed": 2026101352,
+        "sensor_noise_std": 0.01
+      }
+    },
+    {
+      "arm": "conditional_steady_beta_0.25_play_reset",
+      "case": {
+        "case_id": "CAL2",
+        "control_delay_steps": 7,
+        "external_flow": -0.06,
+        "initial_state": 0.65,
+        "seed": 2026101352,
+        "sensor_noise_std": 0.01
+      }
+    },
+    {
+      "arm": "full_dynamic_v1_play_reset",
+      "case": {
+        "case_id": "CAL3",
+        "control_delay_steps": 9,
+        "external_flow": 0.12,
+        "initial_state": 0.85,
+        "seed": 2026101353,
+        "sensor_noise_std": 0.015
+      }
+    },
+    {
+      "arm": "conditional_steady_beta_0.25_play_reset",
+      "case": {
+        "case_id": "CAL3",
+        "control_delay_steps": 9,
+        "external_flow": 0.12,
+        "initial_state": 0.85,
+        "seed": 2026101353,
+        "sensor_noise_std": 0.015
+      }
+    }
+  ],
+  "run_count": 6,
+  "schema": "tank-play-reset-protocol-v1"
+}

@@ -1,0 +1,996 @@
+{
+  "audit": "PASS",
+  "audit_helper_sha256": "228721fdbcc7c2bc86208c60ce0f66e18ad32c93c4741797ab4dae8fe4a9ccfb",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 2026101498,
+  "bootstrap_shared_case_indices_sha256": "9a1e1a8778baae51ea3d3e6c5b57e141db31b6637f07d697297c3c15c393902c",
+  "bootstrap_zero_based_order_statistics": [
+    250,
+    9750
+  ],
+  "checked_IT2_KM_endpoints": 14400,
+  "checked_PFC_bank_vectors": 50400,
+  "checked_source_rule_firings": 705600,
+  "files_sha256": {
+    "config_frozen.json": "23ba05d207bb9660c344df426d5e96fa73b5935cf625a158bdafd38e2ec913ec",
+    "metrics.csv": "405f33cb5bf6ef6b3c2276a565e65d5a87d3f625d88e97b1b791db0e179225fc",
+    "paired_effects.csv": "903802bda8e00458e59b2828d8ac0671c1b729fc26e92e634e8ec04f56b7cad3",
+    "protocol_frozen.json": "3b4313d3ec886015d4bc9b121db3bf8a5c648295447dfbf587be6fa586a98325",
+    "raw_traces.jsonl": "3e34d2f01ed9650a916aab0d4c17f7283b621e8347eeafe0fdaa8c676249cfcf",
+    "report.json": "5bab7d3b02d12856e1e726b0c7efd456955626264b22c7debf3a7b9376e4c82b"
+  },
+  "historical_file_count": 854,
+  "historical_files_preserved": true,
+  "independent_effects": {
+    "it2_mamdani_reset": {
+      "post_event_true_state_iae": {
+        "bootstrap_95pct_median_absolute_effect": [
+          -0.6884835535800495,
+          -0.3963567902462917
+        ],
+        "bootstrap_95pct_median_relative_effect": [
+          -0.8832875013543283,
+          -0.7794021672555904
+        ],
+        "case_absolute_effects": [
+          -0.3778947116873425,
+          -0.5052729531692824,
+          -0.7533891531515109,
+          -0.2429469861048948,
+          -0.6117022798553182,
+          -0.6844585927202309,
+          -0.41481886880524094,
+          -0.45569353310957383,
+          -0.8931122485933229,
+          -0.274413448320674,
+          -0.49841965471028327,
+          -0.6925085144398682
+        ],
+        "case_relative_effects": [
+          -0.8065739995623683,
+          -0.8802620520680836,
+          -0.8413022264712344,
+          -0.6445250633737151,
+          -0.886312950640573,
+          -0.8048199298794835,
+          -0.9371628273501036,
+          -0.7645750684705505,
+          -0.9196921176675048,
+          -0.7055824680991336,
+          -0.7942292660406305,
+          -0.8730309123989909
+        ],
+        "median_paired_absolute_effect": -0.5018463039397829,
+        "median_paired_relative_effect": -0.8239381130168013
+      },
+      "whole_horizon_normalized_command_tv": {
+        "bootstrap_95pct_median_absolute_effect": [
+          -5.1658291381216515,
+          -4.711167217926656
+        ],
+        "bootstrap_95pct_median_relative_effect": [
+          -0.9345896649281413,
+          -0.8956865163563676
+        ],
+        "case_absolute_effects": [
+          -5.067188460035812,
+          -5.147923037487476,
+          -4.352327959354396,
+          -4.992372447329646,
+          -4.718039472021096,
+          -4.6196577424745255,
+          -5.03534472468198,
+          -5.209300010134931,
+          -4.704294963832217,
+          -5.432422043070705,
+          -5.183735238755826,
+          -5.08478684472048
+        ],
+        "case_relative_effects": [
+          -0.9226079058070756,
+          -0.9301176114403054,
+          -0.902977522078118,
+          -0.9157470433941087,
+          -0.8784126710005279,
+          -0.8580680734358169,
+          -0.9346152930180956,
+          -0.9367218322618808,
+          -0.8883955106346173,
+          -0.9345640368381871,
+          -0.9539443265984349,
+          -0.9328554746482365
+        ],
+        "median_paired_absolute_effect": -5.051266592358896,
+        "median_paired_relative_effect": -0.9263627586236904
+      },
+      "whole_horizon_true_state_iae": {
+        "bootstrap_95pct_median_absolute_effect": [
+          -0.6252163520020868,
+          -0.138263054605113
+        ],
+        "bootstrap_95pct_median_relative_effect": [
+          -0.3605306131641558,
+          -0.061244390331318066
+        ],
+        "case_absolute_effects": [
+          0.036242904991994784,
+          -0.1576243260074386,
+          -0.6701146256157249,
+          -0.11890178320278744,
+          -0.5141723914186325,
+          -0.8265321081170278,
+          -0.24037098332618356,
+          -0.4351414565774163,
+          -0.9316627279087595,
+          0.10673900919932078,
+          -0.4490855466137761,
+          -0.5803180783884487
+        ],
+        "case_relative_effects": [
+          0.017010166639462417,
+          -0.0626523348815876,
+          -0.22886494446317573,
+          -0.05983644578104853,
+          -0.2791990062081956,
+          -0.35353871706223805,
+          -0.19349216830638244,
+          -0.2675362142317662,
+          -0.4793668078829613,
+          0.1150137524325389,
+          -0.36855217135230545,
+          -0.36752250926607355
+        ],
+        "median_paired_absolute_effect": -0.4421135015955962,
+        "median_paired_relative_effect": -0.24820057934747097
+      }
+    },
+    "type1_mamdani_reset": {
+      "post_event_true_state_iae": {
+        "bootstrap_95pct_median_absolute_effect": [
+          -0.655209047414603,
+          -0.3179984078915235
+        ],
+        "bootstrap_95pct_median_relative_effect": [
+          -0.8689197951270713,
+          -0.7528548571683156
+        ],
+        "case_absolute_effects": [
+          -0.30389846817772276,
+          -0.44897836881963754,
+          -0.7107005387838772,
+          -0.2687170087162646,
+          -0.5278848073266393,
+          -0.6777204864416904,
+          -0.3177328198612932,
+          -0.33911193405270545,
+          -0.8018268096600142,
+          -0.3182639959217538,
+          -0.44550412190933963,
+          -0.6326976083875155
+        ],
+        "case_relative_effects": [
+          -0.7702951762919569,
+          -0.8672419825338428,
+          -0.8333584305108767,
+          -0.6672724670156013,
+          -0.8705976077202999,
+          -0.8032611690437739,
+          -0.9195078634661777,
+          -0.7073271481888056,
+          -0.9113597399588595,
+          -0.7354145380446743,
+          -0.7752807989611047,
+          -0.8626763893463656
+        ],
+        "median_paired_absolute_effect": -0.4472412453644886,
+        "median_paired_relative_effect": -0.8183097997773252
+      },
+      "whole_horizon_normalized_command_tv": {
+        "bootstrap_95pct_median_absolute_effect": [
+          -5.058922429788456,
+          -4.507249870317141
+        ],
+        "bootstrap_95pct_median_relative_effect": [
+          -0.9335539743081811,
+          -0.8924160552310763
+        ],
+        "case_absolute_effects": [
+          -4.667512678585377,
+          -5.0577254208933775,
+          -4.2096774910126635,
+          -5.060119438683535,
+          -4.327767432303742,
+          -4.4748694837855005,
+          -4.723997686485406,
+          -4.958551144804669,
+          -4.539630256848782,
+          -5.395451979410083,
+          -4.952366307905154,
+          -5.127206820610643
+        ],
+        "case_relative_effects": [
+          -0.9165340076040208,
+          -0.9289598888267242,
+          -0.9000185002056033,
+          -0.9167811851802194,
+          -0.8688857076298117,
+          -0.854145555345012,
+          -0.9306049952217331,
+          -0.933733965467994,
+          -0.8848136102565491,
+          -0.9341451919216107,
+          -0.9518961613572573,
+          -0.9333739831483683
+        ],
+        "median_paired_absolute_effect": -4.83818199719528,
+        "median_paired_relative_effect": -0.9228705370034718
+      },
+      "whole_horizon_true_state_iae": {
+        "bootstrap_95pct_median_absolute_effect": [
+          -0.5671406747823758,
+          -0.12918746922919422
+        ],
+        "bootstrap_95pct_median_relative_effect": [
+          -0.32946229006929373,
+          -0.05924234614034913
+        ],
+        "case_absolute_effects": [
+          0.12409005454563538,
+          -0.1051579914068248,
+          -0.6246248664046385,
+          -0.15321694705156363,
+          -0.4661229170562291,
+          -0.8287519922134623,
+          -0.15334336451740005,
+          -0.305258316663515,
+          -0.8051179275155782,
+          0.03150598067488364,
+          -0.3638031634403823,
+          -0.5096564831601131
+        ],
+        "case_relative_effects": [
+          0.0607446595852741,
+          -0.042688309886639686,
+          -0.2166953950828088,
+          -0.07579638239405857,
+          -0.2598886255701228,
+          -0.3541519675370637,
+          -0.1327360910326682,
+          -0.20396873008452562,
+          -0.44310701755867704,
+          0.03140274905931558,
+          -0.3210319373380269,
+          -0.33789264280056064
+        ],
+        "median_paired_absolute_effect": -0.33453074005194866,
+        "median_paired_relative_effect": -0.2103320625836672
+      }
+    }
+  },
+  "independent_gates": {
+    "it2_mamdani_reset": {
+      "both_metric_gates_pass": true,
+      "iae_gate_pass": true,
+      "overall_gate_pass": true,
+      "pfc_physical_gate_pass": true,
+      "rival_physical_gate_is_not_a_pfc_gate": true,
+      "tv_gate_pass": true
+    },
+    "type1_mamdani_reset": {
+      "both_metric_gates_pass": true,
+      "iae_gate_pass": true,
+      "overall_gate_pass": true,
+      "pfc_physical_gate_pass": true,
+      "rival_physical_gate_is_not_a_pfc_gate": true,
+      "tv_gate_pass": true
+    }
+  },
+  "independent_preflight_sha256": "c4712f6ea9c1722d7616f5cc134ec7262aec6e3c18f32b5fddc43742b7aef289",
+  "interpretation": "Revised criterion frozen post-CAL and pre-holdout; fixed gamma .25. Specific implementations/cases with ideal current rate oracle; no universal superiority or practical observability claim.",
+  "new_saved_physical_rows": 36,
+  "new_saved_steps": 21600,
+  "novelty": {
+    "case_descriptors_checked": 525,
+    "exclusions": "Only own new study and explicit old proposed confirmation metadata; all historical physical rows scanned.",
+    "historical_physical_checkpoint_files": 17,
+    "historical_physical_rows": 405,
+    "metadata_files": 47,
+    "seeds_and_full_descriptors_disjoint": true
+  },
+  "overall_both_rivals_pass": true,
+  "paired_outcome_counts": {
+    "it2_mamdani_reset": {
+      "exact_tie": 0,
+      "partial_tie": 0,
+      "strict_both_better": 10,
+      "strict_both_worse": 0,
+      "tradeoff": 2
+    },
+    "type1_mamdani_reset": {
+      "exact_tie": 0,
+      "partial_tie": 0,
+      "strict_both_better": 10,
+      "strict_both_worse": 0,
+      "tradeoff": 2
+    }
+  },
+  "per_method": {
+    "full_dynamic_v1_play_reset": {
+      "admissible_case_count": 12,
+      "physical_failures": []
+    },
+    "it2_mamdani_reset": {
+      "admissible_case_count": 9,
+      "physical_failures": [
+        {
+          "admissibility": {
+            "admissible": false,
+            "finite": true,
+            "tail100_all_in_band": false,
+            "zero_latent_out_of_range_updates": true,
+            "zero_plant_clips": true
+          },
+          "case_id": "MAMD03"
+        },
+        {
+          "admissibility": {
+            "admissible": false,
+            "finite": true,
+            "tail100_all_in_band": false,
+            "zero_latent_out_of_range_updates": true,
+            "zero_plant_clips": true
+          },
+          "case_id": "MAMD09"
+        },
+        {
+          "admissibility": {
+            "admissible": false,
+            "finite": true,
+            "tail100_all_in_band": false,
+            "zero_latent_out_of_range_updates": true,
+            "zero_plant_clips": true
+          },
+          "case_id": "MAMD12"
+        }
+      ]
+    },
+    "type1_mamdani_reset": {
+      "admissible_case_count": 10,
+      "physical_failures": [
+        {
+          "admissibility": {
+            "admissible": false,
+            "finite": true,
+            "tail100_all_in_band": false,
+            "zero_latent_out_of_range_updates": true,
+            "zero_plant_clips": true
+          },
+          "case_id": "MAMD03"
+        },
+        {
+          "admissibility": {
+            "admissible": false,
+            "finite": true,
+            "tail100_all_in_band": false,
+            "zero_latent_out_of_range_updates": true,
+            "zero_plant_clips": true
+          },
+          "case_id": "MAMD09"
+        }
+      ]
+    }
+  },
+  "physical_simulations_by_reviewer": 0,
+  "row_evidence": [
+    {
+      "arm": "full_dynamic_v1_play_reset",
+      "case_id": "MAMD01",
+      "checked_bank_vectors": 4200,
+      "checked_steps": 600,
+      "dynamic_max_mass_sum_error": 2.7755575615628914e-15,
+      "final_jump": 0.011764705882352955,
+      "kind": "new",
+      "postplay_jump_controller_units": 41.53445980025026,
+      "raw_jump_exceeds_final_jump": true,
+      "raw_normalized_jump": 0.12216017588308897,
+      "reset_steps_rate_limited": 0,
+      "stationary_max_piP_residual": 0.0
+    },
+    {
+      "case_id": "MAMD01",
+      "checked_IT2_KM_endpoints": 0,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.4678383154571403,
+        "maximum_unbounded_normalized_request_step_jump": 0.0735544337632742,
+        "pre_play_normalized_request_tv": 9.55724890419981,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.011764705882352941,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 57.402410111276794
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 25
+    },
+    {
+      "case_id": "MAMD01",
+      "checked_IT2_KM_endpoints": 1200,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.4678383154571403,
+        "maximum_unbounded_normalized_request_step_jump": 0.08114892718566624,
+        "pre_play_normalized_request_tv": 8.75630322327366,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.011764705882352941,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 56.025963414454466
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 17
+    },
+    {
+      "arm": "full_dynamic_v1_play_reset",
+      "case_id": "MAMD02",
+      "checked_bank_vectors": 4200,
+      "checked_steps": 600,
+      "dynamic_max_mass_sum_error": 2.4424906541753444e-15,
+      "final_jump": 0.011764705882352955,
+      "kind": "new",
+      "postplay_jump_controller_units": 40.695476454105695,
+      "raw_jump_exceeds_final_jump": true,
+      "raw_normalized_jump": 0.11969257780619322,
+      "reset_steps_rate_limited": 0,
+      "stationary_max_piP_residual": 0.0
+    },
+    {
+      "case_id": "MAMD02",
+      "checked_IT2_KM_endpoints": 0,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.4938895272943574,
+        "maximum_unbounded_normalized_request_step_jump": 0.07922473485369975,
+        "pre_play_normalized_request_tv": 13.634070010383518,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.011764705882352941,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 51.10196005674692
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 56
+    },
+    {
+      "case_id": "MAMD02",
+      "checked_IT2_KM_endpoints": 1200,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.4938895272943574,
+        "maximum_unbounded_normalized_request_step_jump": 0.07582673215731242,
+        "pre_play_normalized_request_tv": 13.087807245305198,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.011764705882352941,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 50.43421935867693
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 30
+    },
+    {
+      "arm": "full_dynamic_v1_play_reset",
+      "case_id": "MAMD03",
+      "checked_bank_vectors": 4200,
+      "checked_steps": 600,
+      "dynamic_max_mass_sum_error": 2.886579864025407e-15,
+      "final_jump": 0.011764705882352955,
+      "kind": "new",
+      "postplay_jump_controller_units": 41.74253203734465,
+      "raw_jump_exceeds_final_jump": true,
+      "raw_normalized_jump": 0.12277215305101369,
+      "reset_steps_rate_limited": 0,
+      "stationary_max_piP_residual": 0.0
+    },
+    {
+      "case_id": "MAMD03",
+      "checked_IT2_KM_endpoints": 0,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.5178498905916176,
+        "maximum_unbounded_normalized_request_step_jump": 0.06278224123964787,
+        "pre_play_normalized_request_tv": 7.464195270904902,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.011764705882352941,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 59.12257948041733
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [
+        "tail100_not_fully_in_band"
+      ],
+      "reset_steps_rate_limited": 6
+    },
+    {
+      "case_id": "MAMD03",
+      "checked_IT2_KM_endpoints": 1200,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.5178498905916176,
+        "maximum_unbounded_normalized_request_step_jump": 0.07883488683484347,
+        "pre_play_normalized_request_tv": 7.485001576645548,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.011764705882352941,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 56.62363304163519
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [
+        "tail100_not_fully_in_band"
+      ],
+      "reset_steps_rate_limited": 7
+    },
+    {
+      "arm": "full_dynamic_v1_play_reset",
+      "case_id": "MAMD04",
+      "checked_bank_vectors": 4200,
+      "checked_steps": 600,
+      "dynamic_max_mass_sum_error": 1.9984014443252818e-15,
+      "final_jump": 0.011764705882352955,
+      "kind": "new",
+      "postplay_jump_controller_units": 41.209689802777426,
+      "raw_jump_exceeds_final_jump": true,
+      "raw_normalized_jump": 0.1212049700081689,
+      "reset_steps_rate_limited": 0,
+      "stationary_max_piP_residual": 0.0
+    },
+    {
+      "case_id": "MAMD04",
+      "checked_IT2_KM_endpoints": 0,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.4678383154571403,
+        "maximum_unbounded_normalized_request_step_jump": 0.08502775929014883,
+        "pre_play_normalized_request_tv": 13.763336761964116,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.011764705882352941,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 54.849154616241265
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 78
+    },
+    {
+      "case_id": "MAMD04",
+      "checked_IT2_KM_endpoints": 1200,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.4678383154571403,
+        "maximum_unbounded_normalized_request_step_jump": 0.08505948004803868,
+        "pre_play_normalized_request_tv": 13.836255646565355,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.011764705882352941,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 54.52574574733316
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 63
+    },
+    {
+      "arm": "full_dynamic_v1_play_reset",
+      "case_id": "MAMD05",
+      "checked_bank_vectors": 4200,
+      "checked_steps": 600,
+      "dynamic_max_mass_sum_error": 1.7763568394002505e-15,
+      "final_jump": 0.011764705882352955,
+      "kind": "new",
+      "postplay_jump_controller_units": 63.125555555555536,
+      "raw_jump_exceeds_final_jump": true,
+      "raw_normalized_jump": 0.18566339869281037,
+      "reset_steps_rate_limited": 0,
+      "stationary_max_piP_residual": 0.0
+    },
+    {
+      "case_id": "MAMD05",
+      "checked_IT2_KM_endpoints": 0,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.25515039093320224,
+        "maximum_unbounded_normalized_request_step_jump": 0.1619239028944911,
+        "pre_play_normalized_request_tv": 8.2894954471887,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.011764705882352941,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 8.071428571428555
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 7
+    },
+    {
+      "case_id": "MAMD05",
+      "checked_IT2_KM_endpoints": 1200,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.25515039093320224,
+        "maximum_unbounded_normalized_request_step_jump": 0.15097892793324524,
+        "pre_play_normalized_request_tv": 8.76050436493966,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.011764705882352941,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 11.226535003855426
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 8
+    },
+    {
+      "arm": "full_dynamic_v1_play_reset",
+      "case_id": "MAMD06",
+      "checked_bank_vectors": 4200,
+      "checked_steps": 600,
+      "dynamic_max_mass_sum_error": 1.3322676295501878e-15,
+      "final_jump": 0.011764705882352955,
+      "kind": "new",
+      "postplay_jump_controller_units": 63.125555555555536,
+      "raw_jump_exceeds_final_jump": true,
+      "raw_normalized_jump": 0.18566339869281037,
+      "reset_steps_rate_limited": 0,
+      "stationary_max_piP_residual": 0.0
+    },
+    {
+      "case_id": "MAMD06",
+      "checked_IT2_KM_endpoints": 0,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.29225372864433075,
+        "maximum_unbounded_normalized_request_step_jump": 0.1619239028944911,
+        "pre_play_normalized_request_tv": 12.487233034875816,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.011764705882352941,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 8.071428571428555
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 29
+    },
+    {
+      "case_id": "MAMD06",
+      "checked_IT2_KM_endpoints": 1200,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.29225372864433075,
+        "maximum_unbounded_normalized_request_step_jump": 0.15165699457224044,
+        "pre_play_normalized_request_tv": 12.899543826897704,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.011764705882352941,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 10.995992346597054
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 43
+    },
+    {
+      "arm": "full_dynamic_v1_play_reset",
+      "case_id": "MAMD07",
+      "checked_bank_vectors": 4200,
+      "checked_steps": 600,
+      "dynamic_max_mass_sum_error": 1.9984014443252818e-15,
+      "final_jump": 0.011764705882352955,
+      "kind": "new",
+      "postplay_jump_controller_units": 63.125555555555536,
+      "raw_jump_exceeds_final_jump": true,
+      "raw_normalized_jump": 0.18566339869281037,
+      "reset_steps_rate_limited": 0,
+      "stationary_max_piP_residual": 0.0
+    },
+    {
+      "case_id": "MAMD07",
+      "checked_IT2_KM_endpoints": 0,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.21636431043436566,
+        "maximum_unbounded_normalized_request_step_jump": 0.1619239028944911,
+        "pre_play_normalized_request_tv": 10.875177070871759,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.011764705882352941,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 8.071428571428555
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 46
+    },
+    {
+      "case_id": "MAMD07",
+      "checked_IT2_KM_endpoints": 1200,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.21636431043436566,
+        "maximum_unbounded_normalized_request_step_jump": 0.15097892793324524,
+        "pre_play_normalized_request_tv": 9.222336159431032,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.011764705882352941,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 11.226535003855426
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 21
+    },
+    {
+      "arm": "full_dynamic_v1_play_reset",
+      "case_id": "MAMD08",
+      "checked_bank_vectors": 4200,
+      "checked_steps": 600,
+      "dynamic_max_mass_sum_error": 2.6645352591003757e-15,
+      "final_jump": 0.011764705882352955,
+      "kind": "new",
+      "postplay_jump_controller_units": 63.125555555555536,
+      "raw_jump_exceeds_final_jump": true,
+      "raw_normalized_jump": 0.18566339869281037,
+      "reset_steps_rate_limited": 0,
+      "stationary_max_piP_residual": 0.0
+    },
+    {
+      "case_id": "MAMD08",
+      "checked_IT2_KM_endpoints": 0,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.25515039093320224,
+        "maximum_unbounded_normalized_request_step_jump": 0.1619239028944911,
+        "pre_play_normalized_request_tv": 13.793878121950343,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.011764705882352941,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 8.071428571428555
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 67
+    },
+    {
+      "case_id": "MAMD08",
+      "checked_IT2_KM_endpoints": 1200,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.25515039093320224,
+        "maximum_unbounded_normalized_request_step_jump": 0.15097892793324524,
+        "pre_play_normalized_request_tv": 12.983659351874064,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.011764705882352941,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 11.226535003855426
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 50
+    },
+    {
+      "arm": "full_dynamic_v1_play_reset",
+      "case_id": "MAMD09",
+      "checked_bank_vectors": 4200,
+      "checked_steps": 600,
+      "dynamic_max_mass_sum_error": 1.7763568394002505e-15,
+      "final_jump": 0.011764705882352955,
+      "kind": "new",
+      "postplay_jump_controller_units": 17.98054810368491,
+      "raw_jump_exceeds_final_jump": true,
+      "raw_normalized_jump": 0.05288396501083799,
+      "reset_steps_rate_limited": 0,
+      "stationary_max_piP_residual": 0.0
+    },
+    {
+      "case_id": "MAMD09",
+      "checked_IT2_KM_endpoints": 0,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.15279095565679074,
+        "maximum_unbounded_normalized_request_step_jump": 0.10491103014973097,
+        "pre_play_normalized_request_tv": 8.390060577775408,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.0,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 30.109222800450233
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [
+        "tail100_not_fully_in_band"
+      ],
+      "reset_steps_rate_limited": 6
+    },
+    {
+      "case_id": "MAMD09",
+      "checked_IT2_KM_endpoints": 1200,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.15279095565679074,
+        "maximum_unbounded_normalized_request_step_jump": 0.12397995265551083,
+        "pre_play_normalized_request_tv": 7.889724290307804,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.0,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 32.140192588400254
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [
+        "tail100_not_fully_in_band"
+      ],
+      "reset_steps_rate_limited": 2
+    },
+    {
+      "arm": "full_dynamic_v1_play_reset",
+      "case_id": "MAMD10",
+      "checked_bank_vectors": 4200,
+      "checked_steps": 600,
+      "dynamic_max_mass_sum_error": 1.5543122344752192e-15,
+      "final_jump": 0.011764705882352941,
+      "kind": "new",
+      "postplay_jump_controller_units": 13.825394523021124,
+      "raw_jump_exceeds_final_jump": true,
+      "raw_normalized_jump": 0.04066292506770919,
+      "reset_steps_rate_limited": 0,
+      "stationary_max_piP_residual": 0.0
+    },
+    {
+      "case_id": "MAMD10",
+      "checked_IT2_KM_endpoints": 0,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.14102276755796017,
+        "maximum_unbounded_normalized_request_step_jump": 0.1037363060285659,
+        "pre_play_normalized_request_tv": 15.777841359794323,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.0,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 30.11581920903955
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 71
+    },
+    {
+      "case_id": "MAMD10",
+      "checked_IT2_KM_endpoints": 1200,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.14102276755796017,
+        "maximum_unbounded_normalized_request_step_jump": 0.12340849475509358,
+        "pre_play_normalized_request_tv": 15.729895717659296,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.0,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 32.121724825241884
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 74
+    },
+    {
+      "arm": "full_dynamic_v1_play_reset",
+      "case_id": "MAMD11",
+      "checked_bank_vectors": 4200,
+      "checked_steps": 600,
+      "dynamic_max_mass_sum_error": 2.4424906541753444e-15,
+      "final_jump": 0.011764705882352941,
+      "kind": "new",
+      "postplay_jump_controller_units": 5.591305897879442,
+      "raw_jump_exceeds_final_jump": true,
+      "raw_normalized_jump": 0.01644501734670424,
+      "reset_steps_rate_limited": 0,
+      "stationary_max_piP_residual": 0.0
+    },
+    {
+      "case_id": "MAMD11",
+      "checked_IT2_KM_endpoints": 0,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.14102276755796017,
+        "maximum_unbounded_normalized_request_step_jump": 0.08415320838062479,
+        "pre_play_normalized_request_tv": 9.227330851920556,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.0,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 30.112090849412425
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 17
+    },
+    {
+      "case_id": "MAMD11",
+      "checked_IT2_KM_endpoints": 1200,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.14102276755796017,
+        "maximum_unbounded_normalized_request_step_jump": 0.10913216982418392,
+        "pre_play_normalized_request_tv": 8.820254863294728,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.0,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 32.13926255345487
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 15
+    },
+    {
+      "arm": "full_dynamic_v1_play_reset",
+      "case_id": "MAMD12",
+      "checked_bank_vectors": 4200,
+      "checked_steps": 600,
+      "dynamic_max_mass_sum_error": 1.7763568394002505e-15,
+      "final_jump": 0.011764705882352955,
+      "kind": "new",
+      "postplay_jump_controller_units": 24.831465979475702,
+      "raw_jump_exceeds_final_jump": true,
+      "raw_normalized_jump": 0.07303372346904619,
+      "reset_steps_rate_limited": 0,
+      "stationary_max_piP_residual": 0.0
+    },
+    {
+      "case_id": "MAMD12",
+      "checked_IT2_KM_endpoints": 0,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.15279095565679074,
+        "maximum_unbounded_normalized_request_step_jump": 0.09583094126720976,
+        "pre_play_normalized_request_tv": 14.147469537027938,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.0,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 30.11581920903955
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [],
+      "reset_steps_rate_limited": 42
+    },
+    {
+      "case_id": "MAMD12",
+      "checked_IT2_KM_endpoints": 1200,
+      "checked_source_rule_firings": 29400,
+      "checked_steps": 600,
+      "extra_diagnostics": {
+        "maximum_applied_pump_command_step_jump": 0.011764705882352955,
+        "maximum_true_absolute_level_error": 0.15279095565679074,
+        "maximum_unbounded_normalized_request_step_jump": 0.11746501288962694,
+        "pre_play_normalized_request_tv": 13.579551839024765,
+        "startup_zero_to_first_final_command_jump_sensitivity": 0.0,
+        "startup_zero_to_first_post_play_jump_controller_units_sensitivity": 32.121724825241884
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "physical_failures": [
+        "tail100_not_fully_in_band"
+      ],
+      "reset_steps_rate_limited": 36
+    }
+  ]
+}

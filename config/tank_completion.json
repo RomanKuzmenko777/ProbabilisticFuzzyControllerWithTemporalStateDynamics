@@ -1,0 +1,39 @@
+{
+  "schema": "tank-completion-v1",
+  "label": "exploratory_post_review_audit",
+  "source_plan": "Wave23 exact nonlinear_tank disturbance_and_delay cases from r29f_fast_search.wave23_environment_plan; no historical outcomes reused",
+  "cases": {
+    "seeds": [320101, 320102, 320103, 320104, 320105, 320106, 320107, 320108, 320109, 320110, 320111, 320112, 320113, 320114, 320115, 320116, 320117, 320118, 320119, 320120],
+    "delay_steps": [5, 6, 7, 8, 9],
+    "disturbance_amplitudes_by_delay": [0.403, 0.603, 0.803, 0.903],
+    "source_plan_sha256": "8cae8b534ab2fcb147bfe5bb83bbb33b8b96c5eaa269b743de6ad6c99204d4b8",
+    "condition_strata_counts": {"noise_only": 6, "outlier_only": 6, "combined": 8},
+    "full_case_parameters": "Materialized and validated against the unchanged Wave23 plan before each run; measurement corruption uses the same seed per arm."
+  },
+  "simulation": {"dt_seconds": 0.1, "steps": 80, "plant": "unchanged r29f_fast_search.ScreeningPlant nonlinear_tank"},
+  "arms": [
+    {"id": "full", "controller": "MeanFieldAlpha75PlayPFCController", "play": "alpha=0.75; source-derived d"},
+    {"id": "banks_no_play", "controller": "MeanFieldReadinessGatedPFCController", "play": "none"},
+    {"id": "banks_stationary_same_play", "controller": "stationary source transition equilibrium at current p(cf), then unchanged all-bank aggregation/readiness gate", "play": "same alpha=0.75 d"},
+    {"id": "it2", "controller": "Wave12FuzzyController wave12:it2:fou0.05", "play": "none"},
+    {"id": "it2_same_play", "controller": "Wave12FuzzyController wave12:it2:fou0.05", "play": "same alpha=0.75 d"}
+  ],
+  "shared_output": {"conditioner": "unchanged CommonOutputConditioner", "proposal": "ControllerProposal(raw_command, False, None, ())", "flow_normalization": 85.0},
+  "primary_metrics": ["legacy command TV over commands[19:70]", "true-state total IAE", "true-state event IAE", "plant violations", "command chatter"],
+  "additional_metrics": ["full-horizon command TV", "positive-only commanded pump-flow TV", "delayed plant-effective pump-flow TV incl. active gain/loss", "pump-flow variation counts negative commands as zero pump flow"],
+  "bootstrap": {"resamples": 10000, "seed": 320111, "confidence": 0.95, "paired_unit": "Wave23 case"},
+  "analysis": {
+    "direct_comparison": "full versus it2_same_play; this conditions on shared play and conditioner and compares upstream architectures, not a banks-only causal effect",
+    "within_family_play_effects": ["full versus banks_no_play", "it2_same_play versus it2"],
+    "interaction": "absolute paired difference-of-differences: (full - banks_no_play) - (it2_same_play - it2), separately per metric; no additive percentage decomposition",
+    "stationary_arm_limit": "static equilibrium surrogate isolates temporal propagation relative to the same source transition model; it changes startup and transient memory by construction"
+  },
+  "physical_authority_audit": {
+    "max_outflow_global": 0.32,
+    "target_state": 0.65,
+    "max_outflow_at_target": "0.32 * sqrt(0.65)",
+    "pump_inflow": "0.9 * sqrt(max(0, normalized_command)); negative commands produce zero pump inflow",
+    "interpretation": "positive disturbance above global/target outflow authority makes stabilization physically impossible during disturbance"
+  },
+  "artifacts": "results/tank_completion_20261011"
+}

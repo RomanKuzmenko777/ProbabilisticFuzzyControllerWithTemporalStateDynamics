@@ -1,0 +1,198 @@
+{
+  "analysis": {
+    "bootstrap": {
+      "confidence": 0.95,
+      "paired_case_indices_shared_across_all_metrics_and_contrasts": true,
+      "quantile_rule": "Sort 10,000 median estimates; use zero-based order statistics 250 and 9750. Descriptive only; no gate.",
+      "replicates": 10000,
+      "seed": 2026101499
+    },
+    "cells": [
+      "D0=dynamic_v1_no_reset",
+      "D1=dynamic_v1_play_reset",
+      "S1=stationary_banks_play_reset",
+      "S0=stationary_banks_no_reset"
+    ],
+    "contrasts": [
+      "reset_dynamic=D1-D0",
+      "reset_stationary=S1-S0",
+      "temporal_without_reset=D0-S0",
+      "temporal_with_reset=D1-S1"
+    ],
+    "interaction": "Per case I=(D1-D0)-(S1-S0)=(D1-S1)-(D0-S0); compute raw per-case interaction before aggregation. Report absolute interaction as primary and optionally normalize it to the common S0 metric only; never subtract pair-relative effects.",
+    "interpretation": "Report magnitude and spread of temporal contrasts in pre-play and final TV, with and without reset, and their interaction. No new performance gate or arbitrary substantial-effect cutoff. Describe this strictly as a post-experimental factorial ablation completion, not a new confirmation.",
+    "metrics": [
+      "whole_horizon_true_state_iae",
+      "event_true_state_iae",
+      "post_event_true_state_iae",
+      "pre_play_normalized_request_tv",
+      "whole_horizon_normalized_command_tv",
+      "reset_count",
+      "terminal_signed_state_bias",
+      "tail100_state_bias",
+      "tail100_in_band_count",
+      "maximum_executed_final_normalized_command_step_jump",
+      "maximum_post_play_correction_step_jump_controller_units",
+      "maximum_unbounded_normalized_request_step_jump",
+      "maximum_applied_pump_command_step_jump",
+      "latent_out_of_range_updates",
+      "plant_clipping_count",
+      "finite"
+    ]
+  },
+  "arms": [
+    "stationary_banks_no_reset"
+  ],
+  "baseline_confirmation_directory": "results/tank_play_reset_confirmation_20261014",
+  "cases": [
+    {
+      "case_id": "RCONF01",
+      "control_delay_steps": 6,
+      "external_flow": 0.07,
+      "initial_state": 0.25,
+      "seed": 2026101401,
+      "sensor_noise_std": 0.008
+    },
+    {
+      "case_id": "RCONF02",
+      "control_delay_steps": 8,
+      "external_flow": 0.07,
+      "initial_state": 0.25,
+      "seed": 2026101402,
+      "sensor_noise_std": 0.025
+    },
+    {
+      "case_id": "RCONF03",
+      "control_delay_steps": 10,
+      "external_flow": -0.05,
+      "initial_state": 0.25,
+      "seed": 2026101403,
+      "sensor_noise_std": 0.008
+    },
+    {
+      "case_id": "RCONF04",
+      "control_delay_steps": 6,
+      "external_flow": -0.05,
+      "initial_state": 0.25,
+      "seed": 2026101404,
+      "sensor_noise_std": 0.025
+    },
+    {
+      "case_id": "RCONF05",
+      "control_delay_steps": 8,
+      "external_flow": 0.07,
+      "initial_state": 0.65,
+      "seed": 2026101405,
+      "sensor_noise_std": 0.008
+    },
+    {
+      "case_id": "RCONF06",
+      "control_delay_steps": 10,
+      "external_flow": 0.07,
+      "initial_state": 0.65,
+      "seed": 2026101406,
+      "sensor_noise_std": 0.025
+    },
+    {
+      "case_id": "RCONF07",
+      "control_delay_steps": 6,
+      "external_flow": -0.05,
+      "initial_state": 0.65,
+      "seed": 2026101407,
+      "sensor_noise_std": 0.008
+    },
+    {
+      "case_id": "RCONF08",
+      "control_delay_steps": 8,
+      "external_flow": -0.05,
+      "initial_state": 0.65,
+      "seed": 2026101408,
+      "sensor_noise_std": 0.025
+    },
+    {
+      "case_id": "RCONF09",
+      "control_delay_steps": 10,
+      "external_flow": 0.07,
+      "initial_state": 0.85,
+      "seed": 2026101409,
+      "sensor_noise_std": 0.008
+    },
+    {
+      "case_id": "RCONF10",
+      "control_delay_steps": 6,
+      "external_flow": 0.07,
+      "initial_state": 0.85,
+      "seed": 2026101410,
+      "sensor_noise_std": 0.025
+    },
+    {
+      "case_id": "RCONF11",
+      "control_delay_steps": 8,
+      "external_flow": -0.05,
+      "initial_state": 0.85,
+      "seed": 2026101411,
+      "sensor_noise_std": 0.008
+    },
+    {
+      "case_id": "RCONF12",
+      "control_delay_steps": 10,
+      "external_flow": -0.05,
+      "initial_state": 0.85,
+      "seed": 2026101412,
+      "sensor_noise_std": 0.025
+    }
+  ],
+  "cases_source": "config/tank_play_reset_confirmation_20261014.json",
+  "expected_existing_arms": [
+    "dynamic_v1_no_reset",
+    "dynamic_v1_play_reset",
+    "stationary_banks_play_reset"
+  ],
+  "model": {
+    "correction_gain": 0.25,
+    "dt_seconds": 0.1,
+    "effectiveness_loss": 0.0,
+    "error_delay_steps": 2,
+    "external_flow_event_steps": [
+      120,
+      240
+    ],
+    "gain": 1.0,
+    "noise_rule": "Reuse the original confirmation case seed and verify the regenerated 600-step sensor innovation hash exactly matches all three saved confirmation arms.",
+    "nominal_feedforward_normalized": 0.08217283950617285,
+    "play": {
+      "alpha": 0.75,
+      "deadband_controller_units": 1.5
+    },
+    "stationary_rule": "Original 49-rule StationaryReadinessController, current memberships, unchanged seven stationary banks/readiness state; do not advance dynamic banks; one original alpha=.75 play update each step; reset disabled.",
+    "steps": 600,
+    "target": 0.65
+  },
+  "provenance_paths": [
+    "config/tank_play_reset_factorial_20261014.json",
+    "config/tank_play_reset_confirmation_20261014.json",
+    "src/experiments/tank_play_reset_factorial.py",
+    "src/experiments/tank_play_reset_confirmation.py",
+    "src/experiments/tank_play_reset.py",
+    "src/experiments/tank_49rule_candidate.py",
+    "src/experiments/tank_49rule_two_stage.py",
+    "src/experiments/tank_parallel_steady_channel.py",
+    "src/experiments/r29f_fast_search.py",
+    "src/experiments/mean_field_pfc.py",
+    "src/simulation/r24_core.py",
+    "src/stochastic/source_virtual_actuator.py",
+    "results/tank_play_reset_confirmation_20261014/config_frozen.json",
+    "results/tank_play_reset_confirmation_20261014/protocol_frozen.json",
+    "results/tank_play_reset_confirmation_20261014/protocol_pre_run_stationary_factory_path_resolution.json",
+    "results/tank_play_reset_confirmation_20261014/config_pre_run_stationary_factory_path_resolution.json",
+    "results/tank_play_reset_confirmation_20261014/raw_traces.jsonl",
+    "results/tank_play_reset_confirmation_20261014/report.json",
+    "results/tank_play_reset_confirmation_20261014/comparison.csv",
+    "results/tank_play_reset_confirmation_20261014/paired_comparisons.csv",
+    "results/tank_play_reset_confirmation_20261014/independent_audit.json"
+  ],
+  "purpose": "Complete a post-experimental 2x2 controller-by-reset factorial by adding only stationary-banks/no-reset rows on the unchanged RCONF01-RCONF12 cases. This is an ablation completion, not an independent confirmation or a new performance gate.",
+  "schema": "tank-play-reset-factorial-v1",
+  "scope": "Exactly 12 new 600-step stationary-banks/no-reset trajectories, one for each saved RCONF case; reuse the 36 prior rows read-only. No other physical runs, no tuning, and no edits to prior sources/configurations/results.",
+  "study_id": "post_experimental_stationary_no_reset_ablation"
+}

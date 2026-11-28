@@ -1,0 +1,25 @@
+{
+  "execution_mode": "parallel missing canonical suffix only; parent-process checkpoint append",
+  "resumed_prefix_rows": 3,
+  "runner_provenance_sha256": {
+    "config/r24_simulation.json": "b111e09074685b96619190b9129011bd83c0aa24f858d54084000e0a171aa5c7",
+    "config/source_derived_profiles.json": "9577f4dc19a66fb86df868335b484e5b9be260bf3025e1358127121aee4801b2",
+    "config/tank_49rule_nominal_validation.json": "9cfc06317cde1d280e90e33018df08528ff46146ce0669859ed074c061438827",
+    "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis": "820add0eef94ab8b53853fc858cd5b3fa6febc7b7cb32de8f4a7d3517c3bd357",
+    "source_materials/RobotSimulationUpdatedRulesV14.fis": "989ae6b356a589d869dd4b38141da9496eecc7d6be10c060df94db57748c90dc",
+    "src/experiments/mean_field_pfc.py": "b545204523df638710951fb706640a78dcf48f62966509e0ad95a313f4ff4f55",
+    "src/experiments/r29c_pfc_variants.py": "e5cdc1c8f7c9148500e94e7f9738adc2fa312e9789dfa470f9fab4e5156ce4ca",
+    "src/experiments/r29f_fast_search.py": "c6fe7a5c3926a682a5c32b8e4ddd3003d0dbb01cce4211369d47f2b1b5b6371f",
+    "src/experiments/tank_49rule_candidate.py": "7ed42b74e5c15f7f92e8035cccaafd0805cdbebf7017a6498d91141d7d5b5979",
+    "src/experiments/tank_completion.py": "e00a943ddf3e37e34086cb245f7474438459b41b454cec5ff961b0061c1d8977",
+    "src/experiments/wave12_fuzzy.py": "254e7f2d88b0b37eaf7c2d366ba450991d2558f6d2259ca15353d661030069d6",
+    "src/fuzzy/mamdani.py": "7b0cb498c892112f07503bebfa95316a6027eedda13c078a27af43ae28443f95",
+    "src/fuzzy/membership.py": "02d0f6c6b45323bb24dbf55735e563d44f58c612bdd9d2c6f98a8e27d60d705f",
+    "src/fuzzy/source_fis.py": "5d1ab5d0fccce3bca5a977b2999bc8fb8b80e7ef084ccb73fb66eb944d02a777",
+    "src/simulation/r24_core.py": "b810fd95fe02cc3fad769a3f5d222a905e7870af3ab3e68cc1289259c7509049",
+    "src/source_audit.py": "a16631559e4fd223cb43db584a77f8b83847291cadadd41208a9a3611414e4d3",
+    "src/stochastic/source_virtual_actuator.py": "7e0b04cafc8d3304d52473fcc4951a9b6c5acc1e1d11244213628c2e4712ec55"
+  },
+  "script_sha256": "b80afffa96405552545268b508a9593e597306f44558411d358dbc4788418ba7",
+  "workers": 4
+}

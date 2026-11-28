@@ -1,0 +1,1376 @@
+{
+  "historical_reproducibility": {
+    "all_match": true,
+    "checks": [
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320101
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320101
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320102
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320102
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320103
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320103
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320104
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320104
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320105
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320105
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320106
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320106
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320107
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320107
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320108
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320108
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320109
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320109
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320110
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320110
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320111
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320111
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320112
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320112
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320113
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320113
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320114
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320114
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320115
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320115
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320116
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320116
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320117
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320117
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320118
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320118
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320119
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320119
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "full",
+        "match": true,
+        "seed": 320120
+      },
+      {
+        "absolute_differences": {
+          "chatter": 0.0,
+          "event_iae": 0.0,
+          "legacy_command_tv": 0.0,
+          "total_iae": 0.0,
+          "violations": 0.0
+        },
+        "arm": "it2",
+        "match": true,
+        "seed": 320120
+      }
+    ],
+    "metric_tolerance": 1e-12,
+    "rows_checked": 40,
+    "source": "results\\r29f_fast_search\\wave23_raw.json"
+  },
+  "protocol": {
+    "additional_metrics": [
+      "full-horizon command TV",
+      "positive-only commanded pump-flow TV",
+      "delayed plant-effective pump-flow TV incl. active gain/loss",
+      "pump-flow variation counts negative commands as zero pump flow"
+    ],
+    "analysis": {
+      "direct_comparison": "full versus it2_same_play; this conditions on shared play and conditioner and compares upstream architectures, not a banks-only causal effect",
+      "interaction": "absolute paired difference-of-differences: (full - banks_no_play) - (it2_same_play - it2), separately per metric; no additive percentage decomposition",
+      "stationary_arm_limit": "static equilibrium surrogate isolates temporal propagation relative to the same source transition model; it changes startup and transient memory by construction",
+      "within_family_play_effects": [
+        "full versus banks_no_play",
+        "it2_same_play versus it2"
+      ]
+    },
+    "arms": [
+      {
+        "controller": "MeanFieldAlpha75PlayPFCController",
+        "id": "full",
+        "play": "alpha=0.75; source-derived d"
+      },
+      {
+        "controller": "MeanFieldReadinessGatedPFCController",
+        "id": "banks_no_play",
+        "play": "none"
+      },
+      {
+        "controller": "stationary source transition equilibrium at current p(cf), then unchanged all-bank aggregation/readiness gate",
+        "id": "banks_stationary_same_play",
+        "play": "same alpha=0.75 d"
+      },
+      {
+        "controller": "Wave12FuzzyController wave12:it2:fou0.05",
+        "id": "it2",
+        "play": "none"
+      },
+      {
+        "controller": "Wave12FuzzyController wave12:it2:fou0.05",
+        "id": "it2_same_play",
+        "play": "same alpha=0.75 d"
+      }
+    ],
+    "artifacts": "results/tank_completion_20261011",
+    "bootstrap": {
+      "confidence": 0.95,
+      "paired_unit": "Wave23 case",
+      "resamples": 10000,
+      "seed": 320111
+    },
+    "cases": {
+      "condition_strata_counts": {
+        "combined": 8,
+        "noise_only": 6,
+        "outlier_only": 6
+      },
+      "delay_steps": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "disturbance_amplitudes_by_delay": [
+        0.403,
+        0.603,
+        0.803,
+        0.903
+      ],
+      "full_case_parameters": "Materialized and validated against the unchanged Wave23 plan before each run; measurement corruption uses the same seed per arm.",
+      "seeds": [
+        320101,
+        320102,
+        320103,
+        320104,
+        320105,
+        320106,
+        320107,
+        320108,
+        320109,
+        320110,
+        320111,
+        320112,
+        320113,
+        320114,
+        320115,
+        320116,
+        320117,
+        320118,
+        320119,
+        320120
+      ],
+      "source_plan_sha256": "8cae8b534ab2fcb147bfe5bb83bbb33b8b96c5eaa269b743de6ad6c99204d4b8"
+    },
+    "label": "exploratory_post_review_audit",
+    "physical_authority_audit": {
+      "interpretation": "positive disturbance above global/target outflow authority makes stabilization physically impossible during disturbance",
+      "max_outflow_at_target": "0.32 * sqrt(0.65)",
+      "max_outflow_global": 0.32,
+      "pump_inflow": "0.9 * sqrt(max(0, normalized_command)); negative commands produce zero pump inflow",
+      "target_state": 0.65
+    },
+    "primary_metrics": [
+      "legacy command TV over commands[19:70]",
+      "true-state total IAE",
+      "true-state event IAE",
+      "plant violations",
+      "command chatter"
+    ],
+    "schema": "tank-completion-v1",
+    "shared_output": {
+      "conditioner": "unchanged CommonOutputConditioner",
+      "flow_normalization": 85.0,
+      "proposal": "ControllerProposal(raw_command, False, None, ())"
+    },
+    "simulation": {
+      "dt_seconds": 0.1,
+      "plant": "unchanged r29f_fast_search.ScreeningPlant nonlinear_tank",
+      "steps": 80
+    },
+    "source_plan": "Wave23 exact nonlinear_tank disturbance_and_delay cases from r29f_fast_search.wave23_environment_plan; no historical outcomes reused"
+  },
+  "summary": {
+    "arm_count": 5,
+    "arms_median_metrics": {
+      "banks_no_play": {
+        "chatter": 2.0,
+        "commanded_pump_flow_tv": 1.337325972431865,
+        "event_iae": 0.8888946319624274,
+        "full_horizon_command_tv": 0.7161599663490155,
+        "legacy_command_tv": 0.3985129075254866,
+        "plant_effective_flow_tv": 1.1612528920262355,
+        "total_iae": 2.379339504018451,
+        "violations": 18.5
+      },
+      "banks_stationary_same_play": {
+        "chatter": 0.0,
+        "commanded_pump_flow_tv": 0.9341772547780465,
+        "event_iae": 0.8702383701691889,
+        "full_horizon_command_tv": 0.6051652928922016,
+        "legacy_command_tv": 0.26566582720755905,
+        "plant_effective_flow_tv": 0.9812590705303911,
+        "total_iae": 2.6097400499890453,
+        "violations": 18.5
+      },
+      "full": {
+        "chatter": 3.0,
+        "commanded_pump_flow_tv": 1.083081782640483,
+        "event_iae": 0.8888946319624274,
+        "full_horizon_command_tv": 0.669804590589031,
+        "legacy_command_tv": 0.35215753176550213,
+        "plant_effective_flow_tv": 0.9883067599277023,
+        "total_iae": 2.605387304816539,
+        "violations": 18.5
+      },
+      "it2": {
+        "chatter": 3.0,
+        "commanded_pump_flow_tv": 1.3740182185918868,
+        "event_iae": 0.88684300167238,
+        "full_horizon_command_tv": 0.8705882352941166,
+        "legacy_command_tv": 0.5294117647058826,
+        "plant_effective_flow_tv": 1.3490977564951236,
+        "total_iae": 2.492481867061186,
+        "violations": 20.0
+      },
+      "it2_same_play": {
+        "chatter": 3.0,
+        "commanded_pump_flow_tv": 1.1511676648561164,
+        "event_iae": 0.88684300167238,
+        "full_horizon_command_tv": 0.8529411764705872,
+        "legacy_command_tv": 0.5117647058823533,
+        "plant_effective_flow_tv": 1.1760956232263378,
+        "total_iae": 2.719804434065992,
+        "violations": 20.5
+      }
+    },
+    "case_count": 20,
+    "claim_scope": "smoothness under the frozen adverse Wave23 tank cases; all 20 disturbance amplitudes exceed the tank's global maximum outflow, so stabilization is physically impossible during every disturbance window",
+    "historical_reproducibility_check": {
+      "all_match": true,
+      "metric_tolerance": 1e-12,
+      "rows_checked": 40,
+      "source": "results\\r29f_fast_search\\wave23_raw.json"
+    },
+    "interpretation_limits": [
+      "full versus IT2 plus same play compares upstream architectures conditional on common play, not banks alone",
+      "stationary-bank arm replaces temporal propagation with each input's stationary source-bank distribution and therefore changes startup/transient memory",
+      "paired differences are absolute metric differences; percentages are not additive mechanism decompositions"
+    ],
+    "label": "exploratory_post_review_audit",
+    "paired_comparisons_absolute_differences": {
+      "banks_stationary_same_play_vs_no_play": {
+        "chatter": {
+          "ci95": [
+            -2.5,
+            -1.0
+          ],
+          "median": -1.0,
+          "n": 20
+        },
+        "event_iae": {
+          "ci95": [
+            -0.04121094254564345,
+            -0.013569145559339968
+          ],
+          "median": -0.020451498701719195,
+          "n": 20
+        },
+        "legacy_command_tv": {
+          "ci95": [
+            -0.13762606615023376,
+            -0.12352069129358981
+          ],
+          "median": -0.12991163352010096,
+          "n": 20
+        },
+        "total_iae": {
+          "ci95": [
+            0.19054549805934662,
+            0.2703438408550085
+          ],
+          "median": 0.24818413768843084,
+          "n": 20
+        },
+        "violations": {
+          "ci95": [
+            -1.0,
+            0.0
+          ],
+          "median": 0.0,
+          "n": 20
+        }
+      },
+      "full_vs_banks_stationary_same_play": {
+        "chatter": {
+          "ci95": [
+            -0.5,
+            3.0
+          ],
+          "median": 2.0,
+          "n": 20
+        },
+        "event_iae": {
+          "ci95": [
+            0.013638247701783845,
+            0.04122622454877989
+          ],
+          "median": 0.020454944967127464,
+          "n": 20
+        },
+        "legacy_command_tv": {
+          "ci95": [
+            0.0687988883482582,
+            0.09877675713685874
+          ],
+          "median": 0.08058461769412678,
+          "n": 20
+        },
+        "total_iae": {
+          "ci95": [
+            -0.027327700344729644,
+            0.005039382332924225
+          ],
+          "median": -0.012581630433014857,
+          "n": 20
+        },
+        "violations": {
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "median": 0.0,
+          "n": 20
+        }
+      },
+      "full_vs_it2_same_play": {
+        "chatter": {
+          "ci95": [
+            -3.0,
+            0.0
+          ],
+          "median": -2.0,
+          "n": 20
+        },
+        "event_iae": {
+          "ci95": [
+            -0.0024846357358102034,
+            0.0033443588591832163
+          ],
+          "median": 0.0007416620257630901,
+          "n": 20
+        },
+        "legacy_command_tv": {
+          "ci95": [
+            -0.17553035135914447,
+            -0.14243666311188244
+          ],
+          "median": -0.16551426098066724,
+          "n": 20
+        },
+        "total_iae": {
+          "ci95": [
+            -0.14215275247868409,
+            -0.0996963601345493
+          ],
+          "median": -0.10451998373783744,
+          "n": 20
+        },
+        "violations": {
+          "ci95": [
+            -2.5,
+            -1.0
+          ],
+          "median": -1.5,
+          "n": 20
+        }
+      },
+      "it2_play_increment": {
+        "chatter": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "median": 0.0,
+          "n": 20
+        },
+        "event_iae": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "median": 0.0,
+          "n": 20
+        },
+        "legacy_command_tv": {
+          "ci95": [
+            -0.01764705882352935,
+            -0.01764705882352935
+          ],
+          "median": -0.01764705882352935,
+          "n": 20
+        },
+        "total_iae": {
+          "ci95": [
+            0.15093837861079917,
+            0.2310770463557288
+          ],
+          "median": 0.21812883351000467,
+          "n": 20
+        },
+        "violations": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "median": 0.0,
+          "n": 20
+        }
+      },
+      "pfc_play_increment": {
+        "chatter": {
+          "ci95": [
+            -1.5,
+            1.5
+          ],
+          "median": 0.0,
+          "n": 20
+        },
+        "event_iae": {
+          "ci95": [
+            0.0,
+            0.00020188985343000398
+          ],
+          "median": 3.446265408268978e-06,
+          "n": 20
+        },
+        "legacy_command_tv": {
+          "ci95": [
+            -0.054231464704065535,
+            -0.04118219248476876
+          ],
+          "median": -0.050674080741074046,
+          "n": 20
+        },
+        "total_iae": {
+          "ci95": [
+            0.1628580575066656,
+            0.2629622063911039
+          ],
+          "median": 0.21826344392248753,
+          "n": 20
+        },
+        "violations": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "median": 0.0,
+          "n": 20
+        }
+      }
+    },
+    "paired_difference_of_differences_absolute_interactions": {
+      "chatter": {
+        "ci95": [
+          -1.0,
+          1.5
+        ],
+        "median": 0.0,
+        "n": 20
+      },
+      "event_iae": {
+        "ci95": [
+          0.0,
+          0.00020188985343000398
+        ],
+        "median": 3.446265408268978e-06,
+        "n": 20
+      },
+      "legacy_command_tv": {
+        "ci95": [
+          -0.03658440588053624,
+          -0.02353353897743382
+        ],
+        "median": -0.03286518097574653,
+        "n": 20
+      },
+      "total_iae": {
+        "ci95": [
+          -0.03507110980978023,
+          0.03835926687464064
+        ],
+        "median": 0.021750776620006684,
+        "n": 20
+      },
+      "violations": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "n": 20
+      }
+    },
+    "paired_relative_summaries_descriptive_only": {
+      "full_vs_banks_stationary_same_play": {
+        "bootstrap_event_iae_degradation_fraction": {
+          "ci95": [
+            0.01511295189787656,
+            0.05044989966377268
+          ],
+          "median": 0.02309577555253914,
+          "n": 20
+        },
+        "bootstrap_total_iae_degradation_fraction": {
+          "ci95": [
+            -0.010379908543313755,
+            0.001940918539008825
+          ],
+          "median": -0.004791004882198963,
+          "n": 20
+        },
+        "bootstrap_tv_reduction_fraction": {
+          "ci95": [
+            -0.35812370381058556,
+            -0.2639471064975507
+          ],
+          "median": -0.2925395109917556,
+          "n": 20
+        },
+        "cases": [
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": 0.27767717952286675,
+            "joint_gate_pass": false,
+            "no_added_violations": false,
+            "seed": 320101,
+            "total_iae_degradation_fraction": 0.06407204796642765,
+            "tv_reduction_fraction": -0.2034953128490204
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": 0.04869092262345512,
+            "joint_gate_pass": false,
+            "no_added_violations": false,
+            "seed": 320102,
+            "total_iae_degradation_fraction": 0.006404580674871105,
+            "tv_reduction_fraction": -0.21929693097178649
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": 0.02390690604846285,
+            "joint_gate_pass": false,
+            "no_added_violations": false,
+            "seed": 320103,
+            "total_iae_degradation_fraction": 0.0005317085281855138,
+            "tv_reduction_fraction": -0.2882762289315133
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": 0.016630233058999973,
+            "joint_gate_pass": false,
+            "no_added_violations": true,
+            "seed": 320104,
+            "total_iae_degradation_fraction": -0.0017308160296366942,
+            "tv_reduction_fraction": -0.2882762289315133
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": 0.29182273572640244,
+            "joint_gate_pass": false,
+            "no_added_violations": false,
+            "seed": 320105,
+            "total_iae_degradation_fraction": 0.07329412289431715,
+            "tv_reduction_fraction": -0.31719070623761003
+          },
+          {
+            "chatter_nonincrease": false,
+            "event_iae_degradation_fraction": 0.05220887670409024,
+            "joint_gate_pass": false,
+            "no_added_violations": false,
+            "seed": 320106,
+            "total_iae_degradation_fraction": 0.0033501285498321364,
+            "tv_reduction_fraction": -0.39633740158910313
+          },
+          {
+            "chatter_nonincrease": false,
+            "event_iae_degradation_fraction": 0.02228464505661543,
+            "joint_gate_pass": false,
+            "no_added_violations": true,
+            "seed": 320107,
+            "total_iae_degradation_fraction": -0.005388316735124572,
+            "tv_reduction_fraction": -0.39633740158910313
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": 0.013450125927391409,
+            "joint_gate_pass": false,
+            "no_added_violations": true,
+            "seed": 320108,
+            "total_iae_degradation_fraction": -0.008485810800792313,
+            "tv_reduction_fraction": -0.34003493595982315
+          },
+          {
+            "chatter_nonincrease": false,
+            "event_iae_degradation_fraction": 0.2226296224279189,
+            "joint_gate_pass": false,
+            "no_added_violations": false,
+            "seed": 320109,
+            "total_iae_degradation_fraction": 0.00840562551715921,
+            "tv_reduction_fraction": -0.37621247166134797
+          },
+          {
+            "chatter_nonincrease": false,
+            "event_iae_degradation_fraction": 0.04145794282015226,
+            "joint_gate_pass": false,
+            "no_added_violations": true,
+            "seed": 320110,
+            "total_iae_degradation_fraction": -0.004193693029273354,
+            "tv_reduction_fraction": -0.3984865249554589
+          },
+          {
+            "chatter_nonincrease": false,
+            "event_iae_degradation_fraction": 0.01731571862076033,
+            "joint_gate_pass": false,
+            "no_added_violations": true,
+            "seed": 320111,
+            "total_iae_degradation_fraction": -0.01131041024211632,
+            "tv_reduction_fraction": -0.3333940477206184
+          },
+          {
+            "chatter_nonincrease": false,
+            "event_iae_degradation_fraction": 0.010237770358250008,
+            "joint_gate_pass": false,
+            "no_added_violations": true,
+            "seed": 320112,
+            "total_iae_degradation_fraction": -0.013522172806265855,
+            "tv_reduction_fraction": -0.22135112133937482
+          },
+          {
+            "chatter_nonincrease": false,
+            "event_iae_degradation_fraction": 0.24991538049431666,
+            "joint_gate_pass": false,
+            "no_added_violations": false,
+            "seed": 320113,
+            "total_iae_degradation_fraction": 0.016500217452013688,
+            "tv_reduction_fraction": -0.4033588900476443
+          },
+          {
+            "chatter_nonincrease": false,
+            "event_iae_degradation_fraction": 0.035803317171068466,
+            "joint_gate_pass": false,
+            "no_added_violations": true,
+            "seed": 320114,
+            "total_iae_degradation_fraction": -0.0035462183781632723,
+            "tv_reduction_fraction": -0.3784995493391845
+          },
+          {
+            "chatter_nonincrease": false,
+            "event_iae_degradation_fraction": 0.01359567073675315,
+            "joint_gate_pass": false,
+            "no_added_violations": true,
+            "seed": 320115,
+            "total_iae_degradation_fraction": -0.01030521300691984,
+            "tv_reduction_fraction": -0.25529499888023
+          },
+          {
+            "chatter_nonincrease": false,
+            "event_iae_degradation_fraction": 0.007046929768563732,
+            "joint_gate_pass": false,
+            "no_added_violations": true,
+            "seed": 320116,
+            "total_iae_degradation_fraction": -0.01235009920769982,
+            "tv_reduction_fraction": -0.29680279305199797
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": 0.08949984008135481,
+            "joint_gate_pass": false,
+            "no_added_violations": false,
+            "seed": 320117,
+            "total_iae_degradation_fraction": -0.030534020596901267,
+            "tv_reduction_fraction": 0.012676241704690245
+          },
+          {
+            "chatter_nonincrease": false,
+            "event_iae_degradation_fraction": 0.018895786619780752,
+            "joint_gate_pass": false,
+            "no_added_violations": true,
+            "seed": 320118,
+            "total_iae_degradation_fraction": -0.006927069449831146,
+            "tv_reduction_fraction": -0.2725992141148714
+          },
+          {
+            "chatter_nonincrease": false,
+            "event_iae_degradation_fraction": 0.00550086398911969,
+            "joint_gate_pass": false,
+            "no_added_violations": true,
+            "seed": 320119,
+            "total_iae_degradation_fraction": -0.01106661705929673,
+            "tv_reduction_fraction": -0.2725992141148714
+          },
+          {
+            "chatter_nonincrease": false,
+            "event_iae_degradation_fraction": 0.007032838051963338,
+            "joint_gate_pass": false,
+            "no_added_violations": true,
+            "seed": 320120,
+            "total_iae_degradation_fraction": -0.010454604079707669,
+            "tv_reduction_fraction": -0.20817499821566235
+          }
+        ],
+        "chatter_nonincrease_count": 7,
+        "descriptive_only_no_confirmatory_claim": true,
+        "event_iae_higher_count": 20,
+        "median_event_iae_degradation_fraction": 0.02309577555253914,
+        "median_total_iae_degradation_fraction": -0.004791004882198963,
+        "median_tv_reduction_fraction": -0.2925395109917556,
+        "no_added_violations_count": 12,
+        "reference_arm": "banks_stationary_same_play",
+        "total_iae_higher_count": 7,
+        "tv_lower_count": 1,
+        "unchanged_wave23_joint_gate_pass_count": 0
+      },
+      "full_vs_it2_same_play": {
+        "bootstrap_event_iae_degradation_fraction": {
+          "ci95": [
+            -0.0027293068978015513,
+            0.0036724031893605484
+          ],
+          "median": 0.0008452743806798927,
+          "n": 20
+        },
+        "bootstrap_total_iae_degradation_fraction": {
+          "ci95": [
+            -0.050963486603671344,
+            -0.03667317924491101
+          ],
+          "median": -0.03868231025212644,
+          "n": 20
+        },
+        "bootstrap_tv_reduction_fraction": {
+          "ci95": [
+            0.28789619938646427,
+            0.3311274471487454
+          ],
+          "median": 0.3162354039253704,
+          "n": 20
+        },
+        "cases": [
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": -0.06657574089934501,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320101,
+            "total_iae_degradation_fraction": -0.07316423424410406,
+            "tv_reduction_fraction": 0.32583100496311995
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": -0.01145504097936141,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320102,
+            "total_iae_degradation_fraction": -0.03997782737682899,
+            "tv_reduction_fraction": 0.3430077792439363
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": -0.004576371086131434,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320103,
+            "total_iae_degradation_fraction": -0.03726500775305207,
+            "tv_reduction_fraction": 0.3113455035448488
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": -0.0008822427094716692,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320104,
+            "total_iae_degradation_fraction": -0.04833343537855311,
+            "tv_reduction_fraction": 0.3773603136625538
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": -0.029372455820430382,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320105,
+            "total_iae_degradation_fraction": -0.005209946308153916,
+            "tv_reduction_fraction": 0.24501383805512847
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": 0.0010997395770320543,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320106,
+            "total_iae_degradation_fraction": -0.036895373298313626,
+            "tv_reduction_fraction": 0.3199986952476344
+          },
+          {
+            "chatter_nonincrease": false,
+            "event_iae_degradation_fraction": 0.0005908091843277311,
+            "joint_gate_pass": false,
+            "no_added_violations": true,
+            "seed": 320107,
+            "total_iae_degradation_fraction": -0.036417353070191484,
+            "tv_reduction_fraction": 0.21119848648725612
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": -0.0017751649708776383,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320108,
+            "total_iae_degradation_fraction": -0.03701143139860945,
+            "tv_reduction_fraction": 0.3659757067418876
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": -0.0032691035513852116,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320109,
+            "total_iae_degradation_fraction": -0.05693790835131404,
+            "tv_reduction_fraction": 0.25882714706837673
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": 0.002620848317988578,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320110,
+            "total_iae_degradation_fraction": -0.039174693952366876,
+            "tv_reduction_fraction": 0.2740216837533815
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": 0.003741724539149697,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320111,
+            "total_iae_degradation_fraction": -0.038189926551886,
+            "tv_reduction_fraction": 0.3199986952476344
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": 0.003716878410219983,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320112,
+            "total_iae_degradation_fraction": -0.036450985191508384,
+            "tv_reduction_fraction": 0.301770715019547
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": -0.030309792172758785,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320113,
+            "total_iae_degradation_fraction": -0.04419497348719366,
+            "tv_reduction_fraction": 0.3343577221229132
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": 0.013601924651006122,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320114,
+            "total_iae_degradation_fraction": -0.03166766343456391,
+            "tv_reduction_fraction": 0.22580560339096972
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": -0.0014940871614593809,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320115,
+            "total_iae_degradation_fraction": -0.03593689699985458,
+            "tv_reduction_fraction": 0.37770433756818506
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": 0.003246418768277958,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320116,
+            "total_iae_degradation_fraction": -0.053593537828789575,
+            "tv_reduction_fraction": 0.32789717217457764
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": 0.014029163274753613,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320117,
+            "total_iae_degradation_fraction": -0.05970249298842475,
+            "tv_reduction_fraction": 0.31247211260310637
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": 0.0072309413629105925,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320118,
+            "total_iae_degradation_fraction": -0.05971637898874616,
+            "tv_reduction_fraction": 0.3124721126031061
+          },
+          {
+            "chatter_nonincrease": false,
+            "event_iae_degradation_fraction": 0.003627927968501114,
+            "joint_gate_pass": false,
+            "no_added_violations": true,
+            "seed": 320119,
+            "total_iae_degradation_fraction": -0.030979819784572142,
+            "tv_reduction_fraction": 0.2080374967959833
+          },
+          {
+            "chatter_nonincrease": true,
+            "event_iae_degradation_fraction": 0.006433189499938316,
+            "joint_gate_pass": true,
+            "no_added_violations": true,
+            "seed": 320120,
+            "total_iae_degradation_fraction": -0.05517254356059712,
+            "tv_reduction_fraction": 0.4003842005151941
+          }
+        ],
+        "chatter_nonincrease_count": 18,
+        "descriptive_only_no_confirmatory_claim": true,
+        "event_iae_higher_count": 11,
+        "median_event_iae_degradation_fraction": 0.0008452743806798927,
+        "median_total_iae_degradation_fraction": -0.03868231025212644,
+        "median_tv_reduction_fraction": 0.3162354039253704,
+        "no_added_violations_count": 20,
+        "reference_arm": "it2_same_play",
+        "total_iae_higher_count": 0,
+        "tv_lower_count": 20,
+        "unchanged_wave23_joint_gate_pass_count": 18
+      }
+    },
+    "row_count": 100
+  }
+}

@@ -1,0 +1,744 @@
+{
+  "authorization_note": "Execution requires independently verified Sol preflight PASS and an explicit root go; runtime requires --run --root-go.",
+  "checkpoint_policy": "Exactly one unique validated 600-step physical checkpoint for each of 3 methods x 12 cases. Append once, retain completed rows, and never rerun or replace a completed row.",
+  "config": {
+    "authorization": {
+      "authorized_physical_runs": 36,
+      "no_calibration_or_extra_runs": true,
+      "physical_execution_requires": [
+        "independent Sol preflight PASS",
+        "explicit root go"
+      ]
+    },
+    "cases": [
+      {
+        "case_id": "MAMD01",
+        "control_delay_steps": 6,
+        "external_flow": 0.055,
+        "initial_state": 0.28,
+        "seed": 2026101481,
+        "sensor_noise_std": 0.009
+      },
+      {
+        "case_id": "MAMD02",
+        "control_delay_steps": 8,
+        "external_flow": 0.055,
+        "initial_state": 0.28,
+        "seed": 2026101482,
+        "sensor_noise_std": 0.019
+      },
+      {
+        "case_id": "MAMD03",
+        "control_delay_steps": 10,
+        "external_flow": -0.035,
+        "initial_state": 0.28,
+        "seed": 2026101483,
+        "sensor_noise_std": 0.009
+      },
+      {
+        "case_id": "MAMD04",
+        "control_delay_steps": 6,
+        "external_flow": -0.035,
+        "initial_state": 0.28,
+        "seed": 2026101484,
+        "sensor_noise_std": 0.019
+      },
+      {
+        "case_id": "MAMD05",
+        "control_delay_steps": 8,
+        "external_flow": 0.055,
+        "initial_state": 0.6,
+        "seed": 2026101485,
+        "sensor_noise_std": 0.009
+      },
+      {
+        "case_id": "MAMD06",
+        "control_delay_steps": 10,
+        "external_flow": 0.055,
+        "initial_state": 0.6,
+        "seed": 2026101486,
+        "sensor_noise_std": 0.019
+      },
+      {
+        "case_id": "MAMD07",
+        "control_delay_steps": 6,
+        "external_flow": -0.035,
+        "initial_state": 0.6,
+        "seed": 2026101487,
+        "sensor_noise_std": 0.009
+      },
+      {
+        "case_id": "MAMD08",
+        "control_delay_steps": 8,
+        "external_flow": -0.035,
+        "initial_state": 0.6,
+        "seed": 2026101488,
+        "sensor_noise_std": 0.019
+      },
+      {
+        "case_id": "MAMD09",
+        "control_delay_steps": 10,
+        "external_flow": 0.055,
+        "initial_state": 0.82,
+        "seed": 2026101489,
+        "sensor_noise_std": 0.009
+      },
+      {
+        "case_id": "MAMD10",
+        "control_delay_steps": 6,
+        "external_flow": 0.055,
+        "initial_state": 0.82,
+        "seed": 2026101490,
+        "sensor_noise_std": 0.019
+      },
+      {
+        "case_id": "MAMD11",
+        "control_delay_steps": 8,
+        "external_flow": -0.035,
+        "initial_state": 0.82,
+        "seed": 2026101491,
+        "sensor_noise_std": 0.009
+      },
+      {
+        "case_id": "MAMD12",
+        "control_delay_steps": 10,
+        "external_flow": -0.035,
+        "initial_state": 0.82,
+        "seed": 2026101492,
+        "sensor_noise_std": 0.019
+      }
+    ],
+    "claim_scope": {
+      "no_universal_claim": "A pass supports only this bounded comparison and does not establish universal controller superiority or stability.",
+      "observability": "The original current normalized rate v/0.8 is an ideal/oracle input, not a practical noisy measured-rate result.",
+      "scope": "Only these exact frozen implementations, source-derived FIS, case roster, common gamma .25, and original plant/sensor channel."
+    },
+    "methods": [
+      {
+        "controller_factory_method": "full_dynamic",
+        "gamma": 0.25,
+        "id": "full_dynamic_v1_play_reset"
+      },
+      {
+        "controller_factory_method": "type1_mamdani",
+        "gamma": 0.25,
+        "id": "type1_mamdani_reset"
+      },
+      {
+        "controller_factory_method": "it2_bare",
+        "fou_width": 0.05,
+        "gamma": 0.25,
+        "id": "it2_mamdani_reset"
+      }
+    ],
+    "metrics": {
+      "command_tv": "Sum of absolute differences over 599 executed normalized-command transitions; no startup jump",
+      "full_iae": "0.1 * sum(abs(post-step state - 0.65)) over all 600 steps",
+      "post_event_iae": "0.1 * sum over post-step states 240..599",
+      "tail": "States k=500..599, each within 0.65 +/- 0.05"
+    },
+    "model": {
+      "correction_gain": 0.25,
+      "dt_seconds": 0.1,
+      "effectiveness_loss": 0.0,
+      "error_delay_steps": 2,
+      "external_flow_event_steps": [
+        120,
+        240
+      ],
+      "gain": 1.0,
+      "gamma_choice": "Fixed common gamma .25 for all three methods; a fair matched-gain confirmation choice, not an admissible gamma selected by the failed CAL screen.",
+      "it2_fou_width": 0.05,
+      "nominal_feedforward_normalized": 0.08217283950617285,
+      "observation": "Original noisy/delayed error and original current ideal normalized rate v/0.8, clipped to [-1,1].",
+      "pfc_correction_gain": 0.25,
+      "pipeline": "Same source-derived 49-rule FIS, strict reset, one original play update, gamma .25, nominal feedforward, request clipping, CommonOutputConditioner, delay and plant for all methods. IT2 width .05.",
+      "play": {
+        "alpha": 0.75,
+        "deadband_controller_units": 1.5
+      },
+      "reset_rule": "At each physical step, before exactly one existing play update: reset only previous play memory to zero iff observed_e*previous_play<0 and observed_e*q_before_play>=0. Otherwise retain it. No tolerance or additional threshold.",
+      "rival_correction_gain": 0.25,
+      "steps": 600,
+      "target": 0.65
+    },
+    "novelty_scan": {
+      "no_prior_execution_of_holdout_confirmed_by_raw_trace_scan": true,
+      "scan_config_results_prior_metadata_excluding_own_prepared_proposal": true
+    },
+    "primary_criterion": {
+      "interpretation": "Passing these two tradeoff bounds does not imply that PFC has smaller IAE. Report IAE effect signs and paired bootstrap intervals explicitly.",
+      "overall": "Both rival metric comparisons must pass; do not impose a rival-admissibility gate.",
+      "per_rival": "For each rival separately, median paired PFC-vs-rival relative final command TV <= -0.20 and median paired relative full-horizon state IAE <= +0.10.",
+      "pfc_physical_admissibility": "All 12 PFC rows finite, zero latent out-of-range updates, zero plant clipping, and tail100 in band count exactly 100.",
+      "relative_change": "Within each case: PFC / rival - 1. Report median of 12 paired fractions. Zero denominator yields null and metric gate failure.",
+      "rival_failures": "Report every rival physical/tail failure as a negative competitor result; rival failure does not annul the PFC criterion."
+    },
+    "provenance_paths": [
+      "config/tank_mamdani_reset_confirmation_20261015.json",
+      "config/tank_mamdani_reset_comparison_20261015.json",
+      "config/tank_play_reset_20261013.json",
+      "config/tank_49rule_nominal_validation.json",
+      "config/tank_49rule_two_stage_20261013.json",
+      "config/r24_simulation.json",
+      "config/source_derived_profiles.json",
+      "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis",
+      "source_materials/RobotSimulationUpdatedRulesV14.fis",
+      "src/experiments/tank_mamdani_reset_confirmation.py",
+      "src/experiments/tank_mamdani_reset_comparison.py",
+      "src/experiments/tank_play_reset.py",
+      "src/experiments/tank_play_reset_confirmation.py",
+      "src/experiments/tank_49rule_candidate.py",
+      "src/experiments/tank_49rule_two_stage.py",
+      "src/experiments/tank_conditional_steady_channel.py",
+      "src/experiments/tank_parallel_steady_channel.py",
+      "src/experiments/tank_completion.py",
+      "src/experiments/r29f_fast_search.py",
+      "src/experiments/mean_field_pfc.py",
+      "src/experiments/wave12_fuzzy.py",
+      "src/fuzzy/source_fis.py",
+      "src/fuzzy/mamdani.py",
+      "src/fuzzy/membership.py",
+      "src/simulation/r24_core.py",
+      "src/source_audit.py",
+      "src/stochastic/source_virtual_actuator.py",
+      "tests/unit/test_tank_mamdani_reset_confirmation.py",
+      "results/tank_play_reset_20261013/config_frozen.json",
+      "results/tank_play_reset_20261013/protocol_frozen.json",
+      "results/tank_play_reset_20261013/raw_traces.jsonl",
+      "results/tank_play_reset_20261013/report.json",
+      "results/tank_play_reset_20261013/independent_audit.json",
+      "results/tank_play_reset_20261013/comparison.csv",
+      "config/tank_mamdani_reset_confirmation_prepared_20261015.json",
+      "results/tank_mamdani_reset_comparison_20261015/config_frozen.json",
+      "results/tank_mamdani_reset_comparison_20261015/protocol_frozen.json",
+      "results/tank_mamdani_reset_comparison_20261015/raw_traces.jsonl",
+      "results/tank_mamdani_reset_comparison_20261015/report.json",
+      "results/tank_mamdani_reset_comparison_20261015/independent_audit.json",
+      "results/tank_mamdani_reset_comparison_20261015/comparison.csv"
+    ],
+    "revision_timing": "The primary criterion and fixed common-gamma confirmation were revised after inspecting the completed CAL comparison and before any new holdout outcomes were generated.",
+    "schema": "tank-mamdani-reset-confirmation-v1",
+    "scope": "Exactly 36 new physical rows: 3 methods x 12 cases. No calibration, no extra cases, no parameter changes, no reruns of completed checkpoint rows.",
+    "statistics": {
+      "method": "Paired bootstrap over the 12 shared case indices",
+      "metrics": [
+        "whole_horizon_true_state_iae",
+        "post_event_true_state_iae",
+        "whole_horizon_normalized_command_tv"
+      ],
+      "order_statistics": [
+        250,
+        9750
+      ],
+      "resamples": 10000,
+      "scope": "Descriptive 95% interval for paired median absolute and relative effects; not a significance test.",
+      "seed": 2026101498,
+      "shared_indices_across_methods_and_metrics": true
+    },
+    "status": "revised_confirmation_protocol_after_calibration_failure",
+    "study_id": "pfc49_vs_t1_it2_mamdani_reset_confirmation"
+  },
+  "config_sha256": "80120be4aa58328562bb83ed15f1a925f98a1ae691643515f8b948e62d389a61",
+  "novelty_scan": {
+    "excluded_own_proposal_metadata": [
+      "config/tank_mamdani_reset_comparison_20261015.json",
+      "config/tank_mamdani_reset_confirmation_20261015.json",
+      "config/tank_mamdani_reset_confirmation_prepared_20261015.json",
+      "results/tank_mamdani_reset_comparison_20261015/comparison.csv",
+      "results/tank_mamdani_reset_comparison_20261015/config_frozen.json",
+      "results/tank_mamdani_reset_comparison_20261015/independent_audit.json",
+      "results/tank_mamdani_reset_comparison_20261015/protocol_frozen.json",
+      "results/tank_mamdani_reset_comparison_20261015/report.json"
+    ],
+    "metadata_matches": [],
+    "prior_holdout_execution_rows": [],
+    "result": "PASS_NO_PRIOR_HOLDOUT_EXECUTION",
+    "scanned_roots": [
+      "config",
+      "results"
+    ]
+  },
+  "physical_execution_enabled_by_protocol": false,
+  "provenance": {
+    "config/r24_simulation.json": "b111e09074685b96619190b9129011bd83c0aa24f858d54084000e0a171aa5c7",
+    "config/source_derived_profiles.json": "9577f4dc19a66fb86df868335b484e5b9be260bf3025e1358127121aee4801b2",
+    "config/tank_49rule_nominal_validation.json": "9cfc06317cde1d280e90e33018df08528ff46146ce0669859ed074c061438827",
+    "config/tank_49rule_two_stage_20261013.json": "72a0dffb0a18ccaa844cf41c9b1b3dcc758fe3a3df68cba2a8715db769b60285",
+    "config/tank_mamdani_reset_comparison_20261015.json": "42918dc579cbf8075a6a3cb360c6cd572a9c45d0ecd75976e80ede79128f53dd",
+    "config/tank_mamdani_reset_confirmation_20261015.json": "80120be4aa58328562bb83ed15f1a925f98a1ae691643515f8b948e62d389a61",
+    "config/tank_mamdani_reset_confirmation_prepared_20261015.json": "e251a293f96bb6de68264d9f57216550448737e7f939040412705fed23542725",
+    "config/tank_play_reset_20261013.json": "3272a9f4362da92f33acb8d2ad3ed6f3ededb9b7b080327f41913adba87f0041",
+    "results/tank_mamdani_reset_comparison_20261015/comparison.csv": "11442d050e660fe164f70ea5a4406a3c69fda65a0973ab7fe24043d3a42372d4",
+    "results/tank_mamdani_reset_comparison_20261015/config_frozen.json": "fba999c39c2aa4764c57621ee36d5a1fc4b861f8f68a521a28f701c370fdd568",
+    "results/tank_mamdani_reset_comparison_20261015/independent_audit.json": "cff3524de19e16ce52d561e0e17db6d4749035b383204d0c4acd1e8869768e68",
+    "results/tank_mamdani_reset_comparison_20261015/protocol_frozen.json": "d7b5abcd01f01285dd9537d4d45c3743cbae957ccde41d990ca65a90727bfef2",
+    "results/tank_mamdani_reset_comparison_20261015/raw_traces.jsonl": "74e6250f61070833b072214ec4ace5570d45093b16e77d5a5858a4698a7bcbcc",
+    "results/tank_mamdani_reset_comparison_20261015/report.json": "b07a11ae0b10f36d6cf42f0042a7197a1ba3143f4440093b96889dc5ee8356f8",
+    "results/tank_play_reset_20261013/comparison.csv": "c81004266389c0d1a07a2149c4d5b432342294e40c95ac6ecc210d400021a207",
+    "results/tank_play_reset_20261013/config_frozen.json": "4f562c2b33e7832b570f8d3468680df5a0230b1c3e21fc16a1382801c5f4ee2a",
+    "results/tank_play_reset_20261013/independent_audit.json": "036edacdacbc5ea86fa579abe2de29dcf4988fc70def6485179dca688b6847af",
+    "results/tank_play_reset_20261013/protocol_frozen.json": "c830d3d036f3044edb9f8252c86894b00a13592286656f7911971df66d31aa91",
+    "results/tank_play_reset_20261013/raw_traces.jsonl": "f3c4cfe4a871ce49643f247c0d4afc5b01edecf5115c443377a98b6c6dded690",
+    "results/tank_play_reset_20261013/report.json": "b253e32574b80786aadff159d4d4f9ab7f157bb52df84c7053b9fc4b04bcded7",
+    "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis": "820add0eef94ab8b53853fc858cd5b3fa6febc7b7cb32de8f4a7d3517c3bd357",
+    "source_materials/RobotSimulationUpdatedRulesV14.fis": "989ae6b356a589d869dd4b38141da9496eecc7d6be10c060df94db57748c90dc",
+    "src/experiments/mean_field_pfc.py": "b545204523df638710951fb706640a78dcf48f62966509e0ad95a313f4ff4f55",
+    "src/experiments/r29f_fast_search.py": "c6fe7a5c3926a682a5c32b8e4ddd3003d0dbb01cce4211369d47f2b1b5b6371f",
+    "src/experiments/tank_49rule_candidate.py": "7ed42b74e5c15f7f92e8035cccaafd0805cdbebf7017a6498d91141d7d5b5979",
+    "src/experiments/tank_49rule_two_stage.py": "b7ec094c0094fe031c92174b40b70b4245da37cd7dac8ef446c7984cacce6497",
+    "src/experiments/tank_completion.py": "e00a943ddf3e37e34086cb245f7474438459b41b454cec5ff961b0061c1d8977",
+    "src/experiments/tank_conditional_steady_channel.py": "d0999bb986ce9bfe4eca8b0b7c459d3c577efa290432634294c8c72c79b5d106",
+    "src/experiments/tank_mamdani_reset_comparison.py": "519a8af8129d3e3c31a4aef9b58cc95a306c50841e44de6b28843740ccc0d379",
+    "src/experiments/tank_mamdani_reset_confirmation.py": "0fc6941a7a2a9a254edfe7e924cf8d7c2a817931c35e386de30eba68794194d2",
+    "src/experiments/tank_parallel_steady_channel.py": "adf2a357063947004d080e2f7f183061b4750496a55fb9407800a0d84eb3cfda",
+    "src/experiments/tank_play_reset.py": "6d1d2132d530bea401447146afabe4fc74953b5f896bbf94ce0dcabdd43c7e79",
+    "src/experiments/tank_play_reset_confirmation.py": "655cb72c7d3df58f57b6d6dfc81c653ea2522546f044065bea9effe9ce89478c",
+    "src/experiments/wave12_fuzzy.py": "254e7f2d88b0b37eaf7c2d366ba450991d2558f6d2259ca15353d661030069d6",
+    "src/fuzzy/mamdani.py": "7b0cb498c892112f07503bebfa95316a6027eedda13c078a27af43ae28443f95",
+    "src/fuzzy/membership.py": "02d0f6c6b45323bb24dbf55735e563d44f58c612bdd9d2c6f98a8e27d60d705f",
+    "src/fuzzy/source_fis.py": "5d1ab5d0fccce3bca5a977b2999bc8fb8b80e7ef084ccb73fb66eb944d02a777",
+    "src/simulation/r24_core.py": "b810fd95fe02cc3fad769a3f5d222a905e7870af3ab3e68cc1289259c7509049",
+    "src/source_audit.py": "a16631559e4fd223cb43db584a77f8b83847291cadadd41208a9a3611414e4d3",
+    "src/stochastic/source_virtual_actuator.py": "7e0b04cafc8d3304d52473fcc4951a9b6c5acc1e1d11244213628c2e4712ec55",
+    "tests/unit/test_tank_mamdani_reset_confirmation.py": "a591ec27306b27f65777ea5ebd4f7b266539add7b226141037dc387f4071380e"
+  },
+  "provenance_sha256": "975a7ba5c3f58dfdb48fdbefbd34c47ef0a60cb1cb7fdb0029861f98c2949043",
+  "python": "3.8.5",
+  "roster": [
+    {
+      "case": {
+        "case_id": "MAMD01",
+        "control_delay_steps": 6,
+        "external_flow": 0.055,
+        "initial_state": 0.28,
+        "seed": 2026101481,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "full_dynamic_v1_play_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD01",
+        "control_delay_steps": 6,
+        "external_flow": 0.055,
+        "initial_state": 0.28,
+        "seed": 2026101481,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "type1_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD01",
+        "control_delay_steps": 6,
+        "external_flow": 0.055,
+        "initial_state": 0.28,
+        "seed": 2026101481,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "it2_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD02",
+        "control_delay_steps": 8,
+        "external_flow": 0.055,
+        "initial_state": 0.28,
+        "seed": 2026101482,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "full_dynamic_v1_play_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD02",
+        "control_delay_steps": 8,
+        "external_flow": 0.055,
+        "initial_state": 0.28,
+        "seed": 2026101482,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "type1_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD02",
+        "control_delay_steps": 8,
+        "external_flow": 0.055,
+        "initial_state": 0.28,
+        "seed": 2026101482,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "it2_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD03",
+        "control_delay_steps": 10,
+        "external_flow": -0.035,
+        "initial_state": 0.28,
+        "seed": 2026101483,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "full_dynamic_v1_play_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD03",
+        "control_delay_steps": 10,
+        "external_flow": -0.035,
+        "initial_state": 0.28,
+        "seed": 2026101483,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "type1_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD03",
+        "control_delay_steps": 10,
+        "external_flow": -0.035,
+        "initial_state": 0.28,
+        "seed": 2026101483,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "it2_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD04",
+        "control_delay_steps": 6,
+        "external_flow": -0.035,
+        "initial_state": 0.28,
+        "seed": 2026101484,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "full_dynamic_v1_play_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD04",
+        "control_delay_steps": 6,
+        "external_flow": -0.035,
+        "initial_state": 0.28,
+        "seed": 2026101484,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "type1_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD04",
+        "control_delay_steps": 6,
+        "external_flow": -0.035,
+        "initial_state": 0.28,
+        "seed": 2026101484,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "it2_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD05",
+        "control_delay_steps": 8,
+        "external_flow": 0.055,
+        "initial_state": 0.6,
+        "seed": 2026101485,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "full_dynamic_v1_play_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD05",
+        "control_delay_steps": 8,
+        "external_flow": 0.055,
+        "initial_state": 0.6,
+        "seed": 2026101485,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "type1_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD05",
+        "control_delay_steps": 8,
+        "external_flow": 0.055,
+        "initial_state": 0.6,
+        "seed": 2026101485,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "it2_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD06",
+        "control_delay_steps": 10,
+        "external_flow": 0.055,
+        "initial_state": 0.6,
+        "seed": 2026101486,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "full_dynamic_v1_play_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD06",
+        "control_delay_steps": 10,
+        "external_flow": 0.055,
+        "initial_state": 0.6,
+        "seed": 2026101486,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "type1_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD06",
+        "control_delay_steps": 10,
+        "external_flow": 0.055,
+        "initial_state": 0.6,
+        "seed": 2026101486,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "it2_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD07",
+        "control_delay_steps": 6,
+        "external_flow": -0.035,
+        "initial_state": 0.6,
+        "seed": 2026101487,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "full_dynamic_v1_play_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD07",
+        "control_delay_steps": 6,
+        "external_flow": -0.035,
+        "initial_state": 0.6,
+        "seed": 2026101487,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "type1_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD07",
+        "control_delay_steps": 6,
+        "external_flow": -0.035,
+        "initial_state": 0.6,
+        "seed": 2026101487,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "it2_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD08",
+        "control_delay_steps": 8,
+        "external_flow": -0.035,
+        "initial_state": 0.6,
+        "seed": 2026101488,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "full_dynamic_v1_play_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD08",
+        "control_delay_steps": 8,
+        "external_flow": -0.035,
+        "initial_state": 0.6,
+        "seed": 2026101488,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "type1_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD08",
+        "control_delay_steps": 8,
+        "external_flow": -0.035,
+        "initial_state": 0.6,
+        "seed": 2026101488,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "it2_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD09",
+        "control_delay_steps": 10,
+        "external_flow": 0.055,
+        "initial_state": 0.82,
+        "seed": 2026101489,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "full_dynamic_v1_play_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD09",
+        "control_delay_steps": 10,
+        "external_flow": 0.055,
+        "initial_state": 0.82,
+        "seed": 2026101489,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "type1_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD09",
+        "control_delay_steps": 10,
+        "external_flow": 0.055,
+        "initial_state": 0.82,
+        "seed": 2026101489,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "it2_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD10",
+        "control_delay_steps": 6,
+        "external_flow": 0.055,
+        "initial_state": 0.82,
+        "seed": 2026101490,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "full_dynamic_v1_play_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD10",
+        "control_delay_steps": 6,
+        "external_flow": 0.055,
+        "initial_state": 0.82,
+        "seed": 2026101490,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "type1_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD10",
+        "control_delay_steps": 6,
+        "external_flow": 0.055,
+        "initial_state": 0.82,
+        "seed": 2026101490,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "it2_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD11",
+        "control_delay_steps": 8,
+        "external_flow": -0.035,
+        "initial_state": 0.82,
+        "seed": 2026101491,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "full_dynamic_v1_play_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD11",
+        "control_delay_steps": 8,
+        "external_flow": -0.035,
+        "initial_state": 0.82,
+        "seed": 2026101491,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "type1_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD11",
+        "control_delay_steps": 8,
+        "external_flow": -0.035,
+        "initial_state": 0.82,
+        "seed": 2026101491,
+        "sensor_noise_std": 0.009
+      },
+      "gamma": 0.25,
+      "method": "it2_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD12",
+        "control_delay_steps": 10,
+        "external_flow": -0.035,
+        "initial_state": 0.82,
+        "seed": 2026101492,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "full_dynamic_v1_play_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD12",
+        "control_delay_steps": 10,
+        "external_flow": -0.035,
+        "initial_state": 0.82,
+        "seed": 2026101492,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "type1_mamdani_reset"
+    },
+    {
+      "case": {
+        "case_id": "MAMD12",
+        "control_delay_steps": 10,
+        "external_flow": -0.035,
+        "initial_state": 0.82,
+        "seed": 2026101492,
+        "sensor_noise_std": 0.019
+      },
+      "gamma": 0.25,
+      "method": "it2_mamdani_reset"
+    }
+  ],
+  "run_count": 36,
+  "schema": "tank-mamdani-reset-confirmation-protocol-v1"
+}

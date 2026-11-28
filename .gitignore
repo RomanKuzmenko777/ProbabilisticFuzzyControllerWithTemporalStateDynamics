@@ -1,0 +1,11 @@
+.local/
+.venv/
+.runtime/
+__pycache__/
+*.py[cod]
+runs/
+**/*.jsonl
+*.preparing
+source_materials/VirtualActuator/
+.DS_Store
+Thumbs.db

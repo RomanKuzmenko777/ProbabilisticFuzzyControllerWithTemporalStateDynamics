@@ -1,0 +1,5 @@
+﻿comparison,metric,article_median_percent,recomputed_median_percent,article_ci_low,article_ci_high,recomputed_ci_low,recomputed_ci_high,matches_article
+type1_mamdani_reset,iae,-21.03,-21.03320625836672,-32.95,-5.92,-32.94622900692938,-5.924234614034912,True
+type1_mamdani_reset,tv,-92.29,-92.28705370034719,-93.36,-89.24,-93.35539743081812,-89.24160552310761,True
+it2_mamdani_reset,iae,-24.82,-24.820057934747098,-36.05,-6.12,-36.05306131641558,-6.124439033131806,True
+it2_mamdani_reset,tv,-92.64,-92.63627586236906,-93.46,-89.57,-93.45896649281413,-89.56865163563677,True

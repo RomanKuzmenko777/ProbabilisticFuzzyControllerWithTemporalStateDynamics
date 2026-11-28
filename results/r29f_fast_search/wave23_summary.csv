@@ -1,0 +1,3 @@
+comparator,primary,pass_count,cell_gate_pass,aggregate_support_gate_pass,claim_supported,tv_ci95_low,total_iae_ci95_high
+wave12:it2:fou0.05,True,18,True,True,True,0.31276832491094875,0.05360079063179006
+wave12:tsk:scale0.8,False,11,False,True,False,0.24832247546333075,0.0691697948601272

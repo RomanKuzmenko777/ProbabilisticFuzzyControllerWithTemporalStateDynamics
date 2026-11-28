@@ -1,0 +1,11 @@
+{
+  "non_numerical_changes": [
+    {
+      "path": "tests/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "publication_sha256": "cd8c715e4f8e7b20880c48d1d13f047dd94a0fb724063e28dc8b4046bd659c85",
+      "reason": "Select the relevant public test suite instead of historical workspace lifecycle tests"
+    }
+  ],
+  "numerical_kernel_files_modified": []
+}

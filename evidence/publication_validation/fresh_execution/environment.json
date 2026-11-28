@@ -1,0 +1,11 @@
+{
+  "python": "3.8.5 (tags/v3.8.5:580fbb0, Jul 20 2020, 15:57:54) [MSC v.1924 64 bit (AMD64)]",
+  "numpy": "1.24.4",
+  "platform": "Windows-10-10.0.26100-SP0",
+  "arithmetic_overrides": false,
+  "files_checked": 167,
+  "manifest_sha256": "ca30056a86a776f641f1f90862a623b540d07098f7b0279f84ef93718a487513",
+  "suite": "all-available",
+  "workers": 3,
+  "interpretation": "New reproduction on original scenarios; not a new independent confirmation sample."
+}

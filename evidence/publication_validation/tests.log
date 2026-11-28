@@ -1,0 +1,45 @@
+test_asymmetric_sampled_profile_has_manual_trapezoid_centroid (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_exact_confidence_terms_required (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_grid_refinement_determinism_and_immutable_diagnostics (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_invalid_grids_and_unordered_inputs_rejected (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_large_offset_narrow_grid_centroid_is_finite_and_stable (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_max_aggregation_of_multiple_terms (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_min_and_product_can_change_two_term_centroid (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_min_clipping_and_product_scaling_differ (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_operator_method_and_membership_configuration_are_explicit (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_overflowing_total_span_with_finite_adjacent_steps (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_shoulder_breakpoints_and_inclusive_grid_endpoints (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_symmetric_triangle_centroid_and_area (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_wide_symmetric_grid_uses_scaled_spatial_fallback (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_zero_area_rejected (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_controller_no_rng_selection_and_output_equations (tests.test_temporal_banks.MeanFieldPFCTests) ... ok
+test_dynamic_program_equals_all_sign_sequences (tests.test_temporal_banks.MeanFieldPFCTests) ... ok
+test_large_seeded_bank_mc_converges_to_mean_field (tests.test_temporal_banks.MeanFieldPFCTests) ... ok
+test_transition_endpoints_and_reachable_state_closure (tests.test_temporal_banks.MeanFieldPFCTests) ... ok
+test_transition_rows_and_long_mass_conservation (tests.test_temporal_banks.MeanFieldPFCTests) ... ok
+test_zero_active_endpoint_and_conservation_diagnostics (tests.test_temporal_banks.MeanFieldPFCTests) ... ok
+test_reset_guard_uses_strict_documented_sign_conditions (tests.unit.test_tank_play_reset.TankPlayResetTests) ... ok
+test_reset_is_only_before_one_existing_play_step (tests.unit.test_tank_play_reset.TankPlayResetTests) ... ok
+test_feedforward_correction_clip_preserves_original_operation_order (tests.unit.test_tank_play_reset.TankPlayResetTests) ... ok
+test_legacy_metric_builder_smoke_has_required_projection_arrays (tests.unit.test_tank_play_reset.TankPlayResetTests) ... ok
+test_reset_does_not_change_dynamic_step_clock_or_input_sources (tests.unit.test_tank_play_reset.TankPlayResetTests) ... ok
+test_frozen_roster_is_exactly_36_with_common_gamma (tests.unit.test_tank_mamdani_reset_confirmation.MamdaniResetConfirmationTests) ... ok
+test_pfc_only_physical_gate_reports_three_metric_effects_and_tradeoff (tests.unit.test_tank_mamdani_reset_confirmation.MamdaniResetConfirmationTests) ... ok
+test_candidate_factories_are_same_profile_and_it2_width_is_fixed_without_simulation (tests.unit.test_tank_mamdani_reset_comparison.MamdaniResetComparisonTests) ... ok
+test_admissibility_selection_no_fallback_and_deterministic_ties (tests.unit.test_tank_mamdani_reset_comparison.MamdaniResetComparisonTests) ... ok
+test_pairwise_adverse_ties_dominance_and_relative_gate (tests.unit.test_tank_mamdani_reset_comparison.MamdaniResetComparisonTests) ... ok
+test_factorial_is_exactly_s0_on_saved_confirmation_cases (tests.unit.test_tank_play_reset_factorial.TankPlayResetFactorialTests) ... ok
+test_interaction_is_per_case_absolute_and_matches_both_identities (tests.unit.test_tank_play_reset_factorial.TankPlayResetFactorialTests) ... ok
+test_stationary_factory_and_no_reset_single_play_under_would_reset_guard (tests.unit.test_tank_play_reset_factorial.TankPlayResetFactorialTests) ... ok
+test_interaction_median_is_aggregated_after_per_case_differencing (tests.unit.test_tank_play_reset_factorial.TankPlayResetFactorialTests) ... ok
+test_delayed_channel_has_no_early_delivery_and_first_maturity_is_tick_six (tests.unit.test_tank_measured_rate_robustness.MeasuredRateEstimatorTests) ... ok
+test_estimator_api_accepts_only_delivered_measurement_fields (tests.unit.test_tank_measured_rate_robustness.MeasuredRateEstimatorTests) ... ok
+test_raw_level_sensor_sign_and_driver_preserve_error (tests.unit.test_tank_measured_rate_robustness.MeasuredRateEstimatorTests) ... ok
+test_trace_roster_is_unique_and_includes_validation_inputs (tests.unit.test_tank_measured_rate_robustness.MeasuredRateEstimatorTests) ... ok
+test_reset_is_strict_and_one_play_update_is_called_once (tests.unit.test_tank_measured_rate_robustness.MeasuredRateEstimatorTests) ... ok
+test_controller_factories_keep_stationary_clock_at_zero (tests.unit.test_tank_measured_rate_robustness.MeasuredRateEstimatorTests) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 10.970s
+
+OK

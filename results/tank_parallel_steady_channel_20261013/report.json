@@ -1,0 +1,289 @@
+{
+  "baseline_input_hashes": {
+    "results/tank_49rule_two_stage_20261013/calibration/protocol_frozen.json": "8ec48658cfa562e51cccb0a21b1432f2385a075e1a78e227ba1b362ba4093b50",
+    "results/tank_49rule_two_stage_20261013/calibration/raw_traces.jsonl": "9489726e8e965a9285bc2cf66e8a45d2e4a912853408b27c055d183184472e84",
+    "results/tank_49rule_two_stage_20261013/calibration/report.json": "0e435b3eaf5fcee5fdaec65139ec898d4ddb622ceb450772ada098a113c933e1"
+  },
+  "config_sha256": "69edbd5eb63da7d8de1e064dfc663d4cde1984fa75cbe0427262670fe1aa1b7d",
+  "new_run_metrics": [
+    {
+      "case_id": "CAL1",
+      "metrics": {
+        "command_saturation_count": 13,
+        "conditioner_saturation_count": 80,
+        "coverage_projection_count": 0,
+        "dynamic_bank_max_mass_sum_error": 2.6645352591003757e-15,
+        "dynamic_bank_minimum_mass": 0.0,
+        "event_true_state_iae": 0.504749595187284,
+        "finite": true,
+        "latent_max": 0.7323145921163325,
+        "latent_min": 0.2516432357144995,
+        "latent_out_of_range_updates": 0,
+        "max_true_absolute_level_error": 0.39835676428550054,
+        "plant_clipping_count": 0,
+        "post_event_true_state_iae": 0.33004621345302676,
+        "pre_play_normalized_request_tv": 1.6638962770891577,
+        "recovered_by_60_seconds": true,
+        "recovery_time_seconds": 1.8000000000000007,
+        "stationary_bank_max_residual": 2.220446049250313e-16,
+        "tail100_in_band_count": 100,
+        "tail100_max_abs_error": 0.0027180707984250096,
+        "tail100_state_bias": 0.0023090630492677766,
+        "tail100_state_max": 0.652718070798425,
+        "tail100_state_min": 0.6520923206000536,
+        "tail100_target_crossings": 0,
+        "terminal_abs_error": 0.0020923206000535988,
+        "whole_horizon_normalized_command_tv": 1.2947095658174763,
+        "whole_horizon_true_state_iae": 1.9933403016436575
+      }
+    },
+    {
+      "case_id": "CAL2",
+      "metrics": {
+        "command_saturation_count": 0,
+        "conditioner_saturation_count": 22,
+        "coverage_projection_count": 0,
+        "dynamic_bank_max_mass_sum_error": 1.7763568394002505e-15,
+        "dynamic_bank_minimum_mass": 0.0,
+        "event_true_state_iae": 0.821482132525069,
+        "finite": true,
+        "latent_max": 0.6624978495542512,
+        "latent_min": 0.4529219251882529,
+        "latent_out_of_range_updates": 0,
+        "max_true_absolute_level_error": 0.1970780748117471,
+        "plant_clipping_count": 0,
+        "post_event_true_state_iae": 0.23678211534282134,
+        "pre_play_normalized_request_tv": 1.1164299799234145,
+        "recovered_by_60_seconds": true,
+        "recovery_time_seconds": 0.7000000000000028,
+        "stationary_bank_max_residual": 2.220446049250313e-16,
+        "tail100_in_band_count": 100,
+        "tail100_max_abs_error": 0.011469251327873353,
+        "tail100_state_bias": 0.0004472274954626454,
+        "tail100_state_max": 0.6614692513278734,
+        "tail100_state_min": 0.6405552425459812,
+        "tail100_target_crossings": 3,
+        "terminal_abs_error": 0.00027215604028851814,
+        "whole_horizon_normalized_command_tv": 0.4107808710854004,
+        "whole_horizon_true_state_iae": 1.5209499323952107
+      }
+    },
+    {
+      "case_id": "CAL3",
+      "metrics": {
+        "command_saturation_count": 37,
+        "conditioner_saturation_count": 56,
+        "coverage_projection_count": 0,
+        "dynamic_bank_max_mass_sum_error": 2.220446049250313e-15,
+        "dynamic_bank_minimum_mass": 0.0,
+        "event_true_state_iae": 0.9946788410752072,
+        "finite": true,
+        "latent_max": 0.8204974577366627,
+        "latent_min": 0.562892049081258,
+        "latent_out_of_range_updates": 0,
+        "max_true_absolute_level_error": 0.1704974577366627,
+        "plant_clipping_count": 0,
+        "post_event_true_state_iae": 0.19734388520696308,
+        "pre_play_normalized_request_tv": 2.124218077588511,
+        "recovered_by_60_seconds": true,
+        "recovery_time_seconds": 1.0,
+        "stationary_bank_max_residual": 2.220446049250313e-16,
+        "tail100_in_band_count": 100,
+        "tail100_max_abs_error": 0.0026577069090631955,
+        "tail100_state_bias": 0.000421738530984731,
+        "tail100_state_max": 0.6526577069090632,
+        "tail100_state_min": 0.6480585080925676,
+        "tail100_target_crossings": 8,
+        "terminal_abs_error": 0.0021538049459743913,
+        "whole_horizon_normalized_command_tv": 1.0997106123384495,
+        "whole_horizon_true_state_iae": 1.4009749162752358
+      }
+    }
+  ],
+  "protocol_sha256": "562b242c0419a8ebd606fbf3d1e329167a3833b0c74d928b651844b5506418a1",
+  "provenance_sha256": "b05f86625ac210027dd45e24c7893310978517e5e8b9d5d19c9c4b6bfebd64c0",
+  "schema": "tank-parallel-steady-channel-report-v1",
+  "scope": [
+    "Three CAL cases only.",
+    "Six saved calibration baseline rows plus three new blended-channel rows; no new baseline runs.",
+    "Dynamic source banks advance once every physical step; steady output is computed from the same current term memberships.",
+    "One shared play update, one conditioner update, and one plant update per physical step.",
+    "No confirmation outcomes, tuning, or source controller/FIS/plant edits."
+  ],
+  "summary": {
+    "all_three_cases_pass": false,
+    "interpretation_limit": "Three calibration cases only; the blended channel is a distinct architecture, and this diagnostic is not independent confirmation.",
+    "nine_row_comparison_table": [
+      {
+        "case_id": "CAL1",
+        "event_true_state_iae": 0.5877552949096538,
+        "finite": true,
+        "latent_out_of_range_updates": 0,
+        "method": "full_dynamic_v1",
+        "pre_play_normalized_request_tv": 1.3849121315925992,
+        "source": "saved",
+        "tail100_in_band_count": 100,
+        "whole_horizon_normalized_command_tv": 1.0754448454626258,
+        "whole_horizon_true_state_iae": 1.901455245601165
+      },
+      {
+        "case_id": "CAL1",
+        "event_true_state_iae": 1.1807877512984069,
+        "finite": true,
+        "latent_out_of_range_updates": 0,
+        "method": "stationary_banks_same_play",
+        "pre_play_normalized_request_tv": 2.2696259076247767,
+        "source": "saved",
+        "tail100_in_band_count": 100,
+        "whole_horizon_normalized_command_tv": 1.133970286118704,
+        "whole_horizon_true_state_iae": 2.97367997343879
+      },
+      {
+        "case_id": "CAL1",
+        "event_true_state_iae": 0.504749595187284,
+        "finite": true,
+        "latent_out_of_range_updates": 0,
+        "method": "parallel_steady_beta_0.25",
+        "pre_play_normalized_request_tv": 1.6638962770891577,
+        "source": "new",
+        "tail100_in_band_count": 100,
+        "whole_horizon_normalized_command_tv": 1.2947095658174763,
+        "whole_horizon_true_state_iae": 1.9933403016436575
+      },
+      {
+        "case_id": "CAL2",
+        "event_true_state_iae": 1.1043363208525903,
+        "finite": true,
+        "latent_out_of_range_updates": 0,
+        "method": "full_dynamic_v1",
+        "pre_play_normalized_request_tv": 1.0056516793673669,
+        "source": "saved",
+        "tail100_in_band_count": 100,
+        "whole_horizon_normalized_command_tv": 0.5690429209180692,
+        "whole_horizon_true_state_iae": 2.1676694880037526
+      },
+      {
+        "case_id": "CAL2",
+        "event_true_state_iae": 1.0491107740748673,
+        "finite": true,
+        "latent_out_of_range_updates": 0,
+        "method": "stationary_banks_same_play",
+        "pre_play_normalized_request_tv": 3.306878108229878,
+        "source": "saved",
+        "tail100_in_band_count": 100,
+        "whole_horizon_normalized_command_tv": 1.2408446439468979,
+        "whole_horizon_true_state_iae": 1.9040337528642142
+      },
+      {
+        "case_id": "CAL2",
+        "event_true_state_iae": 0.821482132525069,
+        "finite": true,
+        "latent_out_of_range_updates": 0,
+        "method": "parallel_steady_beta_0.25",
+        "pre_play_normalized_request_tv": 1.1164299799234145,
+        "source": "new",
+        "tail100_in_band_count": 100,
+        "whole_horizon_normalized_command_tv": 0.4107808710854004,
+        "whole_horizon_true_state_iae": 1.5209499323952107
+      },
+      {
+        "case_id": "CAL3",
+        "event_true_state_iae": 1.1596739884078875,
+        "finite": true,
+        "latent_out_of_range_updates": 0,
+        "method": "full_dynamic_v1",
+        "pre_play_normalized_request_tv": 1.3218395065928832,
+        "source": "saved",
+        "tail100_in_band_count": 100,
+        "whole_horizon_normalized_command_tv": 0.9851780265689608,
+        "whole_horizon_true_state_iae": 1.8948852195953607
+      },
+      {
+        "case_id": "CAL3",
+        "event_true_state_iae": 0.970109384833498,
+        "finite": true,
+        "latent_out_of_range_updates": 0,
+        "method": "stationary_banks_same_play",
+        "pre_play_normalized_request_tv": 6.01311279161807,
+        "source": "saved",
+        "tail100_in_band_count": 100,
+        "whole_horizon_normalized_command_tv": 2.7459039012015807,
+        "whole_horizon_true_state_iae": 1.5027834358360679
+      },
+      {
+        "case_id": "CAL3",
+        "event_true_state_iae": 0.9946788410752072,
+        "finite": true,
+        "latent_out_of_range_updates": 0,
+        "method": "parallel_steady_beta_0.25",
+        "pre_play_normalized_request_tv": 2.124218077588511,
+        "source": "new",
+        "tail100_in_band_count": 100,
+        "whole_horizon_normalized_command_tv": 1.0997106123384495,
+        "whole_horizon_true_state_iae": 1.4009749162752358
+      }
+    ],
+    "paired_descriptive_vs_stationary_same_gamma": [
+      {
+        "case_id": "CAL1",
+        "new_iae_minus_saved_stationary_iae": -0.9803396717951327,
+        "new_tv_minus_saved_stationary_tv": 0.16073927969877233
+      },
+      {
+        "case_id": "CAL2",
+        "new_iae_minus_saved_stationary_iae": -0.38308382046900347,
+        "new_tv_minus_saved_stationary_tv": -0.8300637728614975
+      },
+      {
+        "case_id": "CAL3",
+        "new_iae_minus_saved_stationary_iae": -0.10180851956083203,
+        "new_tv_minus_saved_stationary_tv": -1.6461932888631312
+      }
+    ],
+    "per_case_screening": {
+      "CAL1": {
+        "admissible": true,
+        "final_tv_relative_increase_vs_saved_v1": 0.20388281303308411,
+        "iae_reduction_vs_saved_v1": -0.04832354390410172,
+        "passes_frozen_screen": false
+      },
+      "CAL2": {
+        "admissible": true,
+        "final_tv_relative_increase_vs_saved_v1": -0.278119705939467,
+        "iae_reduction_vs_saved_v1": 0.2983478612341949,
+        "passes_frozen_screen": true
+      },
+      "CAL3": {
+        "admissible": true,
+        "final_tv_relative_increase_vs_saved_v1": 0.11625572503719618,
+        "iae_reduction_vs_saved_v1": 0.26065447036712647,
+        "passes_frozen_screen": false
+      }
+    },
+    "small_domain_recommendation": false
+  },
+  "unchanged_source_hashes_before_and_after": {
+    "config/r24_simulation.json": "b111e09074685b96619190b9129011bd83c0aa24f858d54084000e0a171aa5c7",
+    "config/source_derived_profiles.json": "9577f4dc19a66fb86df868335b484e5b9be260bf3025e1358127121aee4801b2",
+    "config/tank_49rule_nominal_validation.json": "9cfc06317cde1d280e90e33018df08528ff46146ce0669859ed074c061438827",
+    "config/tank_49rule_two_stage_20261013.json": "72a0dffb0a18ccaa844cf41c9b1b3dcc758fe3a3df68cba2a8715db769b60285",
+    "config/tank_parallel_steady_channel_20261013.json": "69edbd5eb63da7d8de1e064dfc663d4cde1984fa75cbe0427262670fe1aa1b7d",
+    "results/tank_49rule_two_stage_20261013/calibration/protocol_frozen.json": "8ec48658cfa562e51cccb0a21b1432f2385a075e1a78e227ba1b362ba4093b50",
+    "results/tank_49rule_two_stage_20261013/calibration/raw_traces.jsonl": "9489726e8e965a9285bc2cf66e8a45d2e4a912853408b27c055d183184472e84",
+    "results/tank_49rule_two_stage_20261013/calibration/report.json": "0e435b3eaf5fcee5fdaec65139ec898d4ddb622ceb450772ada098a113c933e1",
+    "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis": "820add0eef94ab8b53853fc858cd5b3fa6febc7b7cb32de8f4a7d3517c3bd357",
+    "source_materials/RobotSimulationUpdatedRulesV14.fis": "989ae6b356a589d869dd4b38141da9496eecc7d6be10c060df94db57748c90dc",
+    "src/experiments/mean_field_pfc.py": "b545204523df638710951fb706640a78dcf48f62966509e0ad95a313f4ff4f55",
+    "src/experiments/r29f_fast_search.py": "c6fe7a5c3926a682a5c32b8e4ddd3003d0dbb01cce4211369d47f2b1b5b6371f",
+    "src/experiments/tank_49rule_candidate.py": "7ed42b74e5c15f7f92e8035cccaafd0805cdbebf7017a6498d91141d7d5b5979",
+    "src/experiments/tank_49rule_two_stage.py": "b7ec094c0094fe031c92174b40b70b4245da37cd7dac8ef446c7984cacce6497",
+    "src/experiments/tank_completion.py": "e00a943ddf3e37e34086cb245f7474438459b41b454cec5ff961b0061c1d8977",
+    "src/experiments/tank_parallel_steady_channel.py": "adf2a357063947004d080e2f7f183061b4750496a55fb9407800a0d84eb3cfda",
+    "src/experiments/wave12_fuzzy.py": "254e7f2d88b0b37eaf7c2d366ba450991d2558f6d2259ca15353d661030069d6",
+    "src/fuzzy/mamdani.py": "7b0cb498c892112f07503bebfa95316a6027eedda13c078a27af43ae28443f95",
+    "src/fuzzy/membership.py": "02d0f6c6b45323bb24dbf55735e563d44f58c612bdd9d2c6f98a8e27d60d705f",
+    "src/fuzzy/source_fis.py": "5d1ab5d0fccce3bca5a977b2999bc8fb8b80e7ef084ccb73fb66eb944d02a777",
+    "src/simulation/r24_core.py": "b810fd95fe02cc3fad769a3f5d222a905e7870af3ab3e68cc1289259c7509049",
+    "src/stochastic/source_virtual_actuator.py": "7e0b04cafc8d3304d52473fcc4951a9b6c5acc1e1d11244213628c2e4712ec55"
+  }
+}

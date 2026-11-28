@@ -1,0 +1,13 @@
+{
+  "original_path": "tests/regression/test_mean_field_pfc.py",
+  "original_sha256": "c85b6e4ea463260aa2e0ffac40576d640f555f56e31169227ca2a19c5e5d38b5",
+  "retained_kernel_tests": [
+    "test_transition_endpoints_and_reachable_state_closure",
+    "test_transition_rows_and_long_mass_conservation",
+    "test_dynamic_program_equals_all_sign_sequences",
+    "test_large_seeded_bank_mc_converges_to_mean_field",
+    "test_controller_no_rng_selection_and_output_equations",
+    "test_zero_active_endpoint_and_conservation_diagnostics"
+  ],
+  "excluded": "Unrelated exploratory search and selection tests"
+}

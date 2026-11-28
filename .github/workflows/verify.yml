@@ -1,0 +1,72 @@
+name: Verify available article evidence
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      suite:
+        description: Fresh simulations to execute on actual Python 3.8.5
+        required: true
+        default: main
+        type: choice
+        options:
+          - main
+          - all-available
+
+permissions:
+  contents: read
+
+jobs:
+  verification:
+    runs-on: windows-2022
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install hash-pinned reference runtime
+        shell: pwsh
+        run: .\tools\setup_windows.ps1
+      - name: Audit saved evidence and disclose article coverage
+        shell: pwsh
+        run: |
+          & '.\.local\python385\python.exe' -X utf8 reproduce.py verify
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $report = Get-Content 'runs/saved_data_verification/verification.json' -Raw | ConvertFrom-Json
+          "Available evidence: PASS. Full article coverage: $($report.article_coverage_complete)." >> $env:GITHUB_STEP_SUMMARY
+          if (-not $report.article_coverage_complete) {
+            Write-Output '::warning::Four original article series are missing; available-data success does not mean full-article verification.'
+            'Four missing original series are listed in paper/coverage.json.' >> $env:GITHUB_STEP_SUMMARY
+          }
+      - name: Run relevant computational tests
+        shell: pwsh
+        run: |
+          & '.\.local\python385\python.exe' -X utf8 reproduce.py test
+          exit $LASTEXITCODE
+      - name: Authenticate original retained bytes
+        shell: pwsh
+        run: |
+          & '.\.local\python385\python.exe' -X utf8 tools/audit_original_bytes.py
+          exit $LASTEXITCODE
+      - name: Execute fresh simulations
+        if: github.event_name == 'workflow_dispatch'
+        shell: pwsh
+        env:
+          REPRO_SUITE: ${{ inputs.suite }}
+        run: |
+          & '.\.local\python385\python.exe' -X utf8 -u reproduce.py run --suite $env:REPRO_SUITE --workers 3
+          exit $LASTEXITCODE
+      - name: Preserve verification reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: available-evidence-verification
+          path: |
+            runs/tests/
+            runs/original_bytes/
+            runs/saved_data_verification/
+            runs/reproduce_*/report.json
+            runs/reproduce_*/comparison.csv
+            runs/reproduce_*/metrics.csv
+            runs/reproduce_*/environment.json
+            runs/reproduce_*/manifest_used.json
+          if-no-files-found: warn

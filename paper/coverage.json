@@ -1,0 +1,14 @@
+{
+  "schema": "article-evidence-coverage-v1",
+  "scope": "All experimental series described in the supplied article; no unavailable historical data are invented or reconstructed.",
+  "series": [
+    {"id": "main", "article_location": "Table 4 block A; Table 5; Figure 2", "status": "available", "trajectories": 36, "reference": "results/tank_mamdani_reset_confirmation_20261015"},
+    {"id": "initial_calibration", "article_location": "Section 2.5 initial gamma grid 0.25, 0.5, 1.0", "status": "available", "trajectories": 21, "reference": "results/tank_mamdani_reset_comparison_20261015; 3 PFC rows in results/tank_play_reset_20261013", "note": "The initial no-eligible-gamma outcome and revised confirmation criterion are retained."},
+    {"id": "reset_ablation", "article_location": "Table 6 block A", "status": "available", "trajectories": 48, "reference": "results/tank_play_reset_confirmation_20261014; results/tank_play_reset_factorial_20261014"},
+    {"id": "measured_pfc_reference", "article_location": "PFC reference component of Section 3.2 estimated-rate diagnostic", "status": "supporting_reference_only", "trajectories": 12, "reference": "results/tank_measured_rate_robustness_20261014", "note": "Contains dynamic and stationary PFC with ideal/estimated rate. It does not contain the article's additional Mamdani runs."},
+    {"id": "extended_gamma_and_retuned_comparison", "article_location": "Table 4 block B; extended gamma grid in Sections 2.5 and 3.2", "status": "missing_original_files", "note": "No source code, frozen protocol or raw data for the added gamma values 0.0625/0.125 and the retuned Mamdani comparison were supplied."},
+    {"id": "pfc_gamma_sensitivity", "article_location": "Sections 2.5 and 3.2: PFC gamma 0.125/0.25/0.5", "status": "missing_original_files", "note": "The six additional PFC trajectories and the sensitivity-study protocol were not supplied."},
+    {"id": "measured_rate_mamdani_comparison", "article_location": "Sections 2.5 and 3.2: three controllers with causal estimated rate", "status": "missing_original_files", "note": "The 12 additional Mamdani trajectories are missing. The available 12-row PFC-versus-stationary reference is a different study and is labeled separately."},
+    {"id": "temporal_readiness_ablation", "article_location": "Table 6 block B; abstract reductions 77.43% / 68.76%", "status": "missing_original_files", "note": "No original readiness-factorial protocol, implementation or 36 new trajectories were supplied. The reset factorial in Table 6 block A cannot substitute for this study."}
+  ]
+}

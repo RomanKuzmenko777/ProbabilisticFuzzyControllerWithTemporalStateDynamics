@@ -1,0 +1,131 @@
+{
+  "arms": [
+    "full_dynamic_v1_play_reset",
+    "conditional_steady_beta_0.25_play_reset"
+  ],
+  "baseline_inputs": {
+    "conditional_protocol_path": "results/tank_conditional_steady_channel_20261013/protocol_frozen.json",
+    "conditional_raw_path": "results/tank_conditional_steady_channel_20261013/raw_traces.jsonl",
+    "conditional_report_path": "results/tank_conditional_steady_channel_20261013/report.json",
+    "v1_protocol_path": "results/tank_49rule_two_stage_20261013/calibration/protocol_frozen.json",
+    "v1_raw_path": "results/tank_49rule_two_stage_20261013/calibration/raw_traces.jsonl",
+    "v1_report_path": "results/tank_49rule_two_stage_20261013/calibration/report.json"
+  },
+  "cases": [
+    {
+      "case_id": "CAL1",
+      "control_delay_steps": 5,
+      "external_flow": 0.08,
+      "initial_state": 0.35,
+      "seed": 2026101351,
+      "sensor_noise_std": 0.0
+    },
+    {
+      "case_id": "CAL2",
+      "control_delay_steps": 7,
+      "external_flow": -0.06,
+      "initial_state": 0.65,
+      "seed": 2026101352,
+      "sensor_noise_std": 0.01
+    },
+    {
+      "case_id": "CAL3",
+      "control_delay_steps": 9,
+      "external_flow": 0.12,
+      "initial_state": 0.85,
+      "seed": 2026101353,
+      "sensor_noise_std": 0.015
+    }
+  ],
+  "invariants": {
+    "physical_steps_per_run": 600,
+    "play_operator_calls_per_physical_step": 1,
+    "roster_rows": 6,
+    "unchanged": [
+      "49-rule profile",
+      "original dynamic bank m=1 update each physical step",
+      "same-current-mu stationary selector only in conditional arm",
+      "same source terms and aggregation/readiness",
+      "single original alpha=.75 play per physical step",
+      "feedforward and downstream conditioner",
+      "plant/noise/sample-clock"
+    ]
+  },
+  "metrics": {
+    "comparisons": "Compare each new arm with its same-case saved no-reset baseline; report conditional-reset versus v1-reset and the descriptive 2x2 difference-in-differences without causal shared-input claims.",
+    "primary": [
+      "whole_horizon_true_state_iae",
+      "whole_horizon_normalized_command_tv",
+      "maximum_executed_final_normalized_command_step_jump"
+    ],
+    "screening_vs_original_v1": "Each of the three conditional reset cases must individually show IAE reduction>=10%, final normalized TV increase<=10%, finite, zero latent out-of-range updates, and all last 100 states within target +/-0.05; all three must pass for the small-domain screen.",
+    "state_bias": "Report terminal signed x[599]-target and tail100 mean signed state bias separately.",
+    "tv": "Whole-horizon TV is 599 increments k=1..599; no startup jump. Report initial 0-to-first output jump as a separate sensitivity."
+  },
+  "model": {
+    "conditioner": {
+      "command_limits_controller_units": [
+        -85.0,
+        85.0
+      ],
+      "rate_limit_controller_units_per_second": 10.0
+    },
+    "correction_gain": 0.25,
+    "dt_seconds": 0.1,
+    "effectiveness_loss": 0.0,
+    "error_delay_steps": 2,
+    "external_flow_event_steps": [
+      120,
+      240
+    ],
+    "gain": 1.0,
+    "nominal_feedforward_normalized": 0.08217283950617285,
+    "plant_noise": "Reuse the original 600-step CAL sensor innovation streams and original ScreeningPlant.step through the saved two-stage runner's LongHorizonTank adapter.",
+    "play": {
+      "alpha": 0.75,
+      "deadband_controller_units": 1.5
+    },
+    "requested_target_clip_controller_units": [
+      0.0,
+      85.0
+    ],
+    "reset_rule": "At each physical step, before exactly one existing play update: if observed_e*previous_saved_play<0 AND observed_e*q_before_play>=0 then use previous_play=0; otherwise use previous_saved_play. No epsilon or added threshold.",
+    "selection_rule": "Conditional arm uses the unchanged beta=.25 iff observed_e*(q_steady-q_dynamic)>0 selector, otherwise beta=0, including equality.",
+    "steps": 600,
+    "target": 0.65
+  },
+  "provenance_paths": [
+    "config/tank_play_reset_20261013.json",
+    "config/tank_conditional_steady_channel_20261013.json",
+    "config/tank_parallel_steady_channel_20261013.json",
+    "config/tank_49rule_two_stage_20261013.json",
+    "config/r24_simulation.json",
+    "config/source_derived_profiles.json",
+    "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis",
+    "source_materials/RobotSimulationUpdatedRulesV14.fis",
+    "src/experiments/tank_play_reset.py",
+    "src/experiments/tank_conditional_steady_channel.py",
+    "src/experiments/tank_parallel_steady_channel.py",
+    "src/experiments/tank_49rule_two_stage.py",
+    "src/experiments/tank_49rule_candidate.py",
+    "src/experiments/tank_completion.py",
+    "src/experiments/r29f_fast_search.py",
+    "src/experiments/mean_field_pfc.py",
+    "src/experiments/wave12_fuzzy.py",
+    "src/fuzzy/source_fis.py",
+    "src/fuzzy/mamdani.py",
+    "src/fuzzy/membership.py",
+    "src/simulation/r24_core.py",
+    "src/stochastic/source_virtual_actuator.py",
+    "results/tank_49rule_two_stage_20261013/calibration/protocol_frozen.json",
+    "results/tank_49rule_two_stage_20261013/calibration/report.json",
+    "results/tank_49rule_two_stage_20261013/calibration/raw_traces.jsonl",
+    "results/tank_conditional_steady_channel_20261013/protocol_frozen.json",
+    "results/tank_conditional_steady_channel_20261013/report.json",
+    "results/tank_conditional_steady_channel_20261013/raw_traces.jsonl"
+  ],
+  "purpose": "Offline-frozen two-arm CAL1-CAL3 diagnostic of a strict pre-play state reset guard; no tuning or confirmation cases.",
+  "schema": "tank-play-reset-v1",
+  "scope": "Exactly six new CAL trajectories. Three saved v1 and three saved conditional no-reset trajectories are read-only references. No confirmation data, retuning, or modifications to old sources/results.",
+  "study_id": "calibration_play_state_reset_diagnostic"
+}

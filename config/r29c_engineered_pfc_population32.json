@@ -1,0 +1,26 @@
+{
+  "schema": "engineered-pfc-config-v1",
+  "name": "engineered_pfc_v1",
+  "profile_class": "engineering_choice_not_source_claim",
+  "provenance": {
+    "fis_profile": "supplied_fis_v14_mamdani",
+    "fis_source": "source_materials/RobotSimulationUpdatedRulesV14.fis",
+    "fis_sha256": "989ae6b356a589d869dd4b38141da9496eecc7d6be10c060df94db57748c90dc",
+    "source_manifest": "source_materials/manifest.json",
+    "actuator_repository": "https://github.com/RomanKuzmenko777/VirtualActuator.git",
+    "actuator_commit": "2c749366a9f94cf1b7c99bef59c6f7c88271a090"
+  },
+  "population_per_term": 32,
+  "seed": 20260301,
+  "rng_policy": "python_random.Random explicit seed; term order then actuator index; no System.Random parity",
+  "startup_selection_override_steps": 2,
+  "update_policy": "every actuator in every output-term bank receives exactly one source-semantic roulette-selected sign per valid FIS step",
+  "aggregation_policy": "mu per output term is max of FIS weighted rule firings for that consequent, in FIS output MF order",
+  "evidence_transform": "cf=2*mu-1; source Roulette piecewise map; select +1 iff draw<=p",
+  "selection_policy": "during the first startup_selection_override_steps choose first max-mu term while all actuator banks still update; this is an engineering selection override, not physical actuator warmup completion or proof of activation latency; afterwards choose first max A/M term if any bank has A>0; if no active actuators choose first max-mu term; ties preserve FIS output MF order",
+  "confidence_policy": "selected bank active fraction A/M when active-fraction selection applies; otherwise selected term mu",
+  "reliability_policy": "selected bank non-PE fraction (P+A)/M after update",
+  "zero_area_policy": "reject before any random draw; no bank state changes",
+  "reset_policy": "reset(seed optional) restores every actuator to PE and resets the current Python seeded stream or scripted stream to its beginning; each reset opens a distinct restorable stream identity",
+  "snapshot_policy": "immutable same-instance token-bound snapshot captures all actuator counters/states, step/draw counts, seed, and RNG state; restore validates issued stream/seed history, exact RNG fingerprint, step-draw relation, unique ordered banks, reachable actuator states, and integrity before atomic mutation; snapshots cannot cross engine instances"
+}

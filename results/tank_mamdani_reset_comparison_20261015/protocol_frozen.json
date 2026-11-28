@@ -1,0 +1,577 @@
+{
+  "checkpoint_policy": "Exactly one unique validated 600-step row for every family/gamma/CAL tuple; keep all completed rows and never replace or retune a frozen row.",
+  "config": {
+    "arms": [
+      {
+        "controller_factory_method": "type1_mamdani",
+        "fuzzy_method": "Type-1 Mamdani min/max inference with centroid defuzzification on the candidate 49-rule FIS profile",
+        "id": "type1_mamdani_reset",
+        "play_reset": true
+      },
+      {
+        "controller_factory_method": "it2_bare",
+        "fuzzy_method": "Existing interval Type-2 Mamdani with Karnik-Mendel centroid midpoint and fixed FOU width 0.05 on the same candidate 49-rule FIS profile",
+        "id": "it2_mamdani_reset",
+        "play_reset": true
+      }
+    ],
+    "cases": [
+      {
+        "case_id": "CAL1",
+        "control_delay_steps": 5,
+        "external_flow": 0.08,
+        "initial_state": 0.35,
+        "seed": 2026101351,
+        "sensor_noise_std": 0.0
+      },
+      {
+        "case_id": "CAL2",
+        "control_delay_steps": 7,
+        "external_flow": -0.06,
+        "initial_state": 0.65,
+        "seed": 2026101352,
+        "sensor_noise_std": 0.01
+      },
+      {
+        "case_id": "CAL3",
+        "control_delay_steps": 9,
+        "external_flow": 0.12,
+        "initial_state": 0.85,
+        "seed": 2026101353,
+        "sensor_noise_std": 0.015
+      }
+    ],
+    "comparison_baseline": {
+      "candidate_profile": "Same source-derived memberships and 49-rule semantic candidate FIS used by the PFC profile and existing Type-1/IT2 candidate implementations.",
+      "old_nominal_comparator_rows": "Read-only lineage evidence only; do not reuse the nominal rows as CAL performance baselines because their plant/signal descriptors differ and they lack the common strict reset.",
+      "pfc_reset_rows": "Read-only exact CAL1-CAL3 rows from results/tank_play_reset_20261013/raw_traces.jsonl, arm full_dynamic_v1_play_reset, gamma 0.25, authenticated using the prior frozen protocol and independent audit."
+    },
+    "comparisons": {
+      "case_outcomes": "For each case and metric (full IAE and final TV), report PFC lower, exact tie, or PFC higher; additionally report two-metric Pareto dominance (PFC <= rival in both and strictly lower in at least one), strict lower on both, strict higher on both, and trade-offs.",
+      "inference": "Three previously inspected CAL conditions are descriptive calibration diagnostics only, not independent confirmation or a general effectiveness/stability claim. No inferential bootstrap or confidence-interval gate.",
+      "primary_gate": "For each rival separately, median paired relative final TV <= -0.20 and median paired relative full-horizon IAE <= +0.10, with PFC and selected rival each meeting finite/zero-latent-OOB/zero-plant-clips/tail100=100 requirements in all three CAL cases. Evaluate common-gamma-0.25 comparisons separately using the same frozen gates; partial passage is not a pass against both rivals.",
+      "relative_change_definition": "Within each CAL case, relative fraction=(PFC_metric/rival_metric-1); display as percent by multiplying that fraction by 100. Report the median of the three paired fractions, never the ratio of aggregate medians. A zero rival denominator yields null and makes the corresponding median gate unavailable/fail.",
+      "selected_gamma_and_common_gamma_025": true
+    },
+    "confirmation_preparation_only": {
+      "enabled_for_execution": false,
+      "proposed_factorial": {
+        "candidate_fis_sha256": "820add0eef94ab8b53853fc858cd5b3fa6febc7b7cb32de8f4a7d3517c3bd357",
+        "case_order": "Initial state outermost, external flow middle, sensor noise innermost; x0 ascending, flow +0.055 then -0.035, sigma 0.009 then 0.019. Pump delay assigned cyclically by case index 0..11 in order 6,8,10; each delay occurs four times.",
+        "case_roster": [
+          {
+            "case_id": "MAMD01",
+            "control_delay_steps": 6,
+            "external_flow": 0.055,
+            "initial_state": 0.28,
+            "seed": 2026101481,
+            "sensor_noise_std": 0.009
+          },
+          {
+            "case_id": "MAMD02",
+            "control_delay_steps": 8,
+            "external_flow": 0.055,
+            "initial_state": 0.28,
+            "seed": 2026101482,
+            "sensor_noise_std": 0.019
+          },
+          {
+            "case_id": "MAMD03",
+            "control_delay_steps": 10,
+            "external_flow": -0.035,
+            "initial_state": 0.28,
+            "seed": 2026101483,
+            "sensor_noise_std": 0.009
+          },
+          {
+            "case_id": "MAMD04",
+            "control_delay_steps": 6,
+            "external_flow": -0.035,
+            "initial_state": 0.28,
+            "seed": 2026101484,
+            "sensor_noise_std": 0.019
+          },
+          {
+            "case_id": "MAMD05",
+            "control_delay_steps": 8,
+            "external_flow": 0.055,
+            "initial_state": 0.6,
+            "seed": 2026101485,
+            "sensor_noise_std": 0.009
+          },
+          {
+            "case_id": "MAMD06",
+            "control_delay_steps": 10,
+            "external_flow": 0.055,
+            "initial_state": 0.6,
+            "seed": 2026101486,
+            "sensor_noise_std": 0.019
+          },
+          {
+            "case_id": "MAMD07",
+            "control_delay_steps": 6,
+            "external_flow": -0.035,
+            "initial_state": 0.6,
+            "seed": 2026101487,
+            "sensor_noise_std": 0.009
+          },
+          {
+            "case_id": "MAMD08",
+            "control_delay_steps": 8,
+            "external_flow": -0.035,
+            "initial_state": 0.6,
+            "seed": 2026101488,
+            "sensor_noise_std": 0.019
+          },
+          {
+            "case_id": "MAMD09",
+            "control_delay_steps": 10,
+            "external_flow": 0.055,
+            "initial_state": 0.82,
+            "seed": 2026101489,
+            "sensor_noise_std": 0.009
+          },
+          {
+            "case_id": "MAMD10",
+            "control_delay_steps": 6,
+            "external_flow": 0.055,
+            "initial_state": 0.82,
+            "seed": 2026101490,
+            "sensor_noise_std": 0.019
+          },
+          {
+            "case_id": "MAMD11",
+            "control_delay_steps": 8,
+            "external_flow": -0.035,
+            "initial_state": 0.82,
+            "seed": 2026101491,
+            "sensor_noise_std": 0.009
+          },
+          {
+            "case_id": "MAMD12",
+            "control_delay_steps": 10,
+            "external_flow": -0.035,
+            "initial_state": 0.82,
+            "seed": 2026101492,
+            "sensor_noise_std": 0.019
+          }
+        ],
+        "execution_limit": "No confirmation simulations are authorized by this configuration or task.",
+        "external_flow_levels_during_steps_120_240": [
+          0.055,
+          -0.035
+        ],
+        "initial_states": [
+          0.28,
+          0.6,
+          0.82
+        ],
+        "methods": [
+          "dynamic 49-rule PFC plus strict reset at gamma 0.25",
+          "Type-1 Mamdani plus strict reset at its selected CAL gamma",
+          "IT2 Mamdani plus strict reset at its selected CAL gamma"
+        ],
+        "predata_seed_scan": "No matches for proposed seeds in current config/results metadata at design time; rerun a read-only global novelty check before any future protocol freeze.",
+        "proposed_primary_gate": "For each rival separately, median paired relative final TV <= -0.20 and median paired relative full-horizon IAE <= +0.10, with PFC and that rival finite, zero latent out-of-range updates, zero plant clips, and 100/100 tail samples in band in all 12 cases. Evaluate both rival comparisons independently and require both to pass for an overall two-rival pass; show both even if one is unfavorable. This is a proposed future criterion only and is not enabled or authorized here.",
+        "pump_delay_assignment": "Case index cycles 6,8,10; each delay occurs four times.",
+        "pump_delay_steps": [
+          6,
+          8,
+          10
+        ],
+        "seed_roster": [
+          2026101481,
+          2026101482,
+          2026101483,
+          2026101484,
+          2026101485,
+          2026101486,
+          2026101487,
+          2026101488,
+          2026101489,
+          2026101490,
+          2026101491,
+          2026101492
+        ],
+        "selected_gamma_binding": "After CAL only, bind each rival to its deterministic selected gamma, candidate FIS SHA-256, frozen CAL runner/config/protocol hashes, and exact calibration report SHA-256 in a separate future protocol. Do not enable or rewrite this proposal from the CAL runner.",
+        "sensor_noise_std": [
+          0.009,
+          0.019
+        ],
+        "statistics": "If separately authorized, paired bootstrap of 12 case indices, 10000 resamples, seed 2026101498, order statistics 250 and 9750, same paired indices across metrics, for comparisons against both rivals; no single winner/cherry-pick selection.",
+        "steps": 600
+      },
+      "purpose": "Preparation of a separate independent 12-case protocol only; this comparison runner has no confirmation execution mode.",
+      "requires_new_user_and_root_authorization": true
+    },
+    "metrics": {
+      "command_tv": "Sum of absolute differences across the 599 executed normalized-command transitions; do not add a startup jump.",
+      "primary": [
+        "whole_horizon_true_state_iae",
+        "post_event_true_state_iae",
+        "whole_horizon_normalized_command_tv",
+        "tail100_in_band_count",
+        "finite",
+        "latent_out_of_range_updates",
+        "plant_clipping_count"
+      ],
+      "report_all_rows": "Preserve all 18 new rival gamma-by-case rows, all three read-only saved PFC reset rows, the two selected-gamma comparisons and both common-gamma-.25 comparisons, all adverse cases and gate components.",
+      "tail_band": "The 100 post-step states k=500..599 must each satisfy |x-0.65|<=0.05 for admissibility."
+    },
+    "model": {
+      "dt_seconds": 0.1,
+      "effectiveness_loss": 0.0,
+      "error_delay_steps": 2,
+      "external_flow_event_steps": [
+        120,
+        240
+      ],
+      "gain": 1.0,
+      "input_channels": "Original LongHorizonTank observation: noisy/delayed observed e and original current ideal normalized r=clip(v/0.8,-1,1); both Mamdani variants receive (e,-r,r) with the same candidate-profile input transform.",
+      "it2_fou_width": 0.05,
+      "it2_width_definition": "Existing fixed symmetric horizontal footprint width as a fraction of each membership support span; unchanged configured candidate IT2 setting, no tuning.",
+      "nominal_feedforward_normalized": 0.08217283950617285,
+      "pfc_correction_gain": 0.25,
+      "plant_noise": "Reuse exact original CAL sensor innovation streams generated by the frozen seeds; preserve original plant step and sensor noise/outlier behavior.",
+      "play": {
+        "alpha": 0.75,
+        "deadband_controller_units": 1.5
+      },
+      "reset_rule": "At each physical step, before exactly one existing play update: reset only previous play memory to zero iff observed_e*previous_play<0 and observed_e*q_before_play>=0. Otherwise retain it. No tolerance or additional threshold.",
+      "rival_correction_gains": [
+        0.25,
+        0.5,
+        1.0
+      ],
+      "shared_pipeline": "For both rivals: crisp FIS correction q -> strict reset of saved play memory -> exactly one original alpha=.75, deadband=1.5 play -> gamma*q_play -> same nominal feedforward -> [0,85] request clipping -> same CommonOutputConditioner and rate limit -> same normalized pump command and plant.",
+      "steps": 600,
+      "target": 0.65
+    },
+    "provenance_paths": [
+      "config/tank_mamdani_reset_comparison_20261015.json",
+      "config/tank_play_reset_20261013.json",
+      "config/tank_49rule_nominal_validation.json",
+      "config/tank_49rule_two_stage_20261013.json",
+      "config/r24_simulation.json",
+      "config/source_derived_profiles.json",
+      "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis",
+      "source_materials/RobotSimulationUpdatedRulesV14.fis",
+      "src/experiments/tank_mamdani_reset_comparison.py",
+      "src/experiments/tank_play_reset.py",
+      "src/experiments/tank_49rule_candidate.py",
+      "src/experiments/tank_49rule_two_stage.py",
+      "src/experiments/tank_conditional_steady_channel.py",
+      "src/experiments/tank_parallel_steady_channel.py",
+      "src/experiments/tank_completion.py",
+      "src/experiments/r29f_fast_search.py",
+      "src/experiments/mean_field_pfc.py",
+      "src/experiments/wave12_fuzzy.py",
+      "src/fuzzy/source_fis.py",
+      "src/fuzzy/mamdani.py",
+      "src/fuzzy/membership.py",
+      "src/simulation/r24_core.py",
+      "src/source_audit.py",
+      "src/stochastic/source_virtual_actuator.py",
+      "tests/unit/test_tank_mamdani_reset_comparison.py",
+      "results/tank_play_reset_20261013/config_frozen.json",
+      "results/tank_play_reset_20261013/protocol_frozen.json",
+      "results/tank_play_reset_20261013/raw_traces.jsonl",
+      "results/tank_play_reset_20261013/report.json",
+      "results/tank_play_reset_20261013/independent_audit.json",
+      "results/tank_play_reset_20261013/comparison.csv",
+      "results/tank_49rule_candidate_nominal_20261012/protocol_frozen.json",
+      "results/tank_49rule_candidate_nominal_20261012/raw_traces.jsonl",
+      "results/tank_49rule_candidate_nominal_20261012/report.json",
+      "results/tank_49rule_candidate_nominal_20261012/orchestration_provenance.json",
+      "results/tank_49rule_two_stage_20261013/calibration/protocol_frozen.json",
+      "results/tank_49rule_two_stage_20261013/calibration/raw_traces.jsonl",
+      "results/tank_49rule_two_stage_20261013/calibration/report.json",
+      "results/tank_conditional_steady_channel_20261013/protocol_frozen.json",
+      "results/tank_conditional_steady_channel_20261013/raw_traces.jsonl",
+      "results/tank_conditional_steady_channel_20261013/report.json"
+    ],
+    "purpose": "CAL-only paired diagnostic comparing the saved dynamic 49-rule PFC plus strict play reset with same-profile Type-1 Mamdani and fixed-width IT2 Mamdani plus the same reset/play chain.",
+    "schema": "tank-mamdani-reset-comparison-v1",
+    "scope": "Exactly 18 new CAL rival trajectories (two families x three frozen gains x three CAL cases). Reuse three saved PFC-reset rows read-only. No PFC reruns, bare/no-reset arms, additional cases, post-result tuning, or confirmation execution.",
+    "selection": {
+      "admissibility": "A gamma is eligible only if all three CAL rows are finite, have zero latent out-of-range updates, zero plant clipping, and 100/100 final samples within target +/-0.05.",
+      "exact_ties": "Use exact floating-point equality of the computed median keys, then the next deterministic key; lower gamma is the final tie-break.",
+      "no_eligible_gamma": "Report selection failure/unselected for that family; never fall back to an inadmissible gamma or expand/tune the frozen grid.",
+      "ranking": [
+        "minimum median of the three paired-case full-horizon IAE values",
+        "then minimum median of the three paired-case final normalized-command TV values",
+        "then lower numeric gamma"
+      ],
+      "scope": "Select gamma separately for Type-1 and IT2 from exactly 0.25, 0.5, and 1.0 after all nine candidate CAL rows for that family are available."
+    },
+    "study_id": "pfc49_vs_t1_it2_mamdani_reset_calibration"
+  },
+  "config_sha256": "42918dc579cbf8075a6a3cb360c6cd572a9c45d0ecd75976e80ede79128f53dd",
+  "future_confirmation_execution_enabled": false,
+  "pfc_reference_rows": 3,
+  "provenance": {
+    "config/r24_simulation.json": "b111e09074685b96619190b9129011bd83c0aa24f858d54084000e0a171aa5c7",
+    "config/source_derived_profiles.json": "9577f4dc19a66fb86df868335b484e5b9be260bf3025e1358127121aee4801b2",
+    "config/tank_49rule_nominal_validation.json": "9cfc06317cde1d280e90e33018df08528ff46146ce0669859ed074c061438827",
+    "config/tank_49rule_two_stage_20261013.json": "72a0dffb0a18ccaa844cf41c9b1b3dcc758fe3a3df68cba2a8715db769b60285",
+    "config/tank_mamdani_reset_comparison_20261015.json": "42918dc579cbf8075a6a3cb360c6cd572a9c45d0ecd75976e80ede79128f53dd",
+    "config/tank_play_reset_20261013.json": "3272a9f4362da92f33acb8d2ad3ed6f3ededb9b7b080327f41913adba87f0041",
+    "results/tank_49rule_candidate_nominal_20261012/orchestration_provenance.json": "6196a8f9791c80726d8f530e2c28d80ad53026248f5358b0f86f415437d8de14",
+    "results/tank_49rule_candidate_nominal_20261012/protocol_frozen.json": "a00021b67a4d012e9f6e2db91339ff446d81af066da9df618b05bd87f5318504",
+    "results/tank_49rule_candidate_nominal_20261012/raw_traces.jsonl": "b1bd7a06245ee54895be774de89771d481191aac93daa6c00ecb0b94f7600553",
+    "results/tank_49rule_candidate_nominal_20261012/report.json": "4c4a7e07e24eae39b6124931466f6affeabf0eb3827c63aab029a3184359c0ed",
+    "results/tank_49rule_two_stage_20261013/calibration/protocol_frozen.json": "8ec48658cfa562e51cccb0a21b1432f2385a075e1a78e227ba1b362ba4093b50",
+    "results/tank_49rule_two_stage_20261013/calibration/raw_traces.jsonl": "9489726e8e965a9285bc2cf66e8a45d2e4a912853408b27c055d183184472e84",
+    "results/tank_49rule_two_stage_20261013/calibration/report.json": "0e435b3eaf5fcee5fdaec65139ec898d4ddb622ceb450772ada098a113c933e1",
+    "results/tank_conditional_steady_channel_20261013/protocol_frozen.json": "b8d67a47ded68de23af6f88111f7371034754b9d2e1a0763e43f5174a95fa627",
+    "results/tank_conditional_steady_channel_20261013/raw_traces.jsonl": "c8143194cb29bc82a538359337c32c2ffcb67c1b56bd9419c3fc0987bac3e290",
+    "results/tank_conditional_steady_channel_20261013/report.json": "92dca698227ee974d190a1f3975fd7a2256b0fd6c23714eccb366b30de722ae0",
+    "results/tank_play_reset_20261013/comparison.csv": "c81004266389c0d1a07a2149c4d5b432342294e40c95ac6ecc210d400021a207",
+    "results/tank_play_reset_20261013/config_frozen.json": "4f562c2b33e7832b570f8d3468680df5a0230b1c3e21fc16a1382801c5f4ee2a",
+    "results/tank_play_reset_20261013/independent_audit.json": "036edacdacbc5ea86fa579abe2de29dcf4988fc70def6485179dca688b6847af",
+    "results/tank_play_reset_20261013/protocol_frozen.json": "c830d3d036f3044edb9f8252c86894b00a13592286656f7911971df66d31aa91",
+    "results/tank_play_reset_20261013/raw_traces.jsonl": "f3c4cfe4a871ce49643f247c0d4afc5b01edecf5115c443377a98b6c6dded690",
+    "results/tank_play_reset_20261013/report.json": "b253e32574b80786aadff159d4d4f9ab7f157bb52df84c7053b9fc4b04bcded7",
+    "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis": "820add0eef94ab8b53853fc858cd5b3fa6febc7b7cb32de8f4a7d3517c3bd357",
+    "source_materials/RobotSimulationUpdatedRulesV14.fis": "989ae6b356a589d869dd4b38141da9496eecc7d6be10c060df94db57748c90dc",
+    "src/experiments/mean_field_pfc.py": "b545204523df638710951fb706640a78dcf48f62966509e0ad95a313f4ff4f55",
+    "src/experiments/r29f_fast_search.py": "c6fe7a5c3926a682a5c32b8e4ddd3003d0dbb01cce4211369d47f2b1b5b6371f",
+    "src/experiments/tank_49rule_candidate.py": "7ed42b74e5c15f7f92e8035cccaafd0805cdbebf7017a6498d91141d7d5b5979",
+    "src/experiments/tank_49rule_two_stage.py": "b7ec094c0094fe031c92174b40b70b4245da37cd7dac8ef446c7984cacce6497",
+    "src/experiments/tank_completion.py": "e00a943ddf3e37e34086cb245f7474438459b41b454cec5ff961b0061c1d8977",
+    "src/experiments/tank_conditional_steady_channel.py": "d0999bb986ce9bfe4eca8b0b7c459d3c577efa290432634294c8c72c79b5d106",
+    "src/experiments/tank_mamdani_reset_comparison.py": "519a8af8129d3e3c31a4aef9b58cc95a306c50841e44de6b28843740ccc0d379",
+    "src/experiments/tank_parallel_steady_channel.py": "adf2a357063947004d080e2f7f183061b4750496a55fb9407800a0d84eb3cfda",
+    "src/experiments/tank_play_reset.py": "6d1d2132d530bea401447146afabe4fc74953b5f896bbf94ce0dcabdd43c7e79",
+    "src/experiments/wave12_fuzzy.py": "254e7f2d88b0b37eaf7c2d366ba450991d2558f6d2259ca15353d661030069d6",
+    "src/fuzzy/mamdani.py": "7b0cb498c892112f07503bebfa95316a6027eedda13c078a27af43ae28443f95",
+    "src/fuzzy/membership.py": "02d0f6c6b45323bb24dbf55735e563d44f58c612bdd9d2c6f98a8e27d60d705f",
+    "src/fuzzy/source_fis.py": "5d1ab5d0fccce3bca5a977b2999bc8fb8b80e7ef084ccb73fb66eb944d02a777",
+    "src/simulation/r24_core.py": "b810fd95fe02cc3fad769a3f5d222a905e7870af3ab3e68cc1289259c7509049",
+    "src/source_audit.py": "a16631559e4fd223cb43db584a77f8b83847291cadadd41208a9a3611414e4d3",
+    "src/stochastic/source_virtual_actuator.py": "7e0b04cafc8d3304d52473fcc4951a9b6c5acc1e1d11244213628c2e4712ec55",
+    "tests/unit/test_tank_mamdani_reset_comparison.py": "a520688e88a973e2a67f840f9e8d1e7ca5002d70a77b1ef5527a75f2bd63ed7a"
+  },
+  "provenance_sha256": "1ab1d08f59d680138d9ee8d33dad9dcdcf407ca3f95cd780a59b3afd818d2117",
+  "python": "3.8.5",
+  "roster": [
+    {
+      "case": {
+        "case_id": "CAL1",
+        "control_delay_steps": 5,
+        "external_flow": 0.08,
+        "initial_state": 0.35,
+        "seed": 2026101351,
+        "sensor_noise_std": 0.0
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.25
+    },
+    {
+      "case": {
+        "case_id": "CAL1",
+        "control_delay_steps": 5,
+        "external_flow": 0.08,
+        "initial_state": 0.35,
+        "seed": 2026101351,
+        "sensor_noise_std": 0.0
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.5
+    },
+    {
+      "case": {
+        "case_id": "CAL1",
+        "control_delay_steps": 5,
+        "external_flow": 0.08,
+        "initial_state": 0.35,
+        "seed": 2026101351,
+        "sensor_noise_std": 0.0
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 1.0
+    },
+    {
+      "case": {
+        "case_id": "CAL1",
+        "control_delay_steps": 5,
+        "external_flow": 0.08,
+        "initial_state": 0.35,
+        "seed": 2026101351,
+        "sensor_noise_std": 0.0
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.25
+    },
+    {
+      "case": {
+        "case_id": "CAL1",
+        "control_delay_steps": 5,
+        "external_flow": 0.08,
+        "initial_state": 0.35,
+        "seed": 2026101351,
+        "sensor_noise_std": 0.0
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.5
+    },
+    {
+      "case": {
+        "case_id": "CAL1",
+        "control_delay_steps": 5,
+        "external_flow": 0.08,
+        "initial_state": 0.35,
+        "seed": 2026101351,
+        "sensor_noise_std": 0.0
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 1.0
+    },
+    {
+      "case": {
+        "case_id": "CAL2",
+        "control_delay_steps": 7,
+        "external_flow": -0.06,
+        "initial_state": 0.65,
+        "seed": 2026101352,
+        "sensor_noise_std": 0.01
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.25
+    },
+    {
+      "case": {
+        "case_id": "CAL2",
+        "control_delay_steps": 7,
+        "external_flow": -0.06,
+        "initial_state": 0.65,
+        "seed": 2026101352,
+        "sensor_noise_std": 0.01
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.5
+    },
+    {
+      "case": {
+        "case_id": "CAL2",
+        "control_delay_steps": 7,
+        "external_flow": -0.06,
+        "initial_state": 0.65,
+        "seed": 2026101352,
+        "sensor_noise_std": 0.01
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 1.0
+    },
+    {
+      "case": {
+        "case_id": "CAL2",
+        "control_delay_steps": 7,
+        "external_flow": -0.06,
+        "initial_state": 0.65,
+        "seed": 2026101352,
+        "sensor_noise_std": 0.01
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.25
+    },
+    {
+      "case": {
+        "case_id": "CAL2",
+        "control_delay_steps": 7,
+        "external_flow": -0.06,
+        "initial_state": 0.65,
+        "seed": 2026101352,
+        "sensor_noise_std": 0.01
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.5
+    },
+    {
+      "case": {
+        "case_id": "CAL2",
+        "control_delay_steps": 7,
+        "external_flow": -0.06,
+        "initial_state": 0.65,
+        "seed": 2026101352,
+        "sensor_noise_std": 0.01
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 1.0
+    },
+    {
+      "case": {
+        "case_id": "CAL3",
+        "control_delay_steps": 9,
+        "external_flow": 0.12,
+        "initial_state": 0.85,
+        "seed": 2026101353,
+        "sensor_noise_std": 0.015
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.25
+    },
+    {
+      "case": {
+        "case_id": "CAL3",
+        "control_delay_steps": 9,
+        "external_flow": 0.12,
+        "initial_state": 0.85,
+        "seed": 2026101353,
+        "sensor_noise_std": 0.015
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 0.5
+    },
+    {
+      "case": {
+        "case_id": "CAL3",
+        "control_delay_steps": 9,
+        "external_flow": 0.12,
+        "initial_state": 0.85,
+        "seed": 2026101353,
+        "sensor_noise_std": 0.015
+      },
+      "family": "type1_mamdani_reset",
+      "gamma": 1.0
+    },
+    {
+      "case": {
+        "case_id": "CAL3",
+        "control_delay_steps": 9,
+        "external_flow": 0.12,
+        "initial_state": 0.85,
+        "seed": 2026101353,
+        "sensor_noise_std": 0.015
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.25
+    },
+    {
+      "case": {
+        "case_id": "CAL3",
+        "control_delay_steps": 9,
+        "external_flow": 0.12,
+        "initial_state": 0.85,
+        "seed": 2026101353,
+        "sensor_noise_std": 0.015
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 0.5
+    },
+    {
+      "case": {
+        "case_id": "CAL3",
+        "control_delay_steps": 9,
+        "external_flow": 0.12,
+        "initial_state": 0.85,
+        "seed": 2026101353,
+        "sensor_noise_std": 0.015
+      },
+      "family": "it2_mamdani_reset",
+      "gamma": 1.0
+    }
+  ],
+  "run_count": 18,
+  "schema": "tank-mamdani-reset-comparison-protocol-v1"
+}

@@ -1,0 +1,6 @@
+# The historical SHA-256 ledgers require byte-preserving checkouts, including CRLF.
+* -text
+*.gz binary
+*.zip binary
+*.bundle binary
+*.docx binary

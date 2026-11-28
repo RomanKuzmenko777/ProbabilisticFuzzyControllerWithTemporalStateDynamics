@@ -1,0 +1,336 @@
+{
+  "python": "3.8.5 (tags/v3.8.5:580fbb0, Jul 20 2020, 15:57:54) [MSC v.1924 64 bit (AMD64)]",
+  "python_executable": "C:\\Temp\\\u0420\u0435\u0444\u0430\u043a\u0442\u043e\u0440\u0438\u043d\u0433 \u0441\u0442\u0430\u0442\u0442\u044f 3\\Kuzmenko_PhD\\.runtime\\python-3.8.5\\python.exe",
+  "trajectories_checked": 36,
+  "physical_steps_checked": 21600,
+  "independent_metric_recalculation_pass": true,
+  "all_trace_fields_exact": true,
+  "all_metrics_exact": true,
+  "all_sensor_streams_exact": true,
+  "per_trajectory": [
+    {
+      "case_id": "MAMD01",
+      "method": "full_dynamic_v1_play_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD01",
+      "method": "it2_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD01",
+      "method": "type1_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD02",
+      "method": "full_dynamic_v1_play_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD02",
+      "method": "it2_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD02",
+      "method": "type1_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD03",
+      "method": "full_dynamic_v1_play_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD03",
+      "method": "it2_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD03",
+      "method": "type1_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD04",
+      "method": "full_dynamic_v1_play_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD04",
+      "method": "it2_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD04",
+      "method": "type1_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD05",
+      "method": "full_dynamic_v1_play_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD05",
+      "method": "it2_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD05",
+      "method": "type1_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD06",
+      "method": "full_dynamic_v1_play_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD06",
+      "method": "it2_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD06",
+      "method": "type1_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD07",
+      "method": "full_dynamic_v1_play_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD07",
+      "method": "it2_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD07",
+      "method": "type1_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD08",
+      "method": "full_dynamic_v1_play_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD08",
+      "method": "it2_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD08",
+      "method": "type1_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD09",
+      "method": "full_dynamic_v1_play_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD09",
+      "method": "it2_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD09",
+      "method": "type1_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD10",
+      "method": "full_dynamic_v1_play_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD10",
+      "method": "it2_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD10",
+      "method": "type1_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD11",
+      "method": "full_dynamic_v1_play_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD11",
+      "method": "it2_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD11",
+      "method": "type1_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD12",
+      "method": "full_dynamic_v1_play_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD12",
+      "method": "it2_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    },
+    {
+      "case_id": "MAMD12",
+      "method": "type1_mamdani_reset",
+      "all_trace_fields_exact": true,
+      "all_metrics_exact": true,
+      "same_sensor_innovations": true,
+      "changed_trace_fields": [],
+      "changed_metric_fields": []
+    }
+  ]
+}

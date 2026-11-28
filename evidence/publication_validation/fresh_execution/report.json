@@ -1,0 +1,1070 @@
+{
+  "environment": {
+    "python": "3.8.5 (tags/v3.8.5:580fbb0, Jul 20 2020, 15:57:54) [MSC v.1924 64 bit (AMD64)]",
+    "numpy": "1.24.4",
+    "platform": "Windows-10-10.0.26100-SP0",
+    "arithmetic_overrides": false
+  },
+  "suite": "all-available",
+  "fresh_simulations": 117,
+  "elapsed_seconds": 1148.7158889999998,
+  "all_fresh_trajectories_exact": true,
+  "per_trajectory": [
+    {
+      "study": "main",
+      "case_id": "MAMD03",
+      "method": "full_dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD03",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD03",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD01",
+      "method": "full_dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD01",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD01",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD02",
+      "method": "full_dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD02",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD02",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD04",
+      "method": "full_dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD04",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD04",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD05",
+      "method": "full_dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD05",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD05",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD06",
+      "method": "full_dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD06",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD06",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD07",
+      "method": "full_dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD07",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD07",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD08",
+      "method": "full_dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD08",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD08",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD09",
+      "method": "full_dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD09",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD09",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD10",
+      "method": "full_dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD10",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD10",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD12",
+      "method": "full_dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD12",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD12",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD11",
+      "method": "full_dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD11",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "main",
+      "case_id": "MAMD11",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF01",
+      "method": "dynamic_v1_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF01",
+      "method": "dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF01",
+      "method": "stationary_banks_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF01",
+      "method": "stationary_banks_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF02",
+      "method": "dynamic_v1_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF02",
+      "method": "dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF02",
+      "method": "stationary_banks_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF02",
+      "method": "stationary_banks_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF03",
+      "method": "dynamic_v1_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF03",
+      "method": "dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF03",
+      "method": "stationary_banks_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF03",
+      "method": "stationary_banks_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF04",
+      "method": "dynamic_v1_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF04",
+      "method": "dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF04",
+      "method": "stationary_banks_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF04",
+      "method": "stationary_banks_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF05",
+      "method": "dynamic_v1_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF05",
+      "method": "dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF05",
+      "method": "stationary_banks_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF05",
+      "method": "stationary_banks_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF06",
+      "method": "dynamic_v1_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF06",
+      "method": "dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF06",
+      "method": "stationary_banks_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF06",
+      "method": "stationary_banks_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF07",
+      "method": "dynamic_v1_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF07",
+      "method": "dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF07",
+      "method": "stationary_banks_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF07",
+      "method": "stationary_banks_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF08",
+      "method": "dynamic_v1_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF08",
+      "method": "dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF08",
+      "method": "stationary_banks_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF08",
+      "method": "stationary_banks_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF09",
+      "method": "dynamic_v1_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF09",
+      "method": "dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF09",
+      "method": "stationary_banks_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF09",
+      "method": "stationary_banks_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF10",
+      "method": "dynamic_v1_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF10",
+      "method": "dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF10",
+      "method": "stationary_banks_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF10",
+      "method": "stationary_banks_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF11",
+      "method": "dynamic_v1_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF11",
+      "method": "dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF11",
+      "method": "stationary_banks_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF11",
+      "method": "stationary_banks_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF12",
+      "method": "dynamic_v1_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF12",
+      "method": "dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF12",
+      "method": "stationary_banks_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "reset-ablation",
+      "case_id": "RCONF12",
+      "method": "stationary_banks_no_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL1",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL1",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.5,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL1",
+      "method": "type1_mamdani_reset",
+      "gamma": 1.0,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL1",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL1",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.5,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL1",
+      "method": "it2_mamdani_reset",
+      "gamma": 1.0,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL1",
+      "method": "full_dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL2",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL2",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.5,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL2",
+      "method": "type1_mamdani_reset",
+      "gamma": 1.0,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL2",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL2",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.5,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL2",
+      "method": "it2_mamdani_reset",
+      "gamma": 1.0,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL2",
+      "method": "full_dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL3",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL3",
+      "method": "type1_mamdani_reset",
+      "gamma": 0.5,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL3",
+      "method": "type1_mamdani_reset",
+      "gamma": 1.0,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL3",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL3",
+      "method": "it2_mamdani_reset",
+      "gamma": 0.5,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL3",
+      "method": "it2_mamdani_reset",
+      "gamma": 1.0,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "calibration",
+      "case_id": "CAL3",
+      "method": "full_dynamic_v1_play_reset",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "measured-reference",
+      "case_id": "MR1",
+      "method": "dynamic_v1_estimated_rate",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "measured-reference",
+      "case_id": "MR1",
+      "method": "dynamic_v1_ideal_rate",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "measured-reference",
+      "case_id": "MR1",
+      "method": "stationary_estimated_rate",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "measured-reference",
+      "case_id": "MR1",
+      "method": "stationary_ideal_rate",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "measured-reference",
+      "case_id": "MR2",
+      "method": "dynamic_v1_estimated_rate",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "measured-reference",
+      "case_id": "MR2",
+      "method": "dynamic_v1_ideal_rate",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "measured-reference",
+      "case_id": "MR2",
+      "method": "stationary_estimated_rate",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "measured-reference",
+      "case_id": "MR2",
+      "method": "stationary_ideal_rate",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "measured-reference",
+      "case_id": "MR3",
+      "method": "dynamic_v1_estimated_rate",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "measured-reference",
+      "case_id": "MR3",
+      "method": "dynamic_v1_ideal_rate",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "measured-reference",
+      "case_id": "MR3",
+      "method": "stationary_estimated_rate",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    },
+    {
+      "study": "measured-reference",
+      "case_id": "MR3",
+      "method": "stationary_ideal_rate",
+      "gamma": 0.25,
+      "all_traces_exact": true,
+      "all_metrics_exact": true,
+      "sensor_stream_exact": true
+    }
+  ],
+  "publication_manifest_used_sha256": "ca30056a86a776f641f1f90862a623b540d07098f7b0279f84ef93718a487513",
+  "article_coverage_complete": false,
+  "note": "Missing article studies are listed in paper/coverage.json and have not been recreated."
+}

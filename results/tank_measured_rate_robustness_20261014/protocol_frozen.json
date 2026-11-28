@@ -1,0 +1,371 @@
+{
+  "arms_per_case": 4,
+  "case_count": 3,
+  "checkpoint_policy": "Exactly one validated 600-step row per case/method/rate source; preserve rows on technical failure; no replacement cases.",
+  "config": {
+    "analysis": {
+      "limitations": "Three fixed cases only. No formal stability proof, no alpha/controller tuning, and no outcome-based case selection.",
+      "physical_admissibility": "Report finite, zero latent out-of-range updates, zero plant clips, and tail100_in_band_count=100 for every arm. The primary descriptive criterion additionally requires BOTH estimated-rate methods to satisfy all four conditions in EACH case. Any failed row is reported; no replacement run. No IAE threshold, bootstrap/significance gate, or added criterion.",
+      "primary_descriptive_comparison": "For each MR case, compare dynamic_v1_estimated_rate against stationary_estimated_rate on final normalized command TV; the descriptive criterion is dynamic estimated-rate final TV < stationary estimated-rate final TV in EACH of MR1, MR2, and MR3. Report all three case ratios and their median. Show ideal-method gap (dynamic minus stationary final TV) and estimated-minus-ideal changes separately for each method.",
+      "rate_accuracy": "Report vhat minus true pre-step plant velocity over mature samples k=6..599 (594 samples): RMSE, MAE, signed bias. Also report the same over all 600 samples as a separate startup-sensitive measure; report normalized clipped-r error metrics and estimator clipping counts.",
+      "run_count": 12,
+      "runs_per_case": 4
+    },
+    "arms": [
+      {
+        "arm": "dynamic_v1_estimated_rate",
+        "method": "dynamic_v1",
+        "rate_source": "estimated"
+      },
+      {
+        "arm": "dynamic_v1_ideal_rate",
+        "method": "dynamic_v1",
+        "rate_source": "ideal_reference"
+      },
+      {
+        "arm": "stationary_estimated_rate",
+        "method": "stationary_banks_same_play",
+        "rate_source": "estimated"
+      },
+      {
+        "arm": "stationary_ideal_rate",
+        "method": "stationary_banks_same_play",
+        "rate_source": "ideal_reference"
+      }
+    ],
+    "cases": [
+      {
+        "case_id": "MR1",
+        "control_delay_steps": 6,
+        "external_flow": 0.065,
+        "initial_state": 0.3,
+        "seed": 2026101471,
+        "sensor_noise_std": 0.012
+      },
+      {
+        "case_id": "MR2",
+        "control_delay_steps": 8,
+        "external_flow": -0.045,
+        "initial_state": 0.65,
+        "seed": 2026101472,
+        "sensor_noise_std": 0.022
+      },
+      {
+        "case_id": "MR3",
+        "control_delay_steps": 10,
+        "external_flow": 0.095,
+        "initial_state": 0.8,
+        "seed": 2026101473,
+        "sensor_noise_std": 0.03
+      }
+    ],
+    "methods": [
+      "dynamic_v1",
+      "stationary_banks_same_play"
+    ],
+    "model": {
+      "conditioner": {
+        "command_limits_controller_units": [
+          -85.0,
+          85.0
+        ],
+        "rate_limit_controller_units_per_second": 10.0
+      },
+      "correction_gain": 0.25,
+      "dt_seconds": 0.1,
+      "effectiveness_loss": 0.0,
+      "error_delay_steps": 2,
+      "external_flow_event_steps": [
+        120,
+        240
+      ],
+      "gain": 1.0,
+      "nominal_feedforward_normalized": 0.08217283950617285,
+      "play_alpha": 0.75,
+      "play_deadband_controller_units": 1.5,
+      "requested_target_clip_controller_units": [
+        0.0,
+        85.0
+      ],
+      "steps": 600,
+      "target": 0.65
+    },
+    "novelty_inputs": [
+      "config/tank_play_reset_20261013.json",
+      "config/tank_49rule_two_stage_20261013.json",
+      "config/tank_play_reset_confirmation_20261014.json"
+    ],
+    "provenance_paths": [
+      "config/tank_measured_rate_robustness_20261014.json",
+      "config/tank_play_reset_20261013.json",
+      "config/tank_49rule_two_stage_20261013.json",
+      "config/tank_play_reset_confirmation_20261014.json",
+      "config/r24_simulation.json",
+      "config/source_derived_profiles.json",
+      "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis",
+      "source_materials/RobotSimulationUpdatedRulesV14.fis",
+      "src/experiments/tank_measured_rate_robustness.py",
+      "src/experiments/tank_play_reset.py",
+      "src/experiments/tank_49rule_two_stage.py",
+      "src/experiments/tank_49rule_candidate.py",
+      "src/experiments/tank_parallel_steady_channel.py",
+      "src/experiments/r29f_fast_search.py",
+      "src/experiments/mean_field_pfc.py",
+      "src/experiments/wave12_fuzzy.py",
+      "src/fuzzy/source_fis.py",
+      "src/fuzzy/mamdani.py",
+      "src/fuzzy/membership.py",
+      "src/simulation/r24_core.py",
+      "src/stochastic/source_virtual_actuator.py"
+    ],
+    "purpose": "Three-case CAL-style diagnostic replacing only the controller rate inputs with a causal delayed noisy-level slope estimate; no stability proof or broad generalization claim.",
+    "rate_sources": [
+      "estimated",
+      "ideal_reference"
+    ],
+    "roster_order": "Cases MR1,MR2,MR3 outer; methods dynamic_v1 then stationary_banks_same_play; within method estimated then ideal_reference.",
+    "schema": "tank-measured-rate-robustness-v1",
+    "scope": "Exactly twelve new 600-step, gamma=.25 trajectories (3 cases x 2 methods x 2 rate sources). Same fresh sensor innovation stream within each case across all four arms. No other physical runs.",
+    "sensor_and_estimator": {
+      "controller_input": "Preserve original e exactly. In estimated-rate arms replace only rate components with (-rhat,+rhat). In ideal-rate references use the untouched original observation tuple. The same causal estimator runs as a shadow in all arms; it never receives plant state or velocity.",
+      "delivery_delay_steps": 2,
+      "estimator": "The rate estimator receives only delivered tuples (sample_id, timestamp_seconds, raw_noisy_level). Buffer the latest five received samples, equal 0.1 s apart. Before five real delivered samples, output raw velocity estimate 0.0. At physical tick k=6 the first five samples (ids 0..4) have arrived and the estimator matures.",
+      "measurement_model": "At each physical pre-step tick k, generate raw noisy measured level m[k]=x[k]-noise[k]-outlier[k], using the original sensor innovation tuple. Do not reconstruct m from clamped or delayed normalized observed error.",
+      "ols": "For buffer levels m_i and timestamps t_i, vhat=sum((t_i-mean(t))*(m_i-mean(m)))/sum((t_i-mean(t))**2). rhat=clip(vhat/0.8,-1,1). Preserve this literal operation order.",
+      "play_reset": "Apply the exact original strict reset guard using the selected rate-source q (same observed e; q_before_play remains the original controller output); reset only previous play memory. Never reset estimator history/state. Then make exactly one original alpha=.75, half-width=1.5 play update.",
+      "sample_dt_seconds": 0.1,
+      "window_samples": 5
+    },
+    "study_id": "causal_noisy_level_rate_estimation_robustness"
+  },
+  "config_sha256": "7da76097ed4fbb6b2edc47c5b78278b8e48c0265c7ca9d33d272740ae2919aa0",
+  "new_run_count": 12,
+  "novelty_audit": {
+    "historical_config_case_entries_checked_for_novelty_only": 30,
+    "historical_outcomes_read": false,
+    "historical_unique_seeds": 27,
+    "new_case_count": 3,
+    "new_descriptor_count": 3,
+    "new_seed_max": 2026101473,
+    "new_seed_min": 2026101471,
+    "seed_and_descriptor_disjoint": true
+  },
+  "physical_authority_audit": {
+    "cases": [
+      {
+        "case_id": "MR1",
+        "equilibrium_normalized_command": 0.04598272563836794,
+        "external_flow": 0.065,
+        "strict_actuator_margin": 0.04598272563836794
+      },
+      {
+        "case_id": "MR2",
+        "equilibrium_normalized_command": 0.11333864483345657,
+        "external_flow": -0.045,
+        "strict_actuator_margin": 0.11333864483345657
+      },
+      {
+        "case_id": "MR3",
+        "equilibrium_normalized_command": 0.032798114679438044,
+        "external_flow": 0.095,
+        "strict_actuator_margin": 0.032798114679438044
+      }
+    ],
+    "scope_limit": "Target equilibrium flow authority only; not a closed-loop stability proof.",
+    "target": 0.65,
+    "target_outflow": 0.2579922479455536
+  },
+  "provenance": {
+    "config/r24_simulation.json": "b111e09074685b96619190b9129011bd83c0aa24f858d54084000e0a171aa5c7",
+    "config/source_derived_profiles.json": "9577f4dc19a66fb86df868335b484e5b9be260bf3025e1358127121aee4801b2",
+    "config/tank_49rule_two_stage_20261013.json": "72a0dffb0a18ccaa844cf41c9b1b3dcc758fe3a3df68cba2a8715db769b60285",
+    "config/tank_measured_rate_robustness_20261014.json": "7da76097ed4fbb6b2edc47c5b78278b8e48c0265c7ca9d33d272740ae2919aa0",
+    "config/tank_play_reset_20261013.json": "3272a9f4362da92f33acb8d2ad3ed6f3ededb9b7b080327f41913adba87f0041",
+    "config/tank_play_reset_confirmation_20261014.json": "3f8fedc014f93f06c7756bbb707414e61431b8c2b3e302c699d859f55dc6ef87",
+    "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis": "820add0eef94ab8b53853fc858cd5b3fa6febc7b7cb32de8f4a7d3517c3bd357",
+    "source_materials/RobotSimulationUpdatedRulesV14.fis": "989ae6b356a589d869dd4b38141da9496eecc7d6be10c060df94db57748c90dc",
+    "src/experiments/mean_field_pfc.py": "b545204523df638710951fb706640a78dcf48f62966509e0ad95a313f4ff4f55",
+    "src/experiments/r29f_fast_search.py": "c6fe7a5c3926a682a5c32b8e4ddd3003d0dbb01cce4211369d47f2b1b5b6371f",
+    "src/experiments/tank_49rule_candidate.py": "7ed42b74e5c15f7f92e8035cccaafd0805cdbebf7017a6498d91141d7d5b5979",
+    "src/experiments/tank_49rule_two_stage.py": "b7ec094c0094fe031c92174b40b70b4245da37cd7dac8ef446c7984cacce6497",
+    "src/experiments/tank_measured_rate_robustness.py": "4e2d855bf289d4521ee0958be3c61db2a17d588182735463d9d4aac2b66b4bf2",
+    "src/experiments/tank_parallel_steady_channel.py": "adf2a357063947004d080e2f7f183061b4750496a55fb9407800a0d84eb3cfda",
+    "src/experiments/tank_play_reset.py": "6d1d2132d530bea401447146afabe4fc74953b5f896bbf94ce0dcabdd43c7e79",
+    "src/experiments/wave12_fuzzy.py": "254e7f2d88b0b37eaf7c2d366ba450991d2558f6d2259ca15353d661030069d6",
+    "src/fuzzy/mamdani.py": "7b0cb498c892112f07503bebfa95316a6027eedda13c078a27af43ae28443f95",
+    "src/fuzzy/membership.py": "02d0f6c6b45323bb24dbf55735e563d44f58c612bdd9d2c6f98a8e27d60d705f",
+    "src/fuzzy/source_fis.py": "5d1ab5d0fccce3bca5a977b2999bc8fb8b80e7ef084ccb73fb66eb944d02a777",
+    "src/simulation/r24_core.py": "b810fd95fe02cc3fad769a3f5d222a905e7870af3ab3e68cc1289259c7509049",
+    "src/stochastic/source_virtual_actuator.py": "7e0b04cafc8d3304d52473fcc4951a9b6c5acc1e1d11244213628c2e4712ec55"
+  },
+  "provenance_sha256": "d0f969e9803a649522841c2313d8add64f4e76ea92b46bcf7e1192b2e82c41ed",
+  "python": "3.8.5",
+  "roster": [
+    {
+      "arm": "dynamic_v1_estimated_rate",
+      "case": {
+        "case_id": "MR1",
+        "control_delay_steps": 6,
+        "external_flow": 0.065,
+        "initial_state": 0.3,
+        "seed": 2026101471,
+        "sensor_noise_std": 0.012
+      },
+      "method": "dynamic_v1",
+      "rate_source": "estimated"
+    },
+    {
+      "arm": "dynamic_v1_ideal_rate",
+      "case": {
+        "case_id": "MR1",
+        "control_delay_steps": 6,
+        "external_flow": 0.065,
+        "initial_state": 0.3,
+        "seed": 2026101471,
+        "sensor_noise_std": 0.012
+      },
+      "method": "dynamic_v1",
+      "rate_source": "ideal_reference"
+    },
+    {
+      "arm": "stationary_estimated_rate",
+      "case": {
+        "case_id": "MR1",
+        "control_delay_steps": 6,
+        "external_flow": 0.065,
+        "initial_state": 0.3,
+        "seed": 2026101471,
+        "sensor_noise_std": 0.012
+      },
+      "method": "stationary_banks_same_play",
+      "rate_source": "estimated"
+    },
+    {
+      "arm": "stationary_ideal_rate",
+      "case": {
+        "case_id": "MR1",
+        "control_delay_steps": 6,
+        "external_flow": 0.065,
+        "initial_state": 0.3,
+        "seed": 2026101471,
+        "sensor_noise_std": 0.012
+      },
+      "method": "stationary_banks_same_play",
+      "rate_source": "ideal_reference"
+    },
+    {
+      "arm": "dynamic_v1_estimated_rate",
+      "case": {
+        "case_id": "MR2",
+        "control_delay_steps": 8,
+        "external_flow": -0.045,
+        "initial_state": 0.65,
+        "seed": 2026101472,
+        "sensor_noise_std": 0.022
+      },
+      "method": "dynamic_v1",
+      "rate_source": "estimated"
+    },
+    {
+      "arm": "dynamic_v1_ideal_rate",
+      "case": {
+        "case_id": "MR2",
+        "control_delay_steps": 8,
+        "external_flow": -0.045,
+        "initial_state": 0.65,
+        "seed": 2026101472,
+        "sensor_noise_std": 0.022
+      },
+      "method": "dynamic_v1",
+      "rate_source": "ideal_reference"
+    },
+    {
+      "arm": "stationary_estimated_rate",
+      "case": {
+        "case_id": "MR2",
+        "control_delay_steps": 8,
+        "external_flow": -0.045,
+        "initial_state": 0.65,
+        "seed": 2026101472,
+        "sensor_noise_std": 0.022
+      },
+      "method": "stationary_banks_same_play",
+      "rate_source": "estimated"
+    },
+    {
+      "arm": "stationary_ideal_rate",
+      "case": {
+        "case_id": "MR2",
+        "control_delay_steps": 8,
+        "external_flow": -0.045,
+        "initial_state": 0.65,
+        "seed": 2026101472,
+        "sensor_noise_std": 0.022
+      },
+      "method": "stationary_banks_same_play",
+      "rate_source": "ideal_reference"
+    },
+    {
+      "arm": "dynamic_v1_estimated_rate",
+      "case": {
+        "case_id": "MR3",
+        "control_delay_steps": 10,
+        "external_flow": 0.095,
+        "initial_state": 0.8,
+        "seed": 2026101473,
+        "sensor_noise_std": 0.03
+      },
+      "method": "dynamic_v1",
+      "rate_source": "estimated"
+    },
+    {
+      "arm": "dynamic_v1_ideal_rate",
+      "case": {
+        "case_id": "MR3",
+        "control_delay_steps": 10,
+        "external_flow": 0.095,
+        "initial_state": 0.8,
+        "seed": 2026101473,
+        "sensor_noise_std": 0.03
+      },
+      "method": "dynamic_v1",
+      "rate_source": "ideal_reference"
+    },
+    {
+      "arm": "stationary_estimated_rate",
+      "case": {
+        "case_id": "MR3",
+        "control_delay_steps": 10,
+        "external_flow": 0.095,
+        "initial_state": 0.8,
+        "seed": 2026101473,
+        "sensor_noise_std": 0.03
+      },
+      "method": "stationary_banks_same_play",
+      "rate_source": "estimated"
+    },
+    {
+      "arm": "stationary_ideal_rate",
+      "case": {
+        "case_id": "MR3",
+        "control_delay_steps": 10,
+        "external_flow": 0.095,
+        "initial_state": 0.8,
+        "seed": 2026101473,
+        "sensor_noise_std": 0.03
+      },
+      "method": "stationary_banks_same_play",
+      "rate_source": "ideal_reference"
+    }
+  ],
+  "schema": "tank-measured-rate-robustness-protocol-v1",
+  "sensor_channel": {
+    "delay_steps": 2,
+    "estimator_api_excludes_plant_state_and_velocity": true,
+    "mature_first_physical_tick_zero_based": 6,
+    "mature_samples_per_run": 594,
+    "rate_window_samples": 5,
+    "slope": "OLS on delivered raw measured level vs original sample timestamps",
+    "startup_samples_per_run": 6
+  }
+}

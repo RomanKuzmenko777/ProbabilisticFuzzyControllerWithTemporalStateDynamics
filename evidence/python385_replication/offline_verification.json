@@ -1,0 +1,99 @@
+{
+  "metric_recalculation_all_36_pass": true,
+  "checked_physical_steps": 21600,
+  "max_absolute_trace_difference_from_original": {
+    "state": 0.0,
+    "normalized_command": 0.0
+  },
+  "bootstrap_intervals": [
+    {
+      "method": "type1_mamdani_reset",
+      "metric": "whole_horizon_true_state_iae",
+      "article": [
+        -32.95,
+        -5.92
+      ],
+      "rerun": [
+        -32.94622900692937,
+        -5.924234614034913
+      ],
+      "matches_2dp": true
+    },
+    {
+      "method": "type1_mamdani_reset",
+      "metric": "whole_horizon_normalized_command_tv",
+      "article": [
+        -93.36,
+        -89.24
+      ],
+      "rerun": [
+        -93.35539743081812,
+        -89.24160552310762
+      ],
+      "matches_2dp": true
+    },
+    {
+      "method": "it2_mamdani_reset",
+      "metric": "whole_horizon_true_state_iae",
+      "article": [
+        -36.05,
+        -6.12
+      ],
+      "rerun": [
+        -36.05306131641558,
+        -6.124439033131806
+      ],
+      "matches_2dp": true
+    },
+    {
+      "method": "it2_mamdani_reset",
+      "metric": "whole_horizon_normalized_command_tv",
+      "article": [
+        -93.46,
+        -89.57
+      ],
+      "rerun": [
+        -93.45896649281413,
+        -89.56865163563677
+      ],
+      "matches_2dp": true
+    }
+  ],
+  "method_medians": {
+    "full_dynamic_v1_play_reset": {
+      "article": [
+        1.2594,
+        0.4059
+      ],
+      "rerun": [
+        1.2593806039240865,
+        0.40591723195546836
+      ],
+      "matches_4dp": true
+    },
+    "type1_mamdani_reset": {
+      "article": [
+        1.8053,
+        5.2208
+      ],
+      "rerun": [
+        1.8052658808813544,
+        5.220816999423381
+      ],
+      "matches_4dp": true
+    },
+    "it2_mamdani_reset": {
+      "article": [
+        1.8926,
+        5.4424
+      ],
+      "rerun": [
+        1.8925630182591453,
+        5.442389254735411
+      ],
+      "matches_4dp": true
+    }
+  },
+  "all_published_bootstrap_intervals_match": true,
+  "all_published_method_medians_match": true
+}

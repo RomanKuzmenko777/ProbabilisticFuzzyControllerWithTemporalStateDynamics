@@ -1,0 +1,202 @@
+{
+  "checkpoint_policy": "One unique ok row per CAL case; provenance and full-length traces validated before resume.",
+  "config": {
+    "arms": [
+      "parallel_steady_beta_0.25"
+    ],
+    "baseline_input": {
+      "protocol_path": "results/tank_49rule_two_stage_20261013/calibration/protocol_frozen.json",
+      "raw_path": "results/tank_49rule_two_stage_20261013/calibration/raw_traces.jsonl",
+      "report_path": "results/tank_49rule_two_stage_20261013/calibration/report.json",
+      "rows": "Read only calibration rows for full_dynamic gamma=.25 and stationary_banks_same_play gamma=.25; do not access confirmation data or parse the embedded confirmation plan."
+    },
+    "cases": [
+      {
+        "case_id": "CAL1",
+        "control_delay_steps": 5,
+        "external_flow": 0.08,
+        "initial_state": 0.35,
+        "seed": 2026101351,
+        "sensor_noise_std": 0.0
+      },
+      {
+        "case_id": "CAL2",
+        "control_delay_steps": 7,
+        "external_flow": -0.06,
+        "initial_state": 0.65,
+        "seed": 2026101352,
+        "sensor_noise_std": 0.01
+      },
+      {
+        "case_id": "CAL3",
+        "control_delay_steps": 9,
+        "external_flow": 0.12,
+        "initial_state": 0.85,
+        "seed": 2026101353,
+        "sensor_noise_std": 0.015
+      }
+    ],
+    "comparison_arms": [
+      "full_dynamic_v1",
+      "stationary_banks_same_play",
+      "parallel_steady_beta_0.25"
+    ],
+    "invariants": {
+      "plant_steps_per_case": 600,
+      "play_operator_calls_per_physical_step": 1,
+      "steady_bank_aggregation": "stationary occupancy per term -> unchanged all-bank aggregate -> unchanged readiness gate; blend its gated command with the current dynamic gated command before play",
+      "steady_bank_probability": "p_plus=csharp_cf_to_probability(2*mu-1) from the exact same dynamic-channel term confidence vector",
+      "unchanged": [
+        "49-rule profile and membership functions",
+        "dynamic source bank transition once per physical step",
+        "stationary bank solve",
+        "Wave17 all-bank aggregation",
+        "Wave18 readiness gate",
+        "single shared alpha=.75 play operator",
+        "feedforward",
+        "shared conditioner",
+        "plant"
+      ]
+    },
+    "metrics": {
+      "diagnostics": [
+        "event_true_state_iae",
+        "pre_play_normalized_request_tv",
+        "tail100_in_band_count",
+        "latent_out_of_range_updates",
+        "mass_sum_residual"
+      ],
+      "primary": [
+        "whole_horizon_true_state_iae",
+        "whole_horizon_normalized_command_tv"
+      ],
+      "screening": "Each new case vs saved full_dynamic_v1: finite, zero latent out-of-range updates, all final 100 states within target +/-0.05, IAE reduction >=10%, and final normalized-command TV increase <=10%. Report all cases; all-three pass required for a small-domain recommendation.",
+      "stationary_comparison": "Descriptive paired same-gamma comparison, retain all three cases; no additional gate."
+    },
+    "model": {
+      "blend_beta": 0.25,
+      "blend_definition": "q_new=0.75*q_dynamic+0.25*q_steady before one shared play operator; the dynamic source bank still advances once each physical step",
+      "conditioner": {
+        "command_limits_controller_units": [
+          -85.0,
+          85.0
+        ],
+        "rate_limit_controller_units_per_second": 10.0
+      },
+      "correction_gain": 0.25,
+      "dt_seconds": 0.1,
+      "effectiveness_loss": 0.0,
+      "error_delay_steps": 2,
+      "error_observation": "e=clip((target-delayed_measured_level)/0.65,-1,1)",
+      "external_flow_event_steps": [
+        120,
+        240
+      ],
+      "gain": 1.0,
+      "horizon_seconds": 60.0,
+      "noise_adapter": "Reuse tank_49rule_two_stage._LongHorizonTank with original 600-step sensor_corruption_stream and unchanged ScreeningPlant.step.",
+      "nominal_feedforward_normalized": 0.08217283950617285,
+      "play": {
+        "alpha": 0.75,
+        "deadband_controller_units": 1.5
+      },
+      "rate_observation": "r=clip(v/0.8,-1,1)",
+      "steps": 600,
+      "target": 0.65
+    },
+    "provenance_exclusion": "Only calibration raw rows for the two named methods are parsed. No confirmation outcomes, traces, or protocol fields are interpreted. Historical protocol bytes are hashed solely as an input-integrity fingerprint.",
+    "provenance_paths": [
+      "config/tank_parallel_steady_channel_20261013.json",
+      "config/tank_49rule_two_stage_20261013.json",
+      "config/tank_49rule_nominal_validation.json",
+      "config/source_derived_profiles.json",
+      "config/r24_simulation.json",
+      "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis",
+      "source_materials/RobotSimulationUpdatedRulesV14.fis",
+      "src/experiments/tank_parallel_steady_channel.py",
+      "src/experiments/tank_49rule_two_stage.py",
+      "src/experiments/tank_49rule_candidate.py",
+      "src/experiments/tank_completion.py",
+      "src/experiments/r29f_fast_search.py",
+      "src/experiments/mean_field_pfc.py",
+      "src/experiments/wave12_fuzzy.py",
+      "src/fuzzy/source_fis.py",
+      "src/fuzzy/mamdani.py",
+      "src/fuzzy/membership.py",
+      "src/simulation/r24_core.py",
+      "src/stochastic/source_virtual_actuator.py",
+      "results/tank_49rule_two_stage_20261013/calibration/raw_traces.jsonl",
+      "results/tank_49rule_two_stage_20261013/calibration/report.json",
+      "results/tank_49rule_two_stage_20261013/calibration/protocol_frozen.json"
+    ],
+    "purpose": "One bounded 3-case diagnostic of a separate parallel steady-bank output channel; not a controller replacement or confirmation study.",
+    "run_count": 3,
+    "schema": "tank-parallel-steady-channel-v1",
+    "scope": "Three CAL cases only; no confirmation inputs or outcomes; no tuning; no source controller/FIS/plant changes.",
+    "study_id": "reservoir_pfc_parallel_steady_channel"
+  },
+  "config_sha256": "69edbd5eb63da7d8de1e064dfc663d4cde1984fa75cbe0427262670fe1aa1b7d",
+  "provenance": {
+    "config/r24_simulation.json": "b111e09074685b96619190b9129011bd83c0aa24f858d54084000e0a171aa5c7",
+    "config/source_derived_profiles.json": "9577f4dc19a66fb86df868335b484e5b9be260bf3025e1358127121aee4801b2",
+    "config/tank_49rule_nominal_validation.json": "9cfc06317cde1d280e90e33018df08528ff46146ce0669859ed074c061438827",
+    "config/tank_49rule_two_stage_20261013.json": "72a0dffb0a18ccaa844cf41c9b1b3dcc758fe3a3df68cba2a8715db769b60285",
+    "config/tank_parallel_steady_channel_20261013.json": "69edbd5eb63da7d8de1e064dfc663d4cde1984fa75cbe0427262670fe1aa1b7d",
+    "results/tank_49rule_two_stage_20261013/calibration/protocol_frozen.json": "8ec48658cfa562e51cccb0a21b1432f2385a075e1a78e227ba1b362ba4093b50",
+    "results/tank_49rule_two_stage_20261013/calibration/raw_traces.jsonl": "9489726e8e965a9285bc2cf66e8a45d2e4a912853408b27c055d183184472e84",
+    "results/tank_49rule_two_stage_20261013/calibration/report.json": "0e435b3eaf5fcee5fdaec65139ec898d4ddb622ceb450772ada098a113c933e1",
+    "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis": "820add0eef94ab8b53853fc858cd5b3fa6febc7b7cb32de8f4a7d3517c3bd357",
+    "source_materials/RobotSimulationUpdatedRulesV14.fis": "989ae6b356a589d869dd4b38141da9496eecc7d6be10c060df94db57748c90dc",
+    "src/experiments/mean_field_pfc.py": "b545204523df638710951fb706640a78dcf48f62966509e0ad95a313f4ff4f55",
+    "src/experiments/r29f_fast_search.py": "c6fe7a5c3926a682a5c32b8e4ddd3003d0dbb01cce4211369d47f2b1b5b6371f",
+    "src/experiments/tank_49rule_candidate.py": "7ed42b74e5c15f7f92e8035cccaafd0805cdbebf7017a6498d91141d7d5b5979",
+    "src/experiments/tank_49rule_two_stage.py": "b7ec094c0094fe031c92174b40b70b4245da37cd7dac8ef446c7984cacce6497",
+    "src/experiments/tank_completion.py": "e00a943ddf3e37e34086cb245f7474438459b41b454cec5ff961b0061c1d8977",
+    "src/experiments/tank_parallel_steady_channel.py": "adf2a357063947004d080e2f7f183061b4750496a55fb9407800a0d84eb3cfda",
+    "src/experiments/wave12_fuzzy.py": "254e7f2d88b0b37eaf7c2d366ba450991d2558f6d2259ca15353d661030069d6",
+    "src/fuzzy/mamdani.py": "7b0cb498c892112f07503bebfa95316a6027eedda13c078a27af43ae28443f95",
+    "src/fuzzy/membership.py": "02d0f6c6b45323bb24dbf55735e563d44f58c612bdd9d2c6f98a8e27d60d705f",
+    "src/fuzzy/source_fis.py": "5d1ab5d0fccce3bca5a977b2999bc8fb8b80e7ef084ccb73fb66eb944d02a777",
+    "src/simulation/r24_core.py": "b810fd95fe02cc3fad769a3f5d222a905e7870af3ab3e68cc1289259c7509049",
+    "src/stochastic/source_virtual_actuator.py": "7e0b04cafc8d3304d52473fcc4951a9b6c5acc1e1d11244213628c2e4712ec55"
+  },
+  "provenance_sha256": "b05f86625ac210027dd45e24c7893310978517e5e8b9d5d19c9c4b6bfebd64c0",
+  "python": "3.8.5",
+  "roster": [
+    {
+      "arm": "parallel_steady_beta_0.25",
+      "case": {
+        "case_id": "CAL1",
+        "control_delay_steps": 5,
+        "external_flow": 0.08,
+        "initial_state": 0.35,
+        "seed": 2026101351,
+        "sensor_noise_std": 0.0
+      }
+    },
+    {
+      "arm": "parallel_steady_beta_0.25",
+      "case": {
+        "case_id": "CAL2",
+        "control_delay_steps": 7,
+        "external_flow": -0.06,
+        "initial_state": 0.65,
+        "seed": 2026101352,
+        "sensor_noise_std": 0.01
+      }
+    },
+    {
+      "arm": "parallel_steady_beta_0.25",
+      "case": {
+        "case_id": "CAL3",
+        "control_delay_steps": 9,
+        "external_flow": 0.12,
+        "initial_state": 0.85,
+        "seed": 2026101353,
+        "sensor_noise_std": 0.015
+      }
+    }
+  ],
+  "run_count": 3,
+  "schema": "tank-parallel-steady-channel-protocol-v1"
+}

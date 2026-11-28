@@ -1,0 +1,135 @@
+{
+  "arms": [
+    "parallel_steady_beta_0.25"
+  ],
+  "baseline_input": {
+    "protocol_path": "results/tank_49rule_two_stage_20261013/calibration/protocol_frozen.json",
+    "raw_path": "results/tank_49rule_two_stage_20261013/calibration/raw_traces.jsonl",
+    "report_path": "results/tank_49rule_two_stage_20261013/calibration/report.json",
+    "rows": "Read only calibration rows for full_dynamic gamma=.25 and stationary_banks_same_play gamma=.25; do not access confirmation data or parse the embedded confirmation plan."
+  },
+  "cases": [
+    {
+      "case_id": "CAL1",
+      "control_delay_steps": 5,
+      "external_flow": 0.08,
+      "initial_state": 0.35,
+      "seed": 2026101351,
+      "sensor_noise_std": 0.0
+    },
+    {
+      "case_id": "CAL2",
+      "control_delay_steps": 7,
+      "external_flow": -0.06,
+      "initial_state": 0.65,
+      "seed": 2026101352,
+      "sensor_noise_std": 0.01
+    },
+    {
+      "case_id": "CAL3",
+      "control_delay_steps": 9,
+      "external_flow": 0.12,
+      "initial_state": 0.85,
+      "seed": 2026101353,
+      "sensor_noise_std": 0.015
+    }
+  ],
+  "comparison_arms": [
+    "full_dynamic_v1",
+    "stationary_banks_same_play",
+    "parallel_steady_beta_0.25"
+  ],
+  "invariants": {
+    "plant_steps_per_case": 600,
+    "play_operator_calls_per_physical_step": 1,
+    "steady_bank_aggregation": "stationary occupancy per term -> unchanged all-bank aggregate -> unchanged readiness gate; blend its gated command with the current dynamic gated command before play",
+    "steady_bank_probability": "p_plus=csharp_cf_to_probability(2*mu-1) from the exact same dynamic-channel term confidence vector",
+    "unchanged": [
+      "49-rule profile and membership functions",
+      "dynamic source bank transition once per physical step",
+      "stationary bank solve",
+      "Wave17 all-bank aggregation",
+      "Wave18 readiness gate",
+      "single shared alpha=.75 play operator",
+      "feedforward",
+      "shared conditioner",
+      "plant"
+    ]
+  },
+  "metrics": {
+    "diagnostics": [
+      "event_true_state_iae",
+      "pre_play_normalized_request_tv",
+      "tail100_in_band_count",
+      "latent_out_of_range_updates",
+      "mass_sum_residual"
+    ],
+    "primary": [
+      "whole_horizon_true_state_iae",
+      "whole_horizon_normalized_command_tv"
+    ],
+    "screening": "Each new case vs saved full_dynamic_v1: finite, zero latent out-of-range updates, all final 100 states within target +/-0.05, IAE reduction >=10%, and final normalized-command TV increase <=10%. Report all cases; all-three pass required for a small-domain recommendation.",
+    "stationary_comparison": "Descriptive paired same-gamma comparison, retain all three cases; no additional gate."
+  },
+  "model": {
+    "blend_beta": 0.25,
+    "blend_definition": "q_new=0.75*q_dynamic+0.25*q_steady before one shared play operator; the dynamic source bank still advances once each physical step",
+    "conditioner": {
+      "command_limits_controller_units": [
+        -85.0,
+        85.0
+      ],
+      "rate_limit_controller_units_per_second": 10.0
+    },
+    "correction_gain": 0.25,
+    "dt_seconds": 0.1,
+    "effectiveness_loss": 0.0,
+    "error_delay_steps": 2,
+    "error_observation": "e=clip((target-delayed_measured_level)/0.65,-1,1)",
+    "external_flow_event_steps": [
+      120,
+      240
+    ],
+    "gain": 1.0,
+    "horizon_seconds": 60.0,
+    "noise_adapter": "Reuse tank_49rule_two_stage._LongHorizonTank with original 600-step sensor_corruption_stream and unchanged ScreeningPlant.step.",
+    "nominal_feedforward_normalized": 0.08217283950617285,
+    "play": {
+      "alpha": 0.75,
+      "deadband_controller_units": 1.5
+    },
+    "rate_observation": "r=clip(v/0.8,-1,1)",
+    "steps": 600,
+    "target": 0.65
+  },
+  "provenance_exclusion": "Only calibration raw rows for the two named methods are parsed. No confirmation outcomes, traces, or protocol fields are interpreted. Historical protocol bytes are hashed solely as an input-integrity fingerprint.",
+  "provenance_paths": [
+    "config/tank_parallel_steady_channel_20261013.json",
+    "config/tank_49rule_two_stage_20261013.json",
+    "config/tank_49rule_nominal_validation.json",
+    "config/source_derived_profiles.json",
+    "config/r24_simulation.json",
+    "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis",
+    "source_materials/RobotSimulationUpdatedRulesV14.fis",
+    "src/experiments/tank_parallel_steady_channel.py",
+    "src/experiments/tank_49rule_two_stage.py",
+    "src/experiments/tank_49rule_candidate.py",
+    "src/experiments/tank_completion.py",
+    "src/experiments/r29f_fast_search.py",
+    "src/experiments/mean_field_pfc.py",
+    "src/experiments/wave12_fuzzy.py",
+    "src/fuzzy/source_fis.py",
+    "src/fuzzy/mamdani.py",
+    "src/fuzzy/membership.py",
+    "src/simulation/r24_core.py",
+    "src/stochastic/source_virtual_actuator.py",
+    "results/tank_49rule_two_stage_20261013/calibration/raw_traces.jsonl",
+    "results/tank_49rule_two_stage_20261013/calibration/report.json",
+    "results/tank_49rule_two_stage_20261013/calibration/protocol_frozen.json"
+  ],
+  "purpose": "One bounded 3-case diagnostic of a separate parallel steady-bank output channel; not a controller replacement or confirmation study.",
+  "run_count": 3,
+  "schema": "tank-parallel-steady-channel-v1",
+  "scope": "Three CAL cases only; no confirmation inputs or outcomes; no tuning; no source controller/FIS/plant changes.",
+  "study_id": "reservoir_pfc_parallel_steady_channel"
+}

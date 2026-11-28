@@ -1,0 +1,11 @@
+{
+  "unchanged_numerical_sources_and_data": true,
+  "metadata_declared_separately_after_execution": [
+    {
+      "path": "provenance/retained_original_files.json",
+      "execution_copy": "retained_original_inventory_at_execution.json",
+      "sha256_at_execution": "011abee63b6161fd5d10426a09278b8a603638bd488ab34271b41149443cd021",
+      "reason": "Test-discovery adaptation separated from unchanged original input inventory; see provenance/publication_changes.json."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "MAMD02",
+  "first_reset_branch_difference_step_zero_based": 57,
+  "time_seconds": 5.7,
+  "native_python_3_12": {
+    "controller_q": 0.0,
+    "observed_error": 0.0965901640790774,
+    "previous_play_state": -3.462124422334737,
+    "reset_guard_product": -0.33440716601549336,
+    "reset_command_product": 0.0,
+    "reset_applied": true,
+    "post_play_correction": 0.0
+  },
+  "historical_python_3_8": {
+    "controller_q": -2.7755575615628914e-16,
+    "observed_error": 0.09659016407907706,
+    "previous_play_state": -3.4621244223348393,
+    "reset_guard_product": -0.334407166015502,
+    "reset_command_product": -2.680915602822827e-17,
+    "reset_applied": false,
+    "post_play_correction": -1.5000000000000002
+  },
+  "noise_stream_hash_identical": true,
+  "python_documentation": "https://docs.python.org/3.12/library/functions.html#sum"
+}

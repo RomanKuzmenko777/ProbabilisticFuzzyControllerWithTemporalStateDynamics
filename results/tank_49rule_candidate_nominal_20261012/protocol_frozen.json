@@ -1,0 +1,167 @@
+{
+  "config": {
+    "advancement_gate_frozen_before_results": {
+      "all_recorded_values_finite": true,
+      "applies_to": "full_dynamic on both x0=0 and x0=0.65 nominal runs",
+      "boundary_touch_is_clipping": false,
+      "final_100_states_within_target_plus_minus_0.05": true,
+      "final_band_half_width": 0.05,
+      "latent_out_of_range_updates": 0,
+      "note": "diagnostic prerequisite only; not a stability theorem"
+    },
+    "bounded_diagnostics": {
+      "arms": 6,
+      "closed_loop_runs": 12,
+      "initial_conditions_per_arm": [
+        0.0,
+        0.65
+      ],
+      "operator_fixed_input": {
+        "raw_error": 0.0,
+        "raw_rate": 0.0
+      },
+      "separate_equilibrium_oracle": "initialize plant at target, observation history at target, plant command history filled with u_ff, command conditioner previous value at 85*u_ff; advance time index past L-step startup gate and verify one-step target balance",
+      "warmed_input_histories": [
+        {
+          "error": 0.5,
+          "name": "positive_approach",
+          "rate": 0.2,
+          "steps": 10
+        },
+        {
+          "error": -0.5,
+          "name": "negative_approach",
+          "rate": -0.2,
+          "steps": 10
+        }
+      ]
+    },
+    "candidate": {
+      "fis_path": "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis",
+      "fis_sha256": "820add0eef94ab8b53853fc858cd5b3fa6febc7b7cb32de8f4a7d3517c3bd357",
+      "id": "reservoir_49_rule_nominal_feedforward_candidate",
+      "inputs": {
+        "Angle": "Angle=-45*r; wildcard in every rule and retained for FIS interface compatibility",
+        "error": "unchanged plant observation e=clip((target-delayed_measured_level)/0.65,-1,1); Speed=85*e",
+        "level_rate": "unchanged plant observation r=clip(v/0.8,-1,1); Acceleration=120*r"
+      },
+      "parent_fis_path": "source_materials/RobotSimulationUpdatedRulesV14.fis",
+      "parent_fis_sha256": "989ae6b356a589d869dd4b38141da9496eecc7d6be10c060df94db57748c90dc",
+      "rule_consequent_index": "clip(i_error - i_level_rate, -3, 3)",
+      "rules_sha256": "77000961d20838c4e3945c6611bc1b3af3406c9e53f8b105054458f4de4cbe56",
+      "semantic_index_map": {
+        "None": 0,
+        "nHigh": -3,
+        "nLow": -1,
+        "nMedium": -2,
+        "pHigh": 3,
+        "pLow": 1,
+        "pMedium": 2
+      },
+      "semantic_table_axis_order": [
+        "nHigh",
+        "nMedium",
+        "nLow",
+        "None",
+        "pLow",
+        "pMedium",
+        "pHigh"
+      ]
+    },
+    "methods": [
+      {
+        "id": "full_dynamic",
+        "implementation": "unchanged MeanFieldAlpha75PlayPFCController with candidate profile injected on instance"
+      },
+      {
+        "id": "stationary_banks_same_play",
+        "implementation": "unchanged StationaryReadinessController with candidate profile injected on instance"
+      },
+      {
+        "id": "it2_bare",
+        "implementation": "unchanged Wave12 IT2 Mamdani, FOU width 0.05, candidate profile"
+      },
+      {
+        "id": "it2_same_play",
+        "implementation": "unchanged Wave12 IT2 Mamdani, FOU width 0.05, candidate profile, same play operator"
+      },
+      {
+        "id": "type1_mamdani",
+        "implementation": "unchanged Type-1 Mamdani comparator with candidate profile"
+      },
+      {
+        "id": "tsk_scale_0.8",
+        "implementation": "unchanged zero-order TSK with candidate profile and existing output scale 0.8"
+      }
+    ],
+    "nominal_feedforward": {
+      "composition": "after each method's correction and any play stage, add 85*u_ff; saturate to [0,85]; use same common conditioner; normalize c/85",
+      "controller_play": {
+        "alpha": 0.75,
+        "applies_to": [
+          "full_dynamic",
+          "stationary_banks_same_play",
+          "it2_same_play"
+        ],
+        "deadband": 1.5,
+        "not_applied_to": [
+          "it2_bare",
+          "type1_mamdani",
+          "tsk_scale_0.8"
+        ]
+      },
+      "controller_units_command": 6.984691358024692,
+      "formula": "u_ff=(0.32*sqrt(target)/0.9)^2",
+      "normalized_command": 0.08217283950617285
+    },
+    "plant_and_signal": {
+      "disturbance_amplitude": 0.0,
+      "dt_seconds": 0.1,
+      "effectiveness_loss": 0.0,
+      "gain": 1.0,
+      "horizon_seconds": 60.0,
+      "initial_states": [
+        0.0,
+        0.65
+      ],
+      "observation_error_delay_steps": 2,
+      "plant": "unchanged fast.ScreeningPlant nonlinear_tank dynamics",
+      "plant_command_delay_steps": 7,
+      "random_seed": 0,
+      "sensor_noise_std": 0.0,
+      "sensor_outlier_magnitude": 0.0,
+      "sensor_outlier_probability": 0.0,
+      "steps": 600,
+      "target": 0.65
+    },
+    "schema": "tank-49rule-nominal-validation-v1",
+    "scope": "Nominal bounded diagnostics only. No tuning, noisy/disturbed multi-case series, or source-controller modifications without a separate review gate.",
+    "shared_conditioner": {
+      "command_max": 85.0,
+      "command_min": -85.0,
+      "dt_seconds": 0.1,
+      "rate_limit_per_second": 10.0
+    }
+  },
+  "provenance_sha256": {
+    "config/r24_simulation.json": "b111e09074685b96619190b9129011bd83c0aa24f858d54084000e0a171aa5c7",
+    "config/source_derived_profiles.json": "9577f4dc19a66fb86df868335b484e5b9be260bf3025e1358127121aee4801b2",
+    "config/tank_49rule_nominal_validation.json": "9cfc06317cde1d280e90e33018df08528ff46146ce0669859ed074c061438827",
+    "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis": "820add0eef94ab8b53853fc858cd5b3fa6febc7b7cb32de8f4a7d3517c3bd357",
+    "source_materials/RobotSimulationUpdatedRulesV14.fis": "989ae6b356a589d869dd4b38141da9496eecc7d6be10c060df94db57748c90dc",
+    "src/experiments/mean_field_pfc.py": "b545204523df638710951fb706640a78dcf48f62966509e0ad95a313f4ff4f55",
+    "src/experiments/r29c_pfc_variants.py": "e5cdc1c8f7c9148500e94e7f9738adc2fa312e9789dfa470f9fab4e5156ce4ca",
+    "src/experiments/r29f_fast_search.py": "c6fe7a5c3926a682a5c32b8e4ddd3003d0dbb01cce4211369d47f2b1b5b6371f",
+    "src/experiments/tank_49rule_candidate.py": "7ed42b74e5c15f7f92e8035cccaafd0805cdbebf7017a6498d91141d7d5b5979",
+    "src/experiments/tank_completion.py": "e00a943ddf3e37e34086cb245f7474438459b41b454cec5ff961b0061c1d8977",
+    "src/experiments/wave12_fuzzy.py": "254e7f2d88b0b37eaf7c2d366ba450991d2558f6d2259ca15353d661030069d6",
+    "src/fuzzy/mamdani.py": "7b0cb498c892112f07503bebfa95316a6027eedda13c078a27af43ae28443f95",
+    "src/fuzzy/membership.py": "02d0f6c6b45323bb24dbf55735e563d44f58c612bdd9d2c6f98a8e27d60d705f",
+    "src/fuzzy/source_fis.py": "5d1ab5d0fccce3bca5a977b2999bc8fb8b80e7ef084ccb73fb66eb944d02a777",
+    "src/simulation/r24_core.py": "b810fd95fe02cc3fad769a3f5d222a905e7870af3ab3e68cc1289259c7509049",
+    "src/source_audit.py": "a16631559e4fd223cb43db584a77f8b83847291cadadd41208a9a3611414e4d3",
+    "src/stochastic/source_virtual_actuator.py": "7e0b04cafc8d3304d52473fcc4951a9b6c5acc1e1d11244213628c2e4712ec55"
+  },
+  "rules_sha256": "77000961d20838c4e3945c6611bc1b3af3406c9e53f8b105054458f4de4cbe56",
+  "runtime": "3.8.5"
+}

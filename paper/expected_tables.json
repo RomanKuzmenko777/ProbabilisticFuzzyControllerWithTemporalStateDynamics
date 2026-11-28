@@ -1,0 +1,456 @@
+{
+  "table4": {
+    "A": [
+      {
+        "comparator": "Мамдані, тип 1",
+        "iae": [
+          -21.03,
+          -32.95,
+          -5.92
+        ],
+        "tv": [
+          -92.29,
+          -93.36,
+          -89.24
+        ],
+        "both_better": [
+          10.0,
+          12.0
+        ],
+        "competitor_band": [
+          10.0,
+          12.0
+        ]
+      },
+      {
+        "comparator": "Мамдані, IT2",
+        "iae": [
+          -24.82,
+          -36.05,
+          -6.12
+        ],
+        "tv": [
+          -92.64,
+          -93.46,
+          -89.57
+        ],
+        "both_better": [
+          10.0,
+          12.0
+        ],
+        "competitor_band": [
+          9.0,
+          12.0
+        ]
+      }
+    ],
+    "B": [
+      {
+        "comparator": "Мамдані, тип 1",
+        "iae": [
+          -15.96,
+          -24.72,
+          -11.02
+        ],
+        "tv": [
+          -88.42,
+          -90.32,
+          -81.49
+        ],
+        "both_better": [
+          12.0,
+          12.0
+        ],
+        "competitor_band": [
+          12.0,
+          12.0
+        ]
+      },
+      {
+        "comparator": "Мамдані, IT2",
+        "iae": [
+          -14.09,
+          -22.45,
+          -8.07
+        ],
+        "tv": [
+          -88.57,
+          -90.62,
+          -81.56
+        ],
+        "both_better": [
+          12.0,
+          12.0
+        ],
+        "competitor_band": [
+          12.0,
+          12.0
+        ]
+      }
+    ]
+  },
+  "table5": [
+    {
+      "case_id": "MAMD01",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 2.1669,
+      "tv": 0.4251,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD01",
+      "method": "type1_mamdani_reset",
+      "iae": 2.0428,
+      "tv": 5.0926,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD01",
+      "method": "it2_mamdani_reset",
+      "iae": 2.1307,
+      "tv": 5.4922,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD02",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 2.3582,
+      "tv": 0.3868,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD02",
+      "method": "type1_mamdani_reset",
+      "iae": 2.4634,
+      "tv": 5.4445,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD02",
+      "method": "it2_mamdani_reset",
+      "iae": 2.5159,
+      "tv": 5.5347,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD03",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 2.2579,
+      "tv": 0.4676,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD03",
+      "method": "type1_mamdani_reset",
+      "iae": 2.8825,
+      "tv": 4.6773,
+      "tail": 95
+    },
+    {
+      "case_id": "MAMD03",
+      "method": "it2_mamdani_reset",
+      "iae": 2.928,
+      "tv": 4.82,
+      "tail": 94
+    },
+    {
+      "case_id": "MAMD04",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 1.8682,
+      "tv": 0.4593,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD04",
+      "method": "type1_mamdani_reset",
+      "iae": 2.0214,
+      "tv": 5.5194,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD04",
+      "method": "it2_mamdani_reset",
+      "iae": 1.9871,
+      "tv": 5.4517,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD05",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 1.3274,
+      "tv": 0.6531,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD05",
+      "method": "type1_mamdani_reset",
+      "iae": 1.7935,
+      "tv": 4.9808,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD05",
+      "method": "it2_mamdani_reset",
+      "iae": 1.8416,
+      "tv": 5.3711,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD06",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 1.5114,
+      "tv": 0.7641,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD06",
+      "method": "type1_mamdani_reset",
+      "iae": 2.3401,
+      "tv": 5.239,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD06",
+      "method": "it2_mamdani_reset",
+      "iae": 2.3379,
+      "tv": 5.3838,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD07",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 1.0019,
+      "tv": 0.3523,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD07",
+      "method": "type1_mamdani_reset",
+      "iae": 1.1552,
+      "tv": 5.0763,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD07",
+      "method": "it2_mamdani_reset",
+      "iae": 1.2423,
+      "tv": 5.3876,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD08",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 1.1913,
+      "tv": 0.3519,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD08",
+      "method": "type1_mamdani_reset",
+      "iae": 1.4966,
+      "tv": 5.3105,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD08",
+      "method": "it2_mamdani_reset",
+      "iae": 1.6265,
+      "tv": 5.5612,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD09",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 1.0119,
+      "tv": 0.591,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD09",
+      "method": "type1_mamdani_reset",
+      "iae": 1.817,
+      "tv": 5.1306,
+      "tail": 96
+    },
+    {
+      "case_id": "MAMD09",
+      "method": "it2_mamdani_reset",
+      "iae": 1.9435,
+      "tv": 5.2953,
+      "tail": 91
+    },
+    {
+      "case_id": "MAMD10",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 1.0348,
+      "tv": 0.3804,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD10",
+      "method": "type1_mamdani_reset",
+      "iae": 1.0033,
+      "tv": 5.7758,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD10",
+      "method": "it2_mamdani_reset",
+      "iae": 0.9281,
+      "tv": 5.8128,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD11",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 0.7694,
+      "tv": 0.2503,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD11",
+      "method": "type1_mamdani_reset",
+      "iae": 1.1332,
+      "tv": 5.2026,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD11",
+      "method": "it2_mamdani_reset",
+      "iae": 1.2185,
+      "tv": 5.434,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD12",
+      "method": "full_dynamic_v1_play_reset",
+      "iae": 0.9987,
+      "tv": 0.366,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD12",
+      "method": "type1_mamdani_reset",
+      "iae": 1.5083,
+      "tv": 5.4932,
+      "tail": 100
+    },
+    {
+      "case_id": "MAMD12",
+      "method": "it2_mamdani_reset",
+      "iae": 1.579,
+      "tv": 5.4508,
+      "tail": 94
+    }
+  ],
+  "table6": {
+    "A": [
+      {
+        "contrast": "Скидання: D1 проти D0",
+        "iae": [
+          -11.2,
+          -13.08,
+          -5.29
+        ],
+        "tv": [
+          -8.91,
+          -13.37,
+          -2.84
+        ]
+      },
+      {
+        "contrast": "Скидання: S1 проти S0",
+        "iae": [
+          -6.37,
+          -12.94,
+          -0.31
+        ],
+        "tv": [
+          -1.64,
+          -20.84,
+          5.63
+        ]
+      },
+      {
+        "contrast": "Динаміка: D0 проти S0",
+        "iae": [
+          12.45,
+          7.22,
+          19.49
+        ],
+        "tv": [
+          -60.0,
+          -75.98,
+          -37.93
+        ]
+      },
+      {
+        "contrast": "Динаміка: D1 проти S1",
+        "iae": [
+          8.72,
+          2.26,
+          14.52
+        ],
+        "tv": [
+          -63.57,
+          -78.77,
+          -38.58
+        ]
+      }
+    ],
+    "B": [
+      {
+        "contrast": "Динаміка: з готовністю",
+        "iae": [
+          -0.88,
+          -6.71,
+          2.17
+        ],
+        "tv": [
+          -77.43,
+          -87.41,
+          -48.43
+        ]
+      },
+      {
+        "contrast": "Динаміка: без готовності",
+        "iae": [
+          0.41,
+          -5.37,
+          24.42
+        ],
+        "tv": [
+          -68.76,
+          -79.15,
+          -52.56
+        ]
+      },
+      {
+        "contrast": "Готовність: динамічні банки",
+        "iae": [
+          5.77,
+          -16.05,
+          18.14
+        ],
+        "tv": [
+          -34.01,
+          -62.48,
+          -23.98
+        ]
+      },
+      {
+        "contrast": "Готовність: усталені банки",
+        "iae": [
+          8.02,
+          3.86,
+          12.76
+        ],
+        "tv": [
+          -21.42,
+          -32.89,
+          -18.12
+        ]
+      }
+    ]
+  }
+}

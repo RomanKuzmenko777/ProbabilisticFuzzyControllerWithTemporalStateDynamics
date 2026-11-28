@@ -1,0 +1,65 @@
+{
+  "schema": "tank_mamdani_reset_confirmation_prepared.v1",
+  "protocol_status": "not_ready_no_eligible_rival_gamma",
+  "enabled_for_execution": false,
+  "requires_new_user_and_root_authorization": true,
+  "execution_authorized": false,
+  "purpose": "Prepared future 12-case confirmation protocol only. No confirmation runner or execution permission is provided by this file.",
+  "calibration_basis": {
+    "calibration_report_sha256": "b07a11ae0b10f36d6cf42f0042a7197a1ba3143f4440093b96889dc5ee8356f8",
+    "calibration_comparison_csv_sha256": "11442d050e660fe164f70ea5a4406a3c69fda65a0973ab7fe24043d3a42372d4",
+    "calibration_raw_traces_sha256": "74e6250f61070833b072214ec4ace5570d45093b16e77d5a5858a4698a7bcbcc",
+    "calibration_runner_sha256": "519a8af8129d3e3c31a4aef9b58cc95a306c50841e44de6b28843740ccc0d379",
+    "calibration_config_sha256": "42918dc579cbf8075a6a3cb360c6cd572a9c45d0ecd75976e80ede79128f53dd",
+    "calibration_protocol_sha256": "d7b5abcd01f01285dd9537d4d45c3743cbae957ccde41d990ca65a90727bfef2",
+    "candidate_fis_sha256": "820add0eef94ab8b53853fc858cd5b3fa6febc7b7cb32de8f4a7d3517c3bd357",
+    "rival_gamma_selection": {
+      "type1_mamdani_reset": {
+        "selected_gamma": null,
+        "selection_status": "no_eligible_gamma",
+        "reason": "No tested gamma in {0.25, 0.5, 1.0} was physically and tail admissible in all three CAL cases."
+      },
+      "it2_mamdani_reset": {
+        "selected_gamma": null,
+        "selection_status": "no_eligible_gamma",
+        "reason": "No tested gamma in {0.25, 0.5, 1.0} was physically and tail admissible in all three CAL cases."
+      }
+    },
+    "required_before_future_protocol_can_be_ready": "A separately authorized CAL study must identify an eligible gamma for each rival under the frozen selection rule. This prepared file deliberately binds no selected rival or gamma and cannot authorize execution."
+  },
+  "proposed_factorial": {
+    "initial_states": [0.28, 0.6, 0.82],
+    "external_flow_levels_during_steps_120_240": [0.055, -0.035],
+    "sensor_noise_std": [0.009, 0.019],
+    "pump_delay_steps": [6, 8, 10],
+    "pump_delay_assignment": "Case index cycles 6, 8, 10; each delay occurs four times.",
+    "case_order": "Initial state outermost, external flow middle, sensor noise innermost; x0 ascending, flow +0.055 then -0.035, sigma 0.009 then 0.019. Pump delay cycles 6,8,10 for case indices 0..11.",
+    "case_roster": [
+      {"case_id":"MAMD01","initial_state":0.28,"external_flow":0.055,"sensor_noise_std":0.009,"control_delay_steps":6,"seed":2026101481},
+      {"case_id":"MAMD02","initial_state":0.28,"external_flow":0.055,"sensor_noise_std":0.019,"control_delay_steps":8,"seed":2026101482},
+      {"case_id":"MAMD03","initial_state":0.28,"external_flow":-0.035,"sensor_noise_std":0.009,"control_delay_steps":10,"seed":2026101483},
+      {"case_id":"MAMD04","initial_state":0.28,"external_flow":-0.035,"sensor_noise_std":0.019,"control_delay_steps":6,"seed":2026101484},
+      {"case_id":"MAMD05","initial_state":0.6,"external_flow":0.055,"sensor_noise_std":0.009,"control_delay_steps":8,"seed":2026101485},
+      {"case_id":"MAMD06","initial_state":0.6,"external_flow":0.055,"sensor_noise_std":0.019,"control_delay_steps":10,"seed":2026101486},
+      {"case_id":"MAMD07","initial_state":0.6,"external_flow":-0.035,"sensor_noise_std":0.009,"control_delay_steps":6,"seed":2026101487},
+      {"case_id":"MAMD08","initial_state":0.6,"external_flow":-0.035,"sensor_noise_std":0.019,"control_delay_steps":8,"seed":2026101488},
+      {"case_id":"MAMD09","initial_state":0.82,"external_flow":0.055,"sensor_noise_std":0.009,"control_delay_steps":10,"seed":2026101489},
+      {"case_id":"MAMD10","initial_state":0.82,"external_flow":0.055,"sensor_noise_std":0.019,"control_delay_steps":6,"seed":2026101490},
+      {"case_id":"MAMD11","initial_state":0.82,"external_flow":-0.035,"sensor_noise_std":0.009,"control_delay_steps":8,"seed":2026101491},
+      {"case_id":"MAMD12","initial_state":0.82,"external_flow":-0.035,"sensor_noise_std":0.019,"control_delay_steps":10,"seed":2026101492}
+    ],
+    "steps": 600,
+    "methods": [
+      "dynamic 49-rule PFC plus strict reset at gamma 0.25",
+      "Type-1 Mamdani plus strict reset at a future eligible selected CAL gamma",
+      "IT2 Mamdani plus strict reset at a future eligible selected CAL gamma"
+    ],
+    "primary_gate": "For each rival separately, median paired relative final TV <= -0.20 and median paired relative full-horizon IAE <= +0.10, with PFC and that rival finite, zero latent out-of-range updates, zero plant clips, and 100/100 tail samples in band in all 12 cases. Evaluate both rival comparisons independently and require both to pass for an overall two-rival pass; show both even if one is unfavorable.",
+    "statistics": "If separately authorized, paired bootstrap of 12 case indices, 10000 resamples, seed 2026101498, order statistics 250 and 9750, using identical paired resamples across metrics and both rival comparisons."
+  },
+  "novelty_scan": {
+    "design_time_result": "No matches for proposed seeds 2026101481..2026101492 were found in prior config/results metadata.",
+    "must_repeat_read_only_check_before_any_future_freeze": true
+  },
+  "execution_limit": "No future simulations are authorized by this file. A new protocol freeze and explicit user/root authorization are required."
+}

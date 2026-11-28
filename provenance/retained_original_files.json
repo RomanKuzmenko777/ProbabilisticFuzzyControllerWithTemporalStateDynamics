@@ -1,0 +1,758 @@
+[
+  {
+    "path": "config/engineered_pfc_v1.json",
+    "sha256": "da07b2d6bd672182095bdddef17fa4ad0538dafa3d3d05ede405509ce76f8966",
+    "bytes": 2379,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "config/r24_simulation.json",
+    "sha256": "b111e09074685b96619190b9129011bd83c0aa24f858d54084000e0a171aa5c7",
+    "bytes": 3301,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "config/r29c_engineered_pfc_population32.json",
+    "sha256": "f37c402194bc333c500a922b476ccd037d53d62018b30ccfc0598bfab2dea46b",
+    "bytes": 2379,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "config/r29c_pfc_variants.json",
+    "sha256": "73830a79db40fcb2155d681b0a74ec13bbc8806d132b74c044d873643ef0a475",
+    "bytes": 414,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "config/r29f_fast_search.json",
+    "sha256": "5071e32ae8e626b48d1429a8e373c9758b35d825b6dd436ba58e0a90d2b755fa",
+    "bytes": 81960,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "config/source_derived_profiles.json",
+    "sha256": "9577f4dc19a66fb86df868335b484e5b9be260bf3025e1358127121aee4801b2",
+    "bytes": 1112,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "config/tank_49rule_nominal_validation.json",
+    "sha256": "9cfc06317cde1d280e90e33018df08528ff46146ce0669859ed074c061438827",
+    "bytes": 4289,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "config/tank_49rule_two_stage_20261013.json",
+    "sha256": "72a0dffb0a18ccaa844cf41c9b1b3dcc758fe3a3df68cba2a8715db769b60285",
+    "bytes": 6446,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "config/tank_completion.json",
+    "sha256": "8ea5d3cc6ba3347ac03210f3b2672debe9b1fd3466f6cd1fc7600d5b0db9a844",
+    "bytes": 3356,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "config/tank_conditional_steady_channel_20261013.json",
+    "sha256": "a5067c30c5c45b939de760b84ca63566e2c5e7aa80b6539471a9e25b7a1add38",
+    "bytes": 5827,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "config/tank_mamdani_reset_comparison_20261015.json",
+    "sha256": "42918dc579cbf8075a6a3cb360c6cd572a9c45d0ecd75976e80ede79128f53dd",
+    "bytes": 13397,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "config/tank_mamdani_reset_confirmation_20261015.json",
+    "sha256": "80120be4aa58328562bb83ed15f1a925f98a1ae691643515f8b948e62d389a61",
+    "bytes": 8242,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "config/tank_mamdani_reset_confirmation_prepared_20261015.json",
+    "sha256": "e251a293f96bb6de68264d9f57216550448737e7f939040412705fed23542725",
+    "bytes": 5366,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "config/tank_measured_rate_robustness_20261014.json",
+    "sha256": "7da76097ed4fbb6b2edc47c5b78278b8e48c0265c7ca9d33d272740ae2919aa0",
+    "bytes": 6044,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "config/tank_parallel_steady_channel_20261013.json",
+    "sha256": "69edbd5eb63da7d8de1e064dfc663d4cde1984fa75cbe0427262670fe1aa1b7d",
+    "bytes": 5162,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "config/tank_play_reset_20261013.json",
+    "sha256": "3272a9f4362da92f33acb8d2ad3ed6f3ededb9b7b080327f41913adba87f0041",
+    "bytes": 5519,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "config/tank_play_reset_confirmation_20261014.json",
+    "sha256": "3f8fedc014f93f06c7756bbb707414e61431b8c2b3e302c699d859f55dc6ef87",
+    "bytes": 8907,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "config/tank_play_reset_factorial_20261014.json",
+    "sha256": "ed64af597dfcfba75e14c9196a8e30b9d4ddb4fdc17fb40cf6fbb3686a0054ca",
+    "bytes": 6278,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "requirements.txt",
+    "sha256": "320e9b35556dacfe43faa41ad0703e4080166ec7224549544e915883a3573e4c",
+    "bytes": 14,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_49rule_candidate_nominal_20261012/orchestration_provenance.json",
+    "sha256": "6196a8f9791c80726d8f530e2c28d80ad53026248f5358b0f86f415437d8de14",
+    "bytes": 2161,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_49rule_candidate_nominal_20261012/protocol_frozen.json",
+    "sha256": "a00021b67a4d012e9f6e2db91339ff446d81af066da9df618b05bd87f5318504",
+    "bytes": 7241,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_49rule_candidate_nominal_20261012/raw_traces.jsonl",
+    "sha256": "b1bd7a06245ee54895be774de89771d481191aac93daa6c00ecb0b94f7600553",
+    "bytes": 3342455,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_49rule_candidate_nominal_20261012/report.json",
+    "sha256": "4c4a7e07e24eae39b6124931466f6affeabf0eb3827c63aab029a3184359c0ed",
+    "bytes": 46721,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_49rule_two_stage_20261013/calibration/protocol_frozen.json",
+    "sha256": "8ec48658cfa562e51cccb0a21b1432f2385a075e1a78e227ba1b362ba4093b50",
+    "bytes": 21665,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_49rule_two_stage_20261013/calibration/raw_traces.jsonl",
+    "sha256": "9489726e8e965a9285bc2cf66e8a45d2e4a912853408b27c055d183184472e84",
+    "bytes": 8009929,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_49rule_two_stage_20261013/calibration/report.json",
+    "sha256": "0e435b3eaf5fcee5fdaec65139ec898d4ddb622ceb450772ada098a113c933e1",
+    "bytes": 49130,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_49rule_two_stage_20261013/confirmation/protocol_frozen.json",
+    "sha256": "02eaa8d9acc4d7db72f76a33924d9f7b5f3757ac11e7cc3d710ebdad5e3182ae",
+    "bytes": 25188,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_49rule_two_stage_20261013/confirmation/raw_traces.jsonl",
+    "sha256": "e08224f65aa274b93965e81f53f10bb381cac58e84ff2ccc3b0a6debfa24186b",
+    "bytes": 10790241,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_49rule_two_stage_20261013/confirmation/report.json",
+    "sha256": "7a77bf3fee0408ff97dd19d069f5d7c192d3b00455f696a0677c8866391f6228",
+    "bytes": 64810,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_49rule_two_stage_20261013/final_report.json",
+    "sha256": "3b0a414753b7872a8964f441beb527be6e30e67f134fb970ecce05465bd61b9d",
+    "bytes": 140093,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_49rule_two_stage_20261013/selection_manifest.json",
+    "sha256": "77ce52a3c2c197e548788b1e5e2be803707e96c8345450cf8f1f847756d6649b",
+    "bytes": 48290,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_completion_20261011/raw_traces.jsonl",
+    "sha256": "3c86a875ed0aedcadd4df9db9b6f15c45dca3d0fc787631d51a4495334f71af0",
+    "bytes": 1483363,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_completion_20261011/report.json",
+    "sha256": "b15966d370c0f6aa230ae5363e0d01dcb836d35ef3893741a22982be99687e4a",
+    "bytes": 42329,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_completion_20261011/summary.csv",
+    "sha256": "86e9d52eb10f4b133d03332d631294096639e7954e8b7975d171a665928b37f1",
+    "bytes": 19073,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_conditional_steady_channel_20261013/comparison.csv",
+    "sha256": "2d817ae157b512ff4fac0aea2620d80eac2d311b32b4387fac33a26e0d41ccdd",
+    "bytes": 1490,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_conditional_steady_channel_20261013/config_frozen.json",
+    "sha256": "e0e33d475a63bb9c7e7e5e29b5150e14e9ab80f5957ce77b2f7e3bb9d6b69a06",
+    "bytes": 6279,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_conditional_steady_channel_20261013/protocol_frozen.json",
+    "sha256": "b8d67a47ded68de23af6f88111f7371034754b9d2e1a0763e43f5174a95fa627",
+    "bytes": 11134,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_conditional_steady_channel_20261013/raw_traces.jsonl",
+    "sha256": "c8143194cb29bc82a538359337c32c2ffcb67c1b56bd9419c3fc0987bac3e290",
+    "bytes": 3764062,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_conditional_steady_channel_20261013/report.json",
+    "sha256": "92dca698227ee974d190a1f3975fd7a2256b0fd6c23714eccb366b30de722ae0",
+    "bytes": 15480,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_mamdani_reset_comparison_20261015/comparison.csv",
+    "sha256": "11442d050e660fe164f70ea5a4406a3c69fda65a0973ab7fe24043d3a42372d4",
+    "bytes": 2891,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_mamdani_reset_comparison_20261015/config_frozen.json",
+    "sha256": "fba999c39c2aa4764c57621ee36d5a1fc4b861f8f68a521a28f701c370fdd568",
+    "bytes": 15109,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_mamdani_reset_comparison_20261015/independent_audit.json",
+    "sha256": "cff3524de19e16ce52d561e0e17db6d4749035b383204d0c4acd1e8869768e68",
+    "bytes": 56370,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_mamdani_reset_comparison_20261015/protocol_frozen.json",
+    "sha256": "d7b5abcd01f01285dd9537d4d45c3743cbae957ccde41d990ca65a90727bfef2",
+    "bytes": 26610,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_mamdani_reset_comparison_20261015/raw_traces.jsonl",
+    "sha256": "74e6250f61070833b072214ec4ace5570d45093b16e77d5a5858a4698a7bcbcc",
+    "bytes": 19427545,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_mamdani_reset_comparison_20261015/report.json",
+    "sha256": "b07a11ae0b10f36d6cf42f0042a7197a1ba3143f4440093b96889dc5ee8356f8",
+    "bytes": 58872,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_mamdani_reset_confirmation_20261015/config_frozen.json",
+    "sha256": "23ba05d207bb9660c344df426d5e96fa73b5935cf625a158bdafd38e2ec913ec",
+    "bytes": 9483,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_mamdani_reset_confirmation_20261015/independent_audit.json",
+    "sha256": "3af960054ac23db4b0bdaad923d960e45e3a96c00dd7c0231bbeb99d90673175",
+    "bytes": 37901,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_mamdani_reset_confirmation_20261015/independent_preflight.json",
+    "sha256": "c4712f6ea9c1722d7616f5cc134ec7262aec6e3c18f32b5fddc43742b7aef289",
+    "bytes": 120486,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_mamdani_reset_confirmation_20261015/metrics.csv",
+    "sha256": "405f33cb5bf6ef6b3c2276a565e65d5a87d3f625d88e97b1b791db0e179225fc",
+    "bytes": 16659,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_mamdani_reset_confirmation_20261015/paired_effects.csv",
+    "sha256": "903802bda8e00458e59b2828d8ac0671c1b729fc26e92e634e8ec04f56b7cad3",
+    "bytes": 13503,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_mamdani_reset_confirmation_20261015/protocol_frozen.json",
+    "sha256": "3b4313d3ec886015d4bc9b121db3bf8a5c648295447dfbf587be6fa586a98325",
+    "bytes": 27289,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_mamdani_reset_confirmation_20261015/raw_traces.jsonl",
+    "sha256": "3e34d2f01ed9650a916aab0d4c17f7283b621e8347eeafe0fdaa8c676249cfcf",
+    "bytes": 36551013,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_mamdani_reset_confirmation_20261015/report.json",
+    "sha256": "5bab7d3b02d12856e1e726b0c7efd456955626264b22c7debf3a7b9376e4c82b",
+    "bytes": 69702,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_measured_rate_robustness_20261014/comparison.csv",
+    "sha256": "20e8284d901a6eb7e79e8002f3c894b94b6f5acc82dba6ec4a2a27ca233e7b49",
+    "bytes": 4758,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_measured_rate_robustness_20261014/config_frozen.json",
+    "sha256": "5380bd4315c36540390383a00ce538bd6a9ee6d8612fb1bf3a8202e1ad589b03",
+    "bytes": 6635,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_measured_rate_robustness_20261014/independent_audit.json",
+    "sha256": "b6b3caac79bae9a8e19e5ad0e247cf62efbe0fe52b3e00b070e5404ca583a6e2",
+    "bytes": 51631,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_measured_rate_robustness_20261014/protocol_frozen.json",
+    "sha256": "31d4fc113d75c83ce2f8043a54bd50d76f8b19150d00204317a261abb420415a",
+    "bytes": 15554,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_measured_rate_robustness_20261014/raw_traces.jsonl",
+    "sha256": "14f7f4feaa7a3b7d94d396826625e192847d4790c9c8d77e2fead0522440b0fb",
+    "bytes": 14177687,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_measured_rate_robustness_20261014/report.json",
+    "sha256": "57a829d31a5465a56cece40f13c8d7b99009cee89935d630fe5d46f7e767cdd0",
+    "bytes": 58817,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_parallel_steady_channel_20261013/comparison.csv",
+    "sha256": "9a0bd8f4ed094c5b7f9922d92140e2ad48da434f655dbca469e8b373a17232b2",
+    "bytes": 1281,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_parallel_steady_channel_20261013/config_frozen.json",
+    "sha256": "6d7d483e0d3d8905a952d32b7b887fa61de05df28d7c05437c8878f21dc6c60b",
+    "bytes": 5639,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_parallel_steady_channel_20261013/protocol_frozen.json",
+    "sha256": "562b242c0419a8ebd606fbf3d1e329167a3833b0c74d928b651844b5506418a1",
+    "bytes": 9783,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_parallel_steady_channel_20261013/raw_traces.jsonl",
+    "sha256": "113cfcbdf4936ae9286dd2b2444c150a1976816f32bfdfa1bf2ad2bb4d96d007",
+    "bytes": 3604241,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_parallel_steady_channel_20261013/report.json",
+    "sha256": "a84a6574ad747a9e20039688f2ae0039eebb45b454be5711a09bd5430079b9e2",
+    "bytes": 13853,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_20261013/comparison.csv",
+    "sha256": "c81004266389c0d1a07a2149c4d5b432342294e40c95ac6ecc210d400021a207",
+    "bytes": 4416,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_20261013/config_frozen.json",
+    "sha256": "4f562c2b33e7832b570f8d3468680df5a0230b1c3e21fc16a1382801c5f4ee2a",
+    "bytes": 5956,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_20261013/config_pre_run_missing_baseline_argument.json",
+    "sha256": "4f562c2b33e7832b570f8d3468680df5a0230b1c3e21fc16a1382801c5f4ee2a",
+    "bytes": 5956,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_20261013/config_pre_run_missing_projection_fields.json",
+    "sha256": "4f562c2b33e7832b570f8d3468680df5a0230b1c3e21fc16a1382801c5f4ee2a",
+    "bytes": 5956,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_20261013/independent_audit.json",
+    "sha256": "036edacdacbc5ea86fa579abe2de29dcf4988fc70def6485179dca688b6847af",
+    "bytes": 35888,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_20261013/protocol_frozen.json",
+    "sha256": "c830d3d036f3044edb9f8252c86894b00a13592286656f7911971df66d31aa91",
+    "bytes": 11762,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_20261013/protocol_pre_run_missing_baseline_argument.json",
+    "sha256": "510f67784b7a69a7109bb4e76c961acdf228cfbdbe055a6b9c35d27785316ffc",
+    "bytes": 11762,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_20261013/protocol_pre_run_missing_projection_fields.json",
+    "sha256": "fba3f00c2aa90618c47527173b67ceca6aeab5e021c51cf9e4dcb45759aff8a7",
+    "bytes": 11762,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_20261013/raw_traces.jsonl",
+    "sha256": "f3c4cfe4a871ce49643f247c0d4afc5b01edecf5115c443377a98b6c6dded690",
+    "bytes": 6089010,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_20261013/report.json",
+    "sha256": "b253e32574b80786aadff159d4d4f9ab7f157bb52df84c7053b9fc4b04bcded7",
+    "bytes": 34980,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_confirmation_20261014/comparison.csv",
+    "sha256": "d46b9a60e0afd4ed84782b8de73a1e8cea4ff5ef14e31bf254c82a58ec5482f2",
+    "bytes": 20419,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_confirmation_20261014/config_frozen.json",
+    "sha256": "f7415213b206c1920141d8e305dc724b744dddfdd7e7994d05b14a95f768cc0b",
+    "bytes": 9967,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_confirmation_20261014/config_pre_run_stationary_factory_path_resolution.json",
+    "sha256": "f7415213b206c1920141d8e305dc724b744dddfdd7e7994d05b14a95f768cc0b",
+    "bytes": 9967,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_confirmation_20261014/independent_audit.json",
+    "sha256": "3fa1a535dea62d8d33d9de4ae2c9da4988fc205ef188033db8934621ce854135",
+    "bytes": 197809,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_confirmation_20261014/paired_comparisons.csv",
+    "sha256": "4b5aee63888d3f152f59be055fdf79e2dcb00608f466a25b4c3dc0b209155cd7",
+    "bytes": 12796,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_confirmation_20261014/protocol_frozen.json",
+    "sha256": "a7d1573125a2aa6cdde63fe1d564eeeb15a2b560b56b067e0ed189cda2db344b",
+    "bytes": 27897,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_confirmation_20261014/protocol_pre_run_stationary_factory_path_resolution.json",
+    "sha256": "c61f7358b720e93f37489c1f65a5f0fe7cb273cb66d03348625aacbb33349214",
+    "bytes": 27897,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_confirmation_20261014/raw_traces.jsonl",
+    "sha256": "5af0a9d36a916f6651b6ff15a82ccb51e086fa1c9437d4772d1e773df9e631b8",
+    "bytes": 31435884,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_confirmation_20261014/report.json",
+    "sha256": "f8e2cd8571343bc2179c95ca559c99a102c6efad4afa7367a8d32f3359c9d90c",
+    "bytes": 254770,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_factorial_20261014/comparison.csv",
+    "sha256": "941148180f8da1d9c39e7c11576f1566581d34845861bc7a7f4c732630e64cf5",
+    "bytes": 27478,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_factorial_20261014/config_frozen.json",
+    "sha256": "5c61a165415490ad782c008806573006a481a6d8a584cbefefaf199be29d37fd",
+    "bytes": 7404,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_factorial_20261014/independent_audit.json",
+    "sha256": "7447fd0aeb98a911b67a2af76d955bb6b05d29091e8fc199444d4d3bca43df3a",
+    "bytes": 383030,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_factorial_20261014/paired_comparisons.csv",
+    "sha256": "91bba919deaf1aace4dec8d6e975d604ddd84cfeca9f072a616ee8b9b6b77d12",
+    "bytes": 31799,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_factorial_20261014/protocol_frozen.json",
+    "sha256": "386b866ed8a9f7016caffad03d087e5d30aac83f3cec739e1b10ec46b8204cad",
+    "bytes": 15528,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_factorial_20261014/raw_traces.jsonl",
+    "sha256": "51e58a19bd87967d167ce167219162ce588c52692d7050992e84d4b90b09c46f",
+    "bytes": 10921291,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "results/tank_play_reset_factorial_20261014/report.json",
+    "sha256": "4b9db3b94db90a8be8bb8f614bde8716d8c37f24ff96c7e887fc04970bc03fc1",
+    "bytes": 381951,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis",
+    "sha256": "820add0eef94ab8b53853fc858cd5b3fa6febc7b7cb32de8f4a7d3517c3bd357",
+    "bytes": 2251,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "source_materials/RobotSimulationUpdatedRulesV14.fis",
+    "sha256": "989ae6b356a589d869dd4b38141da9496eecc7d6be10c060df94db57748c90dc",
+    "bytes": 1541,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "source_materials/manifest.json",
+    "sha256": "6fb200925fd0e9997d9348dec089282b9ef6eb5c3f9b8d5803a7a09c5f1cd816",
+    "bytes": 3808,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/experiments/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/experiments/engineered_pfc.py",
+    "sha256": "965e255087ae297a90b4cbe672f40af76227d9d44b39760adbaef39700e4269b",
+    "bytes": 22613,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/experiments/mean_field_pfc.py",
+    "sha256": "b545204523df638710951fb706640a78dcf48f62966509e0ad95a313f4ff4f55",
+    "bytes": 8035,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/experiments/r29c_pfc_variants.py",
+    "sha256": "e5cdc1c8f7c9148500e94e7f9738adc2fa312e9789dfa470f9fab4e5156ce4ca",
+    "bytes": 19337,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/experiments/r29f_fast_search.py",
+    "sha256": "c6fe7a5c3926a682a5c32b8e4ddd3003d0dbb01cce4211369d47f2b1b5b6371f",
+    "bytes": 400319,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/experiments/tank_49rule_candidate.py",
+    "sha256": "7ed42b74e5c15f7f92e8035cccaafd0805cdbebf7017a6498d91141d7d5b5979",
+    "bytes": 28119,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/experiments/tank_49rule_two_stage.py",
+    "sha256": "b7ec094c0094fe031c92174b40b70b4245da37cd7dac8ef446c7984cacce6497",
+    "bytes": 48923,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/experiments/tank_completion.py",
+    "sha256": "e00a943ddf3e37e34086cb245f7474438459b41b454cec5ff961b0061c1d8977",
+    "bytes": 25603,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/experiments/tank_conditional_steady_channel.py",
+    "sha256": "d0999bb986ce9bfe4eca8b0b7c459d3c577efa290432634294c8c72c79b5d106",
+    "bytes": 24603,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/experiments/tank_mamdani_reset_comparison.py",
+    "sha256": "519a8af8129d3e3c31a4aef9b58cc95a306c50841e44de6b28843740ccc0d379",
+    "bytes": 33362,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/experiments/tank_mamdani_reset_confirmation.py",
+    "sha256": "0fc6941a7a2a9a254edfe7e924cf8d7c2a817931c35e386de30eba68794194d2",
+    "bytes": 25516,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/experiments/tank_measured_rate_robustness.py",
+    "sha256": "4e2d855bf289d4521ee0958be3c61db2a17d588182735463d9d4aac2b66b4bf2",
+    "bytes": 48832,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/experiments/tank_parallel_steady_channel.py",
+    "sha256": "adf2a357063947004d080e2f7f183061b4750496a55fb9407800a0d84eb3cfda",
+    "bytes": 26193,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/experiments/tank_play_reset.py",
+    "sha256": "6d1d2132d530bea401447146afabe4fc74953b5f896bbf94ce0dcabdd43c7e79",
+    "bytes": 33546,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/experiments/tank_play_reset_confirmation.py",
+    "sha256": "655cb72c7d3df58f57b6d6dfc81c653ea2522546f044065bea9effe9ce89478c",
+    "bytes": 41467,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/experiments/tank_play_reset_factorial.py",
+    "sha256": "a4edf1d32d97559f1f67d7675f4a0b1cff0bc2171517e67669119cbfec5211fc",
+    "bytes": 29223,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/experiments/wave12_fuzzy.py",
+    "sha256": "254e7f2d88b0b37eaf7c2d366ba450991d2558f6d2259ca15353d661030069d6",
+    "bytes": 7726,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/fuzzy/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/fuzzy/mamdani.py",
+    "sha256": "7b0cb498c892112f07503bebfa95316a6027eedda13c078a27af43ae28443f95",
+    "bytes": 8500,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/fuzzy/membership.py",
+    "sha256": "02d0f6c6b45323bb24dbf55735e563d44f58c612bdd9d2c6f98a8e27d60d705f",
+    "bytes": 3290,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/fuzzy/source_fis.py",
+    "sha256": "5d1ab5d0fccce3bca5a977b2999bc8fb8b80e7ef084ccb73fb66eb944d02a777",
+    "bytes": 10457,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/simulation/r24_core.py",
+    "sha256": "b810fd95fe02cc3fad769a3f5d222a905e7870af3ab3e68cc1289259c7509049",
+    "bytes": 37399,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/source_audit.py",
+    "sha256": "a16631559e4fd223cb43db584a77f8b83847291cadadd41208a9a3611414e4d3",
+    "bytes": 31641,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/stochastic/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "src/stochastic/source_virtual_actuator.py",
+    "sha256": "7e0b04cafc8d3304d52473fcc4951a9b6c5acc1e1d11244213628c2e4712ec55",
+    "bytes": 12109,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "tests/unit/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "tests/unit/test_mamdani.py",
+    "sha256": "35b0ea646adb3e1b02ced88fb8a529291a47486f088a7fcff90143342e0dc04e",
+    "bytes": 6551,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "tests/unit/test_tank_mamdani_reset_comparison.py",
+    "sha256": "a520688e88a973e2a67f840f9e8d1e7ca5002d70a77b1ef5527a75f2bd63ed7a",
+    "bytes": 9118,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "tests/unit/test_tank_mamdani_reset_confirmation.py",
+    "sha256": "a591ec27306b27f65777ea5ebd4f7b266539add7b226141037dc387f4071380e",
+    "bytes": 5301,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "tests/unit/test_tank_measured_rate_robustness.py",
+    "sha256": "2f9e4cfb2efa2b9e14a1ebf7256d6c20ab8e7958208506b13602de283c698a64",
+    "bytes": 6020,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "tests/unit/test_tank_play_reset.py",
+    "sha256": "b7bc4db68d6a9f74f0f7a652bedc38144eb7c076004fcb5426f1ed7689587732",
+    "bytes": 5814,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  },
+  {
+    "path": "tests/unit/test_tank_play_reset_factorial.py",
+    "sha256": "1638f0fc29227b4935f5a22d5880c3913136873d2e16040570a6974ef11925b9",
+    "bytes": 4620,
+    "reason": "article evidence or unchanged computational/provenance dependency"
+  }
+]

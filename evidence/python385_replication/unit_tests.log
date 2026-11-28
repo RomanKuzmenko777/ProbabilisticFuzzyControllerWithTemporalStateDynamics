@@ -1,0 +1,34 @@
+test_asymmetric_sampled_profile_has_manual_trapezoid_centroid (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_exact_confidence_terms_required (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_grid_refinement_determinism_and_immutable_diagnostics (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_invalid_grids_and_unordered_inputs_rejected (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_large_offset_narrow_grid_centroid_is_finite_and_stable (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_max_aggregation_of_multiple_terms (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_min_and_product_can_change_two_term_centroid (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_min_clipping_and_product_scaling_differ (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_operator_method_and_membership_configuration_are_explicit (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_overflowing_total_span_with_finite_adjacent_steps (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_shoulder_breakpoints_and_inclusive_grid_endpoints (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_symmetric_triangle_centroid_and_area (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_wide_symmetric_grid_uses_scaled_spatial_fallback (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_zero_area_rejected (tests.unit.test_mamdani.MamdaniOutputTests) ... ok
+test_controller_wrapper_config_matches_independent_source_contract (tests.unit.test_pfc.PFCWrapperTests) ... ok
+test_end_to_end_source_scale_and_fbc12 (tests.unit.test_pfc.PFCWrapperTests) ... ok
+test_exact_huge_near_tie_and_tie_order (tests.unit.test_pfc.PFCWrapperTests) ... ok
+test_immutable_deterministic_and_no_randomness (tests.unit.test_pfc.PFCWrapperTests) ... ok
+test_missing_or_unmarked_unresolved_scaling_fails (tests.unit.test_pfc.PFCWrapperTests) ... ok
+test_partition_order_schema_and_fbc_policy_validation (tests.unit.test_pfc.PFCWrapperTests) ... ok
+test_positive_neg_scale_outside_term_range_and_zero_scale_rejected (tests.unit.test_pfc.PFCWrapperTests) ... ok
+test_signed_neg_hypothesis_selects_negative_ranges_and_closed_boundary (tests.unit.test_pfc.PFCWrapperTests) ... ok
+test_reset_guard_uses_strict_documented_sign_conditions (tests.unit.test_tank_play_reset.TankPlayResetTests) ... ok
+test_reset_is_only_before_one_existing_play_step (tests.unit.test_tank_play_reset.TankPlayResetTests) ... ok
+test_feedforward_correction_clip_preserves_original_operation_order (tests.unit.test_tank_play_reset.TankPlayResetTests) ... ok
+test_legacy_metric_builder_smoke_has_required_projection_arrays (tests.unit.test_tank_play_reset.TankPlayResetTests) ... ok
+test_reset_does_not_change_dynamic_step_clock_or_input_sources (tests.unit.test_tank_play_reset.TankPlayResetTests) ... ok
+test_frozen_roster_is_exactly_36_with_common_gamma (tests.unit.test_tank_mamdani_reset_confirmation.MamdaniResetConfirmationTests) ... ok
+test_pfc_only_physical_gate_reports_three_metric_effects_and_tradeoff (tests.unit.test_tank_mamdani_reset_confirmation.MamdaniResetConfirmationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 1.488s
+
+OK

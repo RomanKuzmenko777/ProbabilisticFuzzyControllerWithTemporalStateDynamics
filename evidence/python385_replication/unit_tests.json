@@ -1,0 +1,19 @@
+{
+  "python": "3.8.5 (tags/v3.8.5:580fbb0, Jul 20 2020, 15:57:54) [MSC v.1924 64 bit (AMD64)]",
+  "python_executable": "C:\\Temp\\\u0420\u0435\u0444\u0430\u043a\u0442\u043e\u0440\u0438\u043d\u0433 \u0441\u0442\u0430\u0442\u0442\u044f 3\\Kuzmenko_PhD\\.runtime\\python-3.8.5\\python.exe",
+  "tests_run": 29,
+  "failures": 0,
+  "errors": 0,
+  "successful": true,
+  "selected_tests": [
+    "tests.unit.test_mamdani",
+    "tests.unit.test_pfc",
+    "tests.unit.test_tank_play_reset.TankPlayResetTests.test_reset_guard_uses_strict_documented_sign_conditions",
+    "tests.unit.test_tank_play_reset.TankPlayResetTests.test_reset_is_only_before_one_existing_play_step",
+    "tests.unit.test_tank_play_reset.TankPlayResetTests.test_feedforward_correction_clip_preserves_original_operation_order",
+    "tests.unit.test_tank_play_reset.TankPlayResetTests.test_legacy_metric_builder_smoke_has_required_projection_arrays",
+    "tests.unit.test_tank_play_reset.TankPlayResetTests.test_reset_does_not_change_dynamic_step_clock_or_input_sources",
+    "tests.unit.test_tank_mamdani_reset_confirmation.MamdaniResetConfirmationTests.test_frozen_roster_is_exactly_36_with_common_gamma",
+    "tests.unit.test_tank_mamdani_reset_confirmation.MamdaniResetConfirmationTests.test_pfc_only_physical_gate_reports_three_metric_effects_and_tradeoff"
+  ]
+}

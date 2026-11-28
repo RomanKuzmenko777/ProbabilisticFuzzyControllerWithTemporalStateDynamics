@@ -1,0 +1,12 @@
+{
+  "python": {
+    "version": "3.8.5",
+    "url": "https://www.python.org/ftp/python/3.8.5/python-3.8.5-embed-amd64.zip",
+    "sha256": "de59a3544c17dd091c08a6a061fb2660d3bdbd667ed6617b01189a86c18ac2c0"
+  },
+  "numpy": {
+    "version": "1.24.4",
+    "url": "https://files.pythonhosted.org/packages/69/65/0d47953afa0ad569d12de5f65d964321c208492064c38fe3b0b9744f8d44/numpy-1.24.4-cp38-cp38-win_amd64.whl",
+    "sha256": "692f2e0f55794943c5bfff12b3f56f99af76f902fc47487bdfe97856de51a706"
+  }
+}

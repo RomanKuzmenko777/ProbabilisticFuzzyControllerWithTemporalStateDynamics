@@ -1,0 +1,77 @@
+{
+  "schema": "tank-49rule-two-stage-v1",
+  "study_id": "reservoir_49rule_final_calibration_confirmation",
+  "scope": "Separate final calibration and independent confirmation of fixed gain choices for the unchanged 49-rule candidate/controllers.",
+  "candidate_id": "reservoir_49_rule_nominal_feedforward_candidate",
+  "nominal_config_path": "config/tank_49rule_nominal_validation.json",
+  "source_candidate_path": "source_materials/Reservoir49RuleNominalFeedforwardCandidate.fis",
+  "methods": ["full_dynamic", "stationary_banks_same_play", "tsk_scale_0.8"],
+  "model": {
+    "target": 0.65,
+    "dt_seconds": 0.1,
+    "steps": 600,
+    "horizon_seconds": 60.0,
+    "error_delay_steps": 2,
+    "rate_observation": "current r=clip(v/0.8,-1,1)",
+    "error_observation": "e=clip((target-delayed_measured_level)/0.65,-1,1)",
+    "gain": 1.0,
+    "effectiveness_loss": 0.0,
+    "faults": "none",
+    "external_flow_event_steps": [120, 240],
+    "external_flow_event_time_seconds": [12.0, 24.0],
+    "nominal_feedforward_normalized": 0.08217283950617285,
+    "feedforward_formula": "u_ff=(0.32*sqrt(target)/0.9)^2",
+    "correction_gain_application": "c_target=clip(85*u_ff + gamma*y_after_play, 0, 85); gamma multiplies only the existing correction after play and before unchanged common conditioning",
+    "conditioner": {"command_limits_controller_units": [ -85.0, 85.0 ], "rate_limit_controller_units_per_second": 10.0},
+    "play": {"alpha": 0.75, "deadband_controller_units": 1.5},
+    "tskscale": 0.8,
+    "sensor_outlier_probability": 0.0,
+    "noise_adapter": "runner-local ScreeningPlant subclass uses fresh sensor_corruption_stream(seed, regime, 600) and indexes at actual i; original plant step implementation is retained"
+  },
+  "calibration": {
+    "stage": "calibration_only_for_selection",
+    "gammas": [0.25, 0.5, 1.0],
+    "cases": [
+      {"case_id": "CAL1", "initial_state": 0.35, "control_delay_steps": 5, "external_flow": 0.08, "sensor_noise_std": 0.0, "seed": 2026101351},
+      {"case_id": "CAL2", "initial_state": 0.65, "control_delay_steps": 7, "external_flow": -0.06, "sensor_noise_std": 0.01, "seed": 2026101352},
+      {"case_id": "CAL3", "initial_state": 0.85, "control_delay_steps": 9, "external_flow": 0.12, "sensor_noise_std": 0.015, "seed": 2026101353}
+    ],
+    "run_count": 27,
+    "admissibility": "For each method and gamma: all three calibration rows finite, zero latent-level updates outside [0,1], and all last 100 post-update states within target +/-0.05.",
+    "selection": "If any method has no admissible gamma, stop before confirmation. Otherwise select among that method's admissible gammas by lexicographic (median total 60-second IAE over the three calibration cases, median whole-horizon normalized command TV, smaller gamma). This exact rule is fixed before observing calibration results."
+  },
+  "confirmation_plan_frozen_before_calibration": {
+    "factor_order": {"initial_state": [0.2, 0.65, 0.9], "external_flow": [0.1, -0.08], "sensor_noise_std": [0.005, 0.02]},
+    "case_order": "nested initial_state, external_flow, sensor_noise_std order; zero-based indices i,d,n",
+    "control_delay_assignment": "[5,7,9][(i+d+n) mod 3]",
+    "seed_assignment": "2026101301 + canonical zero-based case index",
+    "cases": [
+      {"case_id":"CONF01","initial_state":0.2,"external_flow":0.1,"sensor_noise_std":0.005,"control_delay_steps":5,"seed":2026101301},
+      {"case_id":"CONF02","initial_state":0.2,"external_flow":0.1,"sensor_noise_std":0.02,"control_delay_steps":7,"seed":2026101302},
+      {"case_id":"CONF03","initial_state":0.2,"external_flow":-0.08,"sensor_noise_std":0.005,"control_delay_steps":7,"seed":2026101303},
+      {"case_id":"CONF04","initial_state":0.2,"external_flow":-0.08,"sensor_noise_std":0.02,"control_delay_steps":9,"seed":2026101304},
+      {"case_id":"CONF05","initial_state":0.65,"external_flow":0.1,"sensor_noise_std":0.005,"control_delay_steps":7,"seed":2026101305},
+      {"case_id":"CONF06","initial_state":0.65,"external_flow":0.1,"sensor_noise_std":0.02,"control_delay_steps":9,"seed":2026101306},
+      {"case_id":"CONF07","initial_state":0.65,"external_flow":-0.08,"sensor_noise_std":0.005,"control_delay_steps":9,"seed":2026101307},
+      {"case_id":"CONF08","initial_state":0.65,"external_flow":-0.08,"sensor_noise_std":0.02,"control_delay_steps":5,"seed":2026101308},
+      {"case_id":"CONF09","initial_state":0.9,"external_flow":0.1,"sensor_noise_std":0.005,"control_delay_steps":9,"seed":2026101309},
+      {"case_id":"CONF10","initial_state":0.9,"external_flow":0.1,"sensor_noise_std":0.02,"control_delay_steps":5,"seed":2026101310},
+      {"case_id":"CONF11","initial_state":0.9,"external_flow":-0.08,"sensor_noise_std":0.005,"control_delay_steps":5,"seed":2026101311},
+      {"case_id":"CONF12","initial_state":0.9,"external_flow":-0.08,"sensor_noise_std":0.02,"control_delay_steps":7,"seed":2026101312}
+    ],
+    "run_count": 36,
+    "confirm_runs_after_calibration_only": true
+  },
+  "metrics": {
+    "primary": ["whole_horizon_true_state_iae", "whole_horizon_normalized_command_tv"],
+    "event_iae_state_indices": [120, 240],
+    "post_event_iae_state_indices": [240, 600],
+    "tail_band": {"state_indices": [500, 600], "half_width": 0.05},
+    "recovery": "Earliest post-event state index i>=240 for which all remaining post-update states i..599 are within target +/-0.05 and at least20 states remain; time=(i+1)*dt-24s. If absent, right-censored as not recovered by 60s and recovery_time_seconds=null.",
+    "clip_and_projection_counts_separate": true,
+    "paired_bootstrap": {"replicates": 10000, "seed": 2026101399, "unit": "confirmation case", "confidence": 0.95, "zero_denominator": "relative change null when denominator is exactly zero"},
+    "joint_superiority_rule": "For full_dynamic versus stationary_banks_same_play only: confirm joint advantage iff the upper 95% CI for median paired IAE change (full minus stationary) is below zero, the lower 95% CI for median command-TV reduction ((stationary-full)/stationary) is above zero, full has zero latent-level clips in all 12 cases, and all 12 full runs recover by 60s / end in band. Otherwise joint advantage is not confirmed.",
+    "no_universal_or_all_phase_claim": true
+  },
+  "source_immutability": "Do not modify the 49-rule FIS, MF specifications, dynamic or stationary bank transitions, readiness, play, feedforward, TSK scale, or any existing controller/historical result."
+}
