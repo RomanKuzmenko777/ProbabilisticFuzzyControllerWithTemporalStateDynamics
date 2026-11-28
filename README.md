@@ -1,0 +1,2 @@
+# ProbabilisticFuzzyControllerWithTemporalStateDynamics
+Article 3 Files
